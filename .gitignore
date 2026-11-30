@@ -34,3 +34,8 @@ Lesson 18/app/data/*.db-*
 
 # Урок 19: результаты saveToFile
 Lesson 19/app/data/output/*
+
+# Урок 21: локальные индексы документов
+Lesson 21/app/data/*.sqlite3
+Lesson 21/app/data/*.sqlite3-*
+Lesson 21/app/data/*.json

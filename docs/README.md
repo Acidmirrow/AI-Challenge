@@ -1,4 +1,4 @@
-# AI Challenge — уроки 01–20
+# AI Challenge — уроки 01–21
 
 Учебный проект: каждый урок — отдельное приложение (FastAPI + Streamlit), но весь
 курс открывается **с одного хоста и одного порта**.
@@ -20,14 +20,14 @@
 
 ```
 UI:   http://localhost:8500     # общий интерфейс, разделы всех уроков
-API:  http://localhost:8000     # шлюз: /lesson-01/api/..., … /lesson-20/api/...
+API:  http://localhost:8000     # шлюз: /lesson-01/api/..., … /lesson-21/api/...
 ```
 
-Уроки 01–20 реализованы; при переключении урока экран начинается с заголовка раздела; урок 11 показывает трёхслойную модель памяти, урок 12 — профиль и проверку профилей, урок 13 реализует формальный Task State Machine с guards, SQLite, паузой и визуальным stepper, урок 14 — инварианты с pre-check/post-check кодом и историей изменений; урок 16 — чат с встроенными инструментами и YouGile через MCP; урок 18 — фоновый планировщик с MCP, SQLite и агрегированными отчётами; урок 19 — композиция MCP-инструментов search → summarize → saveToFile с остановкой на сбое; урок 20 — оркестрация трёх MCP-серверов с маршрутизацией и отказом одного соединения.
+Уроки 01–21 реализованы; при переключении урока экран начинается с заголовка раздела; урок 11 показывает трёхслойную модель памяти, урок 12 — профиль и проверку профилей, урок 13 реализует формальный Task State Machine с guards, SQLite, паузой и визуальным stepper, урок 14 — инварианты с pre-check/post-check кодом и историей изменений; урок 16 — чат с встроенными инструментами и YouGile через MCP; урок 18 — фоновый планировщик с MCP, SQLite и агрегированными отчётами; урок 19 — композиция MCP-инструментов search → summarize → saveToFile с остановкой на сбое; урок 20 — оркестрация трёх MCP-серверов с маршрутизацией и отказом одного соединения; урок 21 — локальная индексация документов с двумя стратегиями chunking, эмбеддингами и сравнением.
 
 Подробные README уроков: [01](lessons/lesson-01.md) · [02](lessons/lesson-02.md) ·
 [03](lessons/lesson-03.md) · [04](lessons/lesson-04.md) · [05](lessons/lesson-05.md) ·
-[06](lessons/lesson-06.md) · [07](lessons/lesson-07.md) · [08](lessons/lesson-08.md) · [09](lessons/lesson-09.md) · [10](lessons/lesson-10.md) · [11](lessons/lesson-11.md) · [12](lessons/lesson-12.md) · [13](lessons/lesson-13.md) · [14](lessons/lesson-14.md) · [15](lessons/lesson-15.md) · [16](lessons/lesson-16.md) · [17](lessons/lesson-17.md) · [18](lessons/lesson-18.md) · [19](lessons/lesson-19.md) · [20](lessons/lesson-20.md).
+[06](lessons/lesson-06.md) · [07](lessons/lesson-07.md) · [08](lessons/lesson-08.md) · [09](lessons/lesson-09.md) · [10](lessons/lesson-10.md) · [11](lessons/lesson-11.md) · [12](lessons/lesson-12.md) · [13](lessons/lesson-13.md) · [14](lessons/lesson-14.md) · [15](lessons/lesson-15.md) · [16](lessons/lesson-16.md) · [17](lessons/lesson-17.md) · [18](lessons/lesson-18.md) · [19](lessons/lesson-19.md) · [20](lessons/lesson-20.md) · [21](lessons/lesson-21.md).
 
 ## Что реализовано
 
@@ -53,6 +53,7 @@ API:  http://localhost:8000     # шлюз: /lesson-01/api/..., … /lesson-20/a
 | 18 | Планировщик и фоновые задачи | фоновый asyncio-цикл, MCP-инструменты fetch_metrics / save_snapshot / read_snapshots, SQLite-накопление с лимитом 500, отчёт по всем запускам периода, очистка результатов | 9 |
 | 19 | Композиция MCP инструментов | один MCP-сервер search / summarize / saveToFile, автоматическая цепочка, передача данных, остановка на пустом search или ошибке шага | 8 |
 | 20 | Оркестрация MCP | три MCP-сервера (orders, analytics, внешний time), общий каталог, разрешение коллизий имён, маршрутизация вызовов, длинный флоу и работа при отказе сервера | 5 |
+| 21 | Индексация документов | локальный корпус, fixed/structure chunking, 384-мерные эмбеддинги, метаданные, два SQLite-индекса и сравнение разрывов | 5 |
 
 Общий интерфейс (порт 8500) — это фронт урока 06: в сайдбаре разделы
 «Чат (урок 01)» / «Форматы ответа (урок 02)» / «Способы рассуждений (урок 03)» /
@@ -63,9 +64,9 @@ API:  http://localhost:8000     # шлюз: /lesson-01/api/..., … /lesson-20/a
 «Модель памяти ассистента (урок 11)» / «Персонализация ассистента (урок 12)» /
 «Состояние задачи (Task state machine) (урок 13)» / «Инварианты и ограничения состояния (урок 14)» /
 «Устаревание и конфликты памяти (урок 15)» / «Подключение MCP (урок 16)» /
-«Первый инструмент MCP (урок 17)» / «Планировщик и фоновые задачи (урок 18)» / «Композиция MCP инструментов (урок 19)» / «Оркестрация MCP (урок 20)»; урок 16 открывается вкладкой «Подключение MCP (урок 16)» в неделе 4, с переключателем недель
+«Первый инструмент MCP (урок 17)» / «Планировщик и фоновые задачи (урок 18)» / «Композиция MCP инструментов (урок 19)» / «Оркестрация MCP (урок 20)» / «Индексация документов (урок 21)»; урок 16 открывается вкладкой «Подключение MCP (урок 16)» в неделе 4, с переключателем недель
 в одну строку **1–5**: 01–05 — неделя 1 (пройдена), 06–10 — неделя 2 (пройдена),
-11–15 — неделя 3 (пройдена), 16–20 — неделя 4 (текущая), 21–25 — неделя 5 (скоро).
+11–15 — неделя 3 (пройдена), 16–20 — неделя 4 (пройдена), 21–25 — неделя 5 (текущая).
 Ниже видны только уроки выбранной недели; по умолчанию открывается последний урок;
 для будущих недель показывается заглушка. Раздел урока 05 — две вкладки: «Чат» и
 «Сравнение моделей».
@@ -73,7 +74,7 @@ API:  http://localhost:8000     # шлюз: /lesson-01/api/..., … /lesson-20/a
 ## Как это устроено
 
 ```
-docker-compose.yml        # единственный стек: 20 API + шлюз + один фронт
+docker-compose.yml        # единственный стек: 21 API + шлюз + один фронт
 gateway/                  # прокси: разводит /lesson-0X/api/* по сервисам
 Lesson 01/app/            # код урока 01: api/ (FastAPI) + front/ (страницы) + config/
 Lesson 02/app/            # код урока 02 — отдельно, ничего общего с уроком 01
@@ -81,7 +82,7 @@ Lesson 03/app/
 Lesson 04/app/
 Lesson 05/app/
 Lesson 06/app/            # только API и фронт урока 06
-shared_front/             # общий фронт уроков 01–20
+shared_front/             # общий фронт уроков 01–21
 Lesson 07/app/            # сохранение контекста: API + SQLite + отдельный фронт
 Lesson 08/app/            # работа с токенами: API + отдельный фронт
 Lesson 09/app/            # управление контекстом: API + отдельный фронт
@@ -96,6 +97,7 @@ Lesson 17/app/            # первый инструмент MCP: mock CRM + 4 
 Lesson 18/app/            # планировщик: MCP + SQLite + отчёты
 Lesson 19/app/            # композиция MCP: search → summarize → saveToFile
 Lesson 20/app/            # оркестрация: orders + analytics + внешний time
+Lesson 21/app/            # индексация: fixed/structure + embeddings + SQLite
 ```
 
 Логика каждого урока живёт **в своей папке**: у него собственные `app/api/app/*`,
@@ -125,6 +127,7 @@ Lesson 20/app/            # оркестрация: orders + analytics + вне�
 | API урока 18 | `http://localhost:8000/lesson-18/api/health` | `lesson-18-api:8000` |
 | API урока 19 | `http://localhost:8000/lesson-19/api/health` | `lesson-19-api:8000` |
 | API урока 20 | `http://localhost:8000/lesson-20/api/health` | `lesson-20-api:8000` |
+| API урока 21 | `http://localhost:8000/lesson-21/api/health` | `lesson-21-api:8000` |
 | Общий UI | `http://localhost:8500` | `front:8501` |
 
 Шлюз (`gateway/`) отдаёт:
@@ -203,12 +206,12 @@ open http://localhost:8500        # macOS
 ## Тесты
 
 ```bash
-for s in lesson-01-api lesson-02-api lesson-03-api lesson-04-api lesson-05-api lesson-06-api lesson-07-api lesson-08-api lesson-09-api lesson-10-api lesson-11-api lesson-12-api lesson-13-api lesson-14-api lesson-15-api lesson-16-api lesson-17-api lesson-18-api lesson-19-api lesson-20-api; do
+for s in lesson-01-api lesson-02-api lesson-03-api lesson-04-api lesson-05-api lesson-06-api lesson-07-api lesson-08-api lesson-09-api lesson-10-api lesson-11-api lesson-12-api lesson-13-api lesson-14-api lesson-15-api lesson-16-api lesson-17-api lesson-18-api lesson-19-api lesson-20-api lesson-21-api; do
   docker compose run --rm --entrypoint python "$s" -m pytest -q
 done
 ```
 
-Результат на текущей ветке: 63 / 43 / 30 / 17 / 44 / 60 / 21 / 15 / 19 / 8 / 16 / 23 / 28 / 8 / 10 / 8 / 10 / 9 / 8 / 5.
+Результат на текущей ветке: 63 / 43 / 30 / 17 / 44 / 60 / 21 / 15 / 19 / 8 / 16 / 23 / 28 / 8 / 10 / 8 / 10 / 9 / 8 / 5 / 5.
 
 ## Отдельная работа над одним уроком
 
