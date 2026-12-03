@@ -45,6 +45,7 @@ def _upstreams() -> dict[str, str]:
         "lesson-21": "http://lesson-21-api:8000",
         "lesson-22": "http://lesson-22-api:8000",
         "lesson-23": "http://lesson-23-api:8000",
+        "lesson-24": "http://lesson-24-api:8000",
     }
     for lesson, value in default.items():
         override = os.getenv(f"{lesson.upper().replace('-', '_')}_URL", "")
@@ -79,6 +80,7 @@ TITLES = {
     "lesson-21": "Урок 21 — индексация документов",
     "lesson-22": "Урок 22 — первый RAG-запрос",
     "lesson-23": "Урок 23 — реранкинг и фильтрация",
+    "lesson-24": "Урок 24 — цитаты и анти-галлюцинации",
 }
 
 #: заголовки, которые нельзя пробрасывать как есть

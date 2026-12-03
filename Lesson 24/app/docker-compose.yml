@@ -1,0 +1,27 @@
+name: citation-guard-lab
+
+services:
+  api:
+    build: ./api
+    volumes:
+      - ./config:/srv/config:ro
+    ports:
+      - "${API_PORT:-8024}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3).status == 200 else 1)"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    restart: unless-stopped
+
+  front:
+    build: ./front
+    environment:
+      LESSON_24_API_BASE_URL: http://api:8000
+    ports:
+      - "${FRONT_PORT:-8524}:8501"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
