@@ -1,4 +1,4 @@
-"""Общий интерфейс AI Challenge: уроки 01–24 в одном Streamlit-приложении."""
+"""Общий интерфейс AI Challenge: уроки 01–25 в одном Streamlit-приложении."""
 
 from __future__ import annotations
 
@@ -25,6 +25,7 @@ import lesson21_page
 import lesson22_page
 import lesson23_page
 import lesson24_page
+import lesson25_page
 import memory_page
 import context_page
 import format_page
@@ -149,6 +150,7 @@ SECTIONS = {
     "Первый RAG-запрос (урок 22)": (lesson22_page, ""),
     "Реранкинг и фильтрация (урок 23)": (lesson23_page, ""),
     "Цитаты и анти-галлюцинации (урок 24)": (lesson24_page, ""),
+    "Мини-чат с RAG и памятью (урок 25)": (lesson25_page, ""),
 }
 
 
@@ -166,7 +168,7 @@ WEEK_COUNT = 5
 
 with st.sidebar:
     st.markdown('<div class="brand">AI <span>Challenge</span></div>', unsafe_allow_html=True)
-    st.markdown('<div class="brand-sub">уроки 01–24 · один интерфейс</div>', unsafe_allow_html=True)
+    st.markdown('<div class="brand-sub">уроки 01–25 · один интерфейс</div>', unsafe_allow_html=True)
     # По умолчанию открываем последний урок; выбор пользователя сохраняется в сессии.
     if "nav_section" not in st.session_state:
         st.session_state["nav_section"] = list(SECTIONS)[-1]
