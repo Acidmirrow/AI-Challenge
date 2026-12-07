@@ -1,0 +1,6 @@
+[client]
+showErrorDetails = true
+toolbarMode = "minimal"
+
+[server]
+headless = true

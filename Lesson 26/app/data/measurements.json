@@ -1,0 +1,242 @@
+{
+  "generated_at": "2026-12-07T16:38:44+0300",
+  "hardware": {
+    "chip": "Apple M4 Pro",
+    "cpu_cores": 12,
+    "ram_gb": 24,
+    "os": "macOS"
+  },
+  "server": {
+    "provider": "LM Studio",
+    "base_url": "http://127.0.0.1:1234/v1",
+    "model": "qwen/qwen3.5-4b",
+    "loaded": true
+  },
+  "models": [
+    {
+      "name": "qwen/qwen3.5-4b",
+      "params": "4B",
+      "quantization": "MLX 4bit",
+      "disk_gb": 2.85,
+      "status": "loaded",
+      "ram_gb": 4.16,
+      "error": null
+    },
+    {
+      "name": "qwen/qwen3.8-27b",
+      "params": "27B",
+      "quantization": "MLX 4bit",
+      "disk_gb": 15.01,
+      "status": "failed",
+      "error": "LM Studio: Model loading was stopped due to insufficient system resources"
+    }
+  ],
+  "load": {
+    "first_s": 8.57,
+    "subsequent_s": 6.2,
+    "first_probe": {
+      "prompt_chars": 34,
+      "max_tokens": 256,
+      "prompt_tokens": 21,
+      "completion_tokens": 4,
+      "reasoning_tokens": 0,
+      "elapsed_s": 0.174,
+      "tokens_per_second": 106.35,
+      "ram_gb": 1.47,
+      "ram_before_gb": 1.45,
+      "ram_after_gb": 1.47,
+      "response": "Четыре",
+      "error": null
+    },
+    "subsequent_probe": {
+      "prompt_chars": 34,
+      "max_tokens": 256,
+      "prompt_tokens": 21,
+      "completion_tokens": 4,
+      "reasoning_tokens": 0,
+      "elapsed_s": 0.164,
+      "tokens_per_second": 101.22,
+      "ram_gb": 3.92,
+      "ram_before_gb": 3.87,
+      "ram_after_gb": 3.92,
+      "response": "Четыре",
+      "error": null
+    },
+    "tokens_per_second": 101.22,
+    "note": "Первый запуск включает чтение весов; повторный — пока модель остаётся в памяти."
+  },
+  "generation": [
+    {
+      "id": "P1",
+      "difficulty": "простой",
+      "prompt": "Ответь одним словом: столица Франции?",
+      "max_tokens": 1024,
+      "prompt_chars": 37,
+      "prompt_tokens": 21,
+      "completion_tokens": 4,
+      "reasoning_tokens": 0,
+      "elapsed_s": 0.127,
+      "tokens_per_second": 106.66,
+      "ram_gb": 3.92,
+      "ram_before_gb": 3.92,
+      "ram_after_gb": 3.92,
+      "response": "Париж",
+      "error": null
+    },
+    {
+      "id": "P2",
+      "difficulty": "средний",
+      "prompt": "В трёх предложениях объясни разницу между SDLC и PDLC. Не используй вводных фраз.",
+      "max_tokens": 4096,
+      "prompt_chars": 81,
+      "prompt_tokens": 35,
+      "completion_tokens": 111,
+      "reasoning_tokens": 0,
+      "elapsed_s": 2.468,
+      "tokens_per_second": 47.55,
+      "ram_gb": 3.94,
+      "ram_before_gb": 3.92,
+      "ram_after_gb": 3.94,
+      "response": "SDLC (Software Development Life Cycle) описывает стандартный процесс создания программного обеспечения, включающий этапы планирования, разработки, тестирования и поддержки. PDLC (Product Development Life Cycle) применяется в производстве физических товаров и охватывает полный цикл создания продукта, от идеи и прототипирования до выпуска на рынок и утилизации. Главное отличие заключается в предметной области: SDLC фокусируется на цифровых решениях и коде, тогда как PDLC регулирует создание материальных объектов и их физическое производство.",
+      "error": null
+    },
+    {
+      "id": "P3",
+      "difficulty": "сложный",
+      "prompt": "Ты архитектор. На ноутбуке 24 ГБ RAM нужно запустить локальную LLM. Перечисли пять проверок бюджета памяти и объясни, что измерять до запуска и во время генерации. Ответь коротким списком.",
+      "max_tokens": 4096,
+      "prompt_chars": 188,
+      "prompt_tokens": 66,
+      "completion_tokens": 237,
+      "reasoning_tokens": 0,
+      "elapsed_s": 5.979,
+      "tokens_per_second": 42.54,
+      "ram_gb": 3.97,
+      "ram_before_gb": 3.94,
+      "ram_after_gb": 3.97,
+      "response": "1. **Размер модели (Model Size)**: Измеряйте в ГБ, сколько весит сама архитектура (например, 7B ≈ 8 ГБ для 4-bit квантования), так как это база.\n2. **Контекстное окно (Context Window)**: Умножайте количество токенов на среднюю длину токена (~0.9–1.0 байт) и добавьте накладные расходы на управление памятью.\n3. **Квантование (Quantization)**: Учитывайте, что 4-bit квантование уменьшает размер модели на ~60% по сравнению с FP16, что критично для 24 ГБ RAM.\n4. **Операционная система и ядра**: Оцените потребление памяти подсистемой ОС (Linux/macOS) и процессом ядра, которое обычно занимает 1–2 ГБ.\n5. **Остаточная память (Overhead)**: Оставьте запас в 1–2 ГБ для буферизации ввода/вывода и предотвращения `OOM Killer` при пиковых нагрузках.",
+      "error": null
+    }
+  ],
+  "short_vs_long": [
+    {
+      "label": "короткий",
+      "prompt_chars": 43,
+      "max_tokens": 2048,
+      "prompt_tokens": 25,
+      "completion_tokens": 273,
+      "reasoning_tokens": 0,
+      "elapsed_s": 7.128,
+      "tokens_per_second": 39.15,
+      "ram_gb": 4.04,
+      "ram_before_gb": 3.97,
+      "ram_after_gb": 4.04,
+      "response": "Один из ключевых рисков использования локальных LLM на ноутбуке — это **потеря конфиденциальности данных из-за утечки через контекст или промпт-инъекцию**.\n\nХотя данные не отправляются на сторонние серверы, модель все равно может:\n1. **Запоминать и воспроизводить** введенные вами секреты (пароли, ключи API, персональные данные) в ответе или даже в скрытых метаданных, если модель обучена на данных, содержащих подобные паттерны.\n2. **Поддаваться атакам промпт-инъекции**, когда злоумышленник специально формулирует запрос так, чтобы модель «забыла» свои инструкции безопасности и выдала конфиденциальную информацию.\n3. **Использовать контекст для обучения** (если модель не имеет защиты от реигра), хотя это менее вероятно для стандартных локальных моделей, так как они обычно не обновляются автоматически.\n\nДля минимизации этого риска рекомендуется:\n- Не вводить в промпт чувствительные данные.\n- Использовать модели с функциями защиты от утечек (например, `guardrails`).\n- Регулярно проверять логи и выходы модели на наличие скрытых данных.",
+      "error": null
+    },
+    {
+      "label": "длинный",
+      "prompt_chars": 5580,
+      "max_tokens": 2048,
+      "prompt_tokens": 1884,
+      "completion_tokens": 37,
+      "reasoning_tokens": 0,
+      "elapsed_s": 5.935,
+      "tokens_per_second": 48.86,
+      "ram_gb": 4.13,
+      "ram_before_gb": 4.04,
+      "ram_after_gb": 4.13,
+      "response": "Главный риск — это нехватка оперативной памяти (RAM) при запуске модели, что приведет к отказу системы из-за переполнения памяти.",
+      "error": null
+    }
+  ],
+  "contexts": [
+    {
+      "context": 2048,
+      "status": "ok",
+      "load_s": 6.99,
+      "tokens_per_second": 192.76,
+      "error": null
+    },
+    {
+      "context": 4096,
+      "status": "ok",
+      "load_s": 5.9,
+      "tokens_per_second": 178.43,
+      "error": null
+    },
+    {
+      "context": 8192,
+      "status": "ok",
+      "load_s": 5.94,
+      "tokens_per_second": 188.18,
+      "error": null
+    },
+    {
+      "context": 16384,
+      "status": "ok",
+      "load_s": 5.94,
+      "tokens_per_second": 155.06,
+      "error": null
+    },
+    {
+      "context": 32768,
+      "status": "ok",
+      "load_s": 5.84,
+      "tokens_per_second": 185.2,
+      "error": null
+    },
+    {
+      "context": 65536,
+      "status": "ok",
+      "load_s": 5.97,
+      "tokens_per_second": 189.47,
+      "error": null
+    },
+    {
+      "context": 131072,
+      "status": "ok",
+      "load_s": 5.84,
+      "tokens_per_second": 151.36,
+      "error": null
+    },
+    {
+      "context": 262144,
+      "status": "ok",
+      "load_s": 5.92,
+      "tokens_per_second": 179.6,
+      "error": null
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "27B / 16 ГБ",
+      "result": "не загрузилась",
+      "detail": "LM Studio остановил загрузку: insufficient system resources"
+    },
+    {
+      "kind": "Контекст",
+      "result": "2K–262K загружаются; проверенный максимум — 262144",
+      "detail": "Все тестовые контексты до 262144 токенов загрузились и ответили. Более 262144 не проверялось: это предел текущей конфигурации модели."
+    },
+    {
+      "kind": "RAM",
+      "result": "24 ГБ unified memory",
+      "detail": "Модель 27B 4bit занимает 16.08 ГБ только весами; LM Studio остановил загрузку guardrail-ом."
+    }
+  ],
+  "final_probe": {
+    "prompt_chars": 15,
+    "max_tokens": 64,
+    "prompt_tokens": 18,
+    "completion_tokens": 13,
+    "reasoning_tokens": 0,
+    "elapsed_s": 0.368,
+    "tokens_per_second": 64.41,
+    "ram_gb": 4.16,
+    "ram_before_gb": 4.15,
+    "ram_after_gb": 4.16,
+    "response": "Да, всё готово! Чем я могу вам помочь?",
+    "error": null
+  }
+}

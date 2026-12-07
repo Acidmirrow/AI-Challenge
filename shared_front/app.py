@@ -1,4 +1,4 @@
-"""Общий интерфейс AI Challenge: уроки 01–25 в одном Streamlit-приложении."""
+"""Общий интерфейс AI Challenge: уроки 01–26 в одном Streamlit-приложении."""
 
 from __future__ import annotations
 
@@ -26,6 +26,7 @@ import lesson22_page
 import lesson23_page
 import lesson24_page
 import lesson25_page
+import lesson26_page
 import memory_page
 import context_page
 import format_page
@@ -151,6 +152,7 @@ SECTIONS = {
     "Реранкинг и фильтрация (урок 23)": (lesson23_page, ""),
     "Цитаты и анти-галлюцинации (урок 24)": (lesson24_page, ""),
     "Мини-чат с RAG и памятью (урок 25)": (lesson25_page, ""),
+    "Локальная LLM и бюджет железа (урок 26)": (lesson26_page, ""),
 }
 
 
@@ -162,13 +164,12 @@ def _lesson_no(label: str) -> int:
 # Строгий порядок по номеру урока: новый урок всегда оказывается последним.
 SECTIONS = dict(sorted(SECTIONS.items(), key=lambda item: _lesson_no(item[0])))
 
-#: Курс рассчитан на пять недель по пять уроков; будущие недели видны сразу,
-#: но показывают заглушку, пока в них нет материалов.
-WEEK_COUNT = 5
+#: Курс расширяется по мере добавления уроков; будущие недели видны сразу.
+WEEK_COUNT = max(5, ((max(_lesson_no(label) for label in SECTIONS) - 1) // 5 + 1))
 
 with st.sidebar:
     st.markdown('<div class="brand">AI <span>Challenge</span></div>', unsafe_allow_html=True)
-    st.markdown('<div class="brand-sub">уроки 01–25 · один интерфейс</div>', unsafe_allow_html=True)
+    st.markdown('<div class="brand-sub">уроки 01–26 · один интерфейс</div>', unsafe_allow_html=True)
     # По умолчанию открываем последний урок; выбор пользователя сохраняется в сессии.
     if "nav_section" not in st.session_state:
         st.session_state["nav_section"] = list(SECTIONS)[-1]
@@ -203,6 +204,10 @@ with st.sidebar:
         )
 
     selected_week = int(st.session_state["nav_week"])
+    section_week = (_lesson_no(section) - 1) // 5 + 1
+    if section not in weeks.get(selected_week, []) and section_week in weeks:
+        st.session_state["nav_week"] = section_week
+        selected_week = section_week
     labels = weeks[selected_week]
     first = (selected_week - 1) * 5 + 1
     last = selected_week * 5
