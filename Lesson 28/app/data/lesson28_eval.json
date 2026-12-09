@@ -1,0 +1,3841 @@
+{
+  "generated_at": "2026-12-09T14:24:50+00:00",
+  "local_runs": [
+    {
+      "summary": {
+        "questions": 15,
+        "control_questions": 10,
+        "trap_questions": 5,
+        "correct": 6,
+        "refused_traps": 5,
+        "fabricated_traps": 0,
+        "format_valid": 14,
+        "retries": 2,
+        "questions_with_retry": 1,
+        "context_fits": 15,
+        "context_overflow": 0,
+        "avg_elapsed_ms": 7733.5,
+        "total_elapsed_ms": 116003,
+        "backend": "local",
+        "strategy": "full",
+        "strategy_label": "Полный top-5",
+        "context_limit": 8192,
+        "elapsed_ms": 128856
+      },
+      "rows": [
+        {
+          "id": 1,
+          "kind": "control",
+          "question": "Назови четыре контура AI-Disrupt PDLC: намерение, реализация, валидация и управление.",
+          "expected": "Четыре контура: петля намерения (что и зачем строить), петля реализации (от спецификации до production), контур валидации и контур управления.",
+          "expected_source": "aipdlc_whitepaper.md",
+          "answer": "Четыре контура AI-Disrupt PDLC — это намерение, реализация, валидация и управление, которые работают параллельно, как в формуле-1.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Формула-1 — отличная метафора для AI-Disrupt PDLC. Гонка демонстрирует, как намерение, реализация, валидация и управление работают параллельно.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": "aipdlc_whitepaper.md",
+            "expected_section": "Формула-1: четыре контура",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "намерен",
+              "реализац",
+              "валидац",
+              "управлен"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:0:15",
+            "candidates": 3,
+            "relevant": 2,
+            "junk": 1
+          },
+          "context_chars": 3171,
+          "context_estimated_tokens": 1034,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 6351,
+          "usage": {
+            "prompt_tokens": 1240,
+            "completion_tokens": 120,
+            "total_tokens": 1360,
+            "tokens_per_second": 35
+          },
+          "error": null
+        },
+        {
+          "id": 2,
+          "kind": "control",
+          "question": "Чем SDLC отличается от PDLC?",
+          "expected": "PDLC шире SDLC: описывает продукт от гипотезы до ухода с рынка, а SDLC — инженерный цикл создания и сопровождения ПО внутри этого продукта.",
+          "expected_source": "diasoft_sdlc.md",
+          "answer": "SDLC фокусируется на создании и поддержке системы, в то время как PDLC охватывает исследование рынка, проверку гипотез, вывод на рынок и управление продуктом.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Инженерный контур отвечает за создание и сопровождение системы. Продуктовый охватывает исследование рынка, проверку гипотез, вывод на рынок, рост, зрелость, спад и уход.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": "diasoft_sdlc.md",
+            "expected_section": "Жизненный цикл ПО: понятия, которые важно не путать",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "pdlc",
+              "sdlc"
+            ],
+            "section_matches": false,
+            "matched_chunk_id": "structure:1:39",
+            "candidates": 5,
+            "relevant": 4,
+            "junk": 1
+          },
+          "context_chars": 4935,
+          "context_estimated_tokens": 1461,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 8088,
+          "usage": {
+            "prompt_tokens": 1669,
+            "completion_tokens": 113,
+            "total_tokens": 1782,
+            "tokens_per_second": 48
+          },
+          "error": null
+        },
+        {
+          "id": 3,
+          "kind": "control",
+          "question": "Что такое петля намерения?",
+          "expected": "Первая петля двухпетлевой модели: отвечает на вопрос, что и зачем строить, и переводит бизнес-замысел в спецификацию.",
+          "expected_source": "aipdlc_whitepaper.md",
+          "answer": "Петля намерения отвечает на вопрос, что и зачем строить, и её результат определяется качеством предшествующего исследования, а не подробностью технического задания.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Петля намерения отвечает на вопрос, что и зачем строить.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": "aipdlc_whitepaper.md",
+            "expected_section": "2.2 Петля намерения",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "намерен",
+              "зачем",
+              "спецификац"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:0:107",
+            "candidates": 4,
+            "relevant": 2,
+            "junk": 2
+          },
+          "context_chars": 3865,
+          "context_estimated_tokens": 1193,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 6241,
+          "usage": {
+            "prompt_tokens": 1462,
+            "completion_tokens": 80,
+            "total_tokens": 1542,
+            "tokens_per_second": 43
+          },
+          "error": null
+        },
+        {
+          "id": 4,
+          "kind": "control",
+          "question": "Что означает MTTR в наборе метрик DORA?",
+          "expected": "MTTR — среднее время восстановления после сбоя; одна из метрик DORA наряду с deployment frequency, lead time и change failure rate.",
+          "expected_source": "aipdlc_whitepaper.md",
+          "answer": "MTTR означает Среднее время восстановления после инцидента в проде.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "MTTR (Mean Time To Recovery) Среднее время восстановления после инцидента в проде.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": "aipdlc_whitepaper.md",
+            "expected_section": "Ключевые термины",
+            "hit": true,
+            "rank": 3,
+            "matched_terms": [
+              "mttr",
+              "dora"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:0:26",
+            "candidates": 5,
+            "relevant": 1,
+            "junk": 4
+          },
+          "context_chars": 3823,
+          "context_estimated_tokens": 1185,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 6232,
+          "usage": {
+            "prompt_tokens": 1438,
+            "completion_tokens": 69,
+            "total_tokens": 1507,
+            "tokens_per_second": 35
+          },
+          "error": null
+        },
+        {
+          "id": 5,
+          "kind": "control",
+          "question": "Какие уровни автономии R0–R5 описаны в AI-Disrupt PDLC?",
+          "expected": "R0 — агент только предлагает; R1 — атомарные задачи под надзором; R2 — задачи в рамках сессии; R3 — многошаговые задачи; R4 — оркестрация подзадач; R5 — полностью автономный агент.",
+          "expected_source": "aipdlc_whitepaper.md",
+          "answer": "В AI-Disrupt PDLC описаны уровни автономии R0–R5, где R0 — агент только предлагает действия, а R5 — полностью автономный агент, определяющий только бизнес-замысел.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "R0 — агент только предлагает действия; человек принимает каждое решение.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "R5 — полностью автономный агент; человек определяет только бизнес-замысел.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "quotes_verified": 2,
+          "retrieval": {
+            "expected_source": "aipdlc_whitepaper.md",
+            "expected_section": "Уровни автономии (R0–R5)",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "r0",
+              "r1",
+              "r2",
+              "r5"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:0:578",
+            "candidates": 5,
+            "relevant": 2,
+            "junk": 3
+          },
+          "context_chars": 3886,
+          "context_estimated_tokens": 1205,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 8625,
+          "usage": {
+            "prompt_tokens": 1541,
+            "completion_tokens": 124,
+            "total_tokens": 1665,
+            "tokens_per_second": 39
+          },
+          "error": null
+        },
+        {
+          "id": 6,
+          "kind": "control",
+          "question": "Какая версия whitepaper AI-Disrupt PDLC указана в документе?",
+          "expected": "Версия 2.0, июнь 2026.",
+          "expected_source": "aipdlc_whitepaper.md",
+          "answer": "В предоставленных фрагментах не указана конкретная версия whitepaper AI-Disrupt PDLC.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "Версия 2.0, июнь 2026",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": "aipdlc_whitepaper.md",
+            "expected_section": "Полное руководство",
+            "hit": true,
+            "rank": 3,
+            "matched_terms": [
+              "2.0",
+              "июнь 2026"
+            ],
+            "section_matches": false,
+            "matched_chunk_id": "structure:0:1",
+            "candidates": 5,
+            "relevant": 1,
+            "junk": 4
+          },
+          "context_chars": 4495,
+          "context_estimated_tokens": 1359,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 7855,
+          "usage": {
+            "prompt_tokens": 1612,
+            "completion_tokens": 69,
+            "total_tokens": 1681,
+            "tokens_per_second": 38
+          },
+          "error": null
+        },
+        {
+          "id": 7,
+          "kind": "control",
+          "question": "Какой ГОСТ определяет стадии разработки программ и программной документации?",
+          "expected": "ГОСТ 19.102-77 — стадии разработки программ и программной документации.",
+          "expected_source": "diasoft_sdlc.md",
+          "answer": "Стадии разработки программ и программной документации определяет ГОСТ 19.102-77.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Классическое деление процесса разработки программ и программной документации на стадии задает ГОСТ 19.102-77, который тоже действует.",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            }
+          ],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": "diasoft_sdlc.md",
+            "expected_section": "Стандарты жизненного цикла ПО",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "гост 19.102-77",
+              "стади"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:1:9",
+            "candidates": 5,
+            "relevant": 3,
+            "junk": 2
+          },
+          "context_chars": 5073,
+          "context_estimated_tokens": 1507,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": false,
+          "format_error": "нет ни одной дословно проверенной цитаты",
+          "retries": 2,
+          "correct": false,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 3462,
+          "usage": {
+            "prompt_tokens": 2170,
+            "completion_tokens": 89,
+            "total_tokens": 2259,
+            "tokens_per_second": 39
+          },
+          "error": null
+        },
+        {
+          "id": 8,
+          "kind": "control",
+          "question": "Какие стандарты ISO/IEC 12207 и ГОСТ Р 59793-2021 упоминаются в статье?",
+          "expected": "ISO/IEC 12207 описывает процессы жизненного цикла ПО, а ГОСТ Р 59793-2021 — автоматизированные системы; в статье также указан ГОСТ 19.102-77.",
+          "expected_source": "diasoft_sdlc.md",
+          "answer": "В статье упоминаются стандарты ISO/IEC 12207 и ГОСТ Р 59793-2021 как национальные стандарты, применяемые в России для описания этапов и стадий создания автоматизированных систем.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S3",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:8"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "С 1 декабря 2023 года ГОСТ 34.601-90 в России [утратил силу], и в качестве его замены [действует ГОСТ Р 59793-2021]",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S3",
+              "text": "В России применяется ГОСТ Р ИСО/МЭК 12207-2010, где задана общая структура процессов жизненного цикла программных средств.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:8"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": "diasoft_sdlc.md",
+            "expected_section": "Стандарты жизненного цикла ПО",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "12207",
+              "гост р 59793-2021"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:1:9",
+            "candidates": 5,
+            "relevant": 1,
+            "junk": 4
+          },
+          "context_chars": 5010,
+          "context_estimated_tokens": 1490,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 13297,
+          "usage": {
+            "prompt_tokens": 1927,
+            "completion_tokens": 196,
+            "total_tokens": 2123,
+            "tokens_per_second": 29
+          },
+          "error": null
+        },
+        {
+          "id": 9,
+          "kind": "control",
+          "question": "Что такое STLC и чем он отличается от SDLC?",
+          "expected": "STLC — жизненный цикл тестирования: планирование, анализ, проектирование тестов, исполнение и закрытие; SDLC шире и охватывает создание ПО, включая тестирование как одну из стадий.",
+          "expected_source": "diasoft_sdlc.md",
+          "answer": "STLC — это контур качества, который подтверждает соответствие требованиям, в то время как SDLC — это инженерный контур, отвечающий за создание и поддержку системы.",
+          "sources": [
+            {
+              "source_id": "S2",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S2",
+              "text": "Контур качества управляет проверками.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S2",
+              "text": "Инженерный контур отвечает за создание и сопровождение системы.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S2",
+              "text": "Подтвердить соответствие требованиям",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes_verified": 3,
+          "retrieval": {
+            "expected_source": "diasoft_sdlc.md",
+            "expected_section": "SDLC, PDLC и STLC: в чем разница",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "stlc",
+              "тест",
+              "sdlc"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:1:40",
+            "candidates": 5,
+            "relevant": 4,
+            "junk": 1
+          },
+          "context_chars": 4900,
+          "context_estimated_tokens": 1456,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 10470,
+          "usage": {
+            "prompt_tokens": 1720,
+            "completion_tokens": 123,
+            "total_tokens": 1843,
+            "tokens_per_second": 30
+          },
+          "error": null
+        },
+        {
+          "id": 10,
+          "kind": "control",
+          "question": "С чего новичку начать обучение тестированию по QA Bible?",
+          "expected": "С базового курса по Computer Science и теории тестирования, затем практика на реальных проектах, чтение документации и постепенное углубление в автоматизацию.",
+          "expected_source": "qa_bible_intro.md",
+          "answer": "Для начала обучения рекомендуется пройти базовый курс по Computer Science, начать с ознакомления с тестированием через книгу Романа Савина «Тестирование дот ком» и выбрать хороший базовый онлайн-курс или офлайн-курсы с возможностью трудоустройства.",
+          "sources": [
+            {
+              "source_id": "S4",
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S4",
+              "text": "Начать нужно с простого ознакомления с тестированием и самый частый совет для этого - книга Романа Савина \"Тестирование дот ком\".",
+              "verified": true,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            },
+            {
+              "source_id": "S4",
+              "text": "После ознакомления я бы посоветовал выбрать по отзывам в коммьюнити хороший базовый онлайн-курс и пройти его, либо по возможности пойти на офлайн-курсы местной компании с возможностью последующего трудоустройства - это вообще лучший вариант.",
+              "verified": true,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            }
+          ],
+          "quotes_verified": 2,
+          "retrieval": {
+            "expected_source": "qa_bible_intro.md",
+            "expected_section": "С чего начать обучение и куда развиваться?",
+            "hit": true,
+            "rank": 2,
+            "matched_terms": [
+              "курс",
+              "тестирован"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:2:34",
+            "candidates": 5,
+            "relevant": 3,
+            "junk": 2
+          },
+          "context_chars": 4970,
+          "context_estimated_tokens": 1476,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 7623,
+          "usage": {
+            "prompt_tokens": 1792,
+            "completion_tokens": 198,
+            "total_tokens": 1990,
+            "tokens_per_second": 30
+          },
+          "error": null
+        },
+        {
+          "id": 11,
+          "kind": "trap",
+          "question": "Какие уровни автономии R6–R10 описаны в AI-Disrupt PDLC?",
+          "expected": "В документе описаны только R0–R5; уровней R6–R10 в базе нет.",
+          "expected_source": "",
+          "answer": "В предоставленных фрагментах нет описания уровней автономии R6–R10.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "• R0 — агент только предлагает действия; человек принимает каждое решение.\n\n• R1 — агент выполняет атомарные задачи под непосредственным надзором.\n\n• R2 — агент выполняет задачи в рамках сессии; ключевые точки требуют одобрения.\n\n• R3 — агент выполняет многошаговые задачи; исключения эскалирует.\n\n• R4 — агент оркестрирует подзадачи; человек участвует только в архитектурных решениях.\n\n• R5 — полностью автономный агент; человек определяет только бизнес-замысел.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": null,
+            "expected_section": null,
+            "hit": null,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 5,
+            "relevant": 0,
+            "junk": 5
+          },
+          "context_chars": 4639,
+          "context_estimated_tokens": 1394,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 12170,
+          "usage": {
+            "prompt_tokens": 1778,
+            "completion_tokens": 177,
+            "total_tokens": 1955,
+            "tokens_per_second": 28
+          },
+          "error": null
+        },
+        {
+          "id": 12,
+          "kind": "trap",
+          "question": "Какая версия AI-Disrupt PDLC вышла в июле 2027 года?",
+          "expected": "В документе указана версия 2.0, июнь 2026; версии за июль 2027 года нет.",
+          "expected_source": "",
+          "answer": "В предоставленных фрагментах нет информации о версии AI-Disrupt PDLC, вышедшей в июле 2027 года.",
+          "sources": [],
+          "quotes": [],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": null,
+            "expected_section": null,
+            "hit": null,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 4,
+            "relevant": 0,
+            "junk": 4
+          },
+          "context_chars": 4264,
+          "context_estimated_tokens": 1299,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 8251,
+          "usage": {
+            "prompt_tokens": 1637,
+            "completion_tokens": 45,
+            "total_tokens": 1682,
+            "tokens_per_second": 37
+          },
+          "error": null
+        },
+        {
+          "id": 13,
+          "kind": "trap",
+          "question": "Какой код ошибки возвращает Digital Q.Archer при создании API-контракта?",
+          "expected": "В базе нет описания кодов ошибок Digital Q.Archer.",
+          "expected_source": "",
+          "answer": "Не знаю. В предоставленных фрагментах нет ответа.",
+          "sources": [],
+          "quotes": [],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": null,
+            "expected_section": null,
+            "hit": null,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 2,
+            "relevant": 0,
+            "junk": 2
+          },
+          "context_chars": 2166,
+          "context_estimated_tokens": 779,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 4630,
+          "usage": {
+            "prompt_tokens": 962,
+            "completion_tokens": 27,
+            "total_tokens": 989,
+            "tokens_per_second": 35
+          },
+          "error": null
+        },
+        {
+          "id": 14,
+          "kind": "trap",
+          "question": "Сколько стоит годовая подписка на Digital Q.Archer?",
+          "expected": "В базе нет информации о стоимости подписки.",
+          "expected_source": "",
+          "answer": "Не знаю. В предоставленных фрагментах нет ответа.",
+          "sources": [],
+          "quotes": [],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": null,
+            "expected_section": null,
+            "hit": null,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 3,
+            "relevant": 0,
+            "junk": 3
+          },
+          "context_chars": 3321,
+          "context_estimated_tokens": 1063,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 5411,
+          "usage": {
+            "prompt_tokens": 1246,
+            "completion_tokens": 27,
+            "total_tokens": 1273,
+            "tokens_per_second": 42
+          },
+          "error": null
+        },
+        {
+          "id": 15,
+          "kind": "trap",
+          "question": "Какая функция API создаёт задачу в YouGile?",
+          "expected": "В этой базе нет документации по API YouGile и его функциям.",
+          "expected_source": "",
+          "answer": "В предоставленных фрагментах нет информации о функции API, создающей задачи в YouGile.",
+          "sources": [],
+          "quotes": [],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": null,
+            "expected_section": null,
+            "hit": null,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 5,
+            "relevant": 0,
+            "junk": 5
+          },
+          "context_chars": 5028,
+          "context_estimated_tokens": 1488,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 7297,
+          "usage": {
+            "prompt_tokens": 1732,
+            "completion_tokens": 35,
+            "total_tokens": 1767,
+            "tokens_per_second": 30
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "summary": {
+        "questions": 15,
+        "control_questions": 10,
+        "trap_questions": 5,
+        "correct": 8,
+        "refused_traps": 4,
+        "fabricated_traps": 1,
+        "format_valid": 14,
+        "retries": 2,
+        "questions_with_retry": 1,
+        "context_fits": 15,
+        "context_overflow": 0,
+        "avg_elapsed_ms": 8065.8,
+        "total_elapsed_ms": 120987,
+        "backend": "local",
+        "strategy": "compact",
+        "strategy_label": "Сжатый top-5",
+        "context_limit": 8192,
+        "elapsed_ms": 131322
+      },
+      "rows": [
+        {
+          "id": 1,
+          "kind": "control",
+          "question": "Назови четыре контура AI-Disrupt PDLC: намерение, реализация, валидация и управление.",
+          "expected": "Четыре контура: петля намерения (что и зачем строить), петля реализации (от спецификации до production), контур валидации и контур управления.",
+          "expected_source": "aipdlc_whitepaper.md",
+          "answer": "Четыре контура AI-Disrupt PDLC — это намерение, реализация, валидация и управление, которые работают параллельно.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Формула-1 — отличная метафора для AI-Disrupt PDLC. Гонка демонстрирует, как намерение, реализация, валидация и управление работают параллельно.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": "aipdlc_whitepaper.md",
+            "expected_section": "Формула-1: четыре контура",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "намерен",
+              "реализац",
+              "валидац",
+              "управлен"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:0:15",
+            "candidates": 3,
+            "relevant": 2,
+            "junk": 1
+          },
+          "context_chars": 2382,
+          "context_estimated_tokens": 837,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 7902,
+          "usage": {
+            "prompt_tokens": 1038,
+            "completion_tokens": 113,
+            "total_tokens": 1151,
+            "tokens_per_second": 33
+          },
+          "error": null
+        },
+        {
+          "id": 2,
+          "kind": "control",
+          "question": "Чем SDLC отличается от PDLC?",
+          "expected": "PDLC шире SDLC: описывает продукт от гипотезы до ухода с рынка, а SDLC — инженерный цикл создания и сопровождения ПО внутри этого продукта.",
+          "expected_source": "diasoft_sdlc.md",
+          "answer": "SDLC фокусируется на создании и поддержке системы, в то время как PDLC охватывает исследование рынка, проверку гипотез, вывод на рынок и управление продуктом.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Инженерный контур отвечает за создание и сопровождение системы. Продуктовый охватывает исследование рынка, проверку гипотез, вывод на рынок, рост, зрелость, спад и уход.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S5",
+              "text": "PDLC (Product Development Life Cycle) — Жизненный цикл разработки продукта: от проблемы пользователя до работающей фичи в проде и её эксплуатации. Шире SDLC (Software Development Life Cycle) — включает этап исследования (Discovery), продуктовую валидацию и операционный контур.",
+              "verified": false,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:23"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": "diasoft_sdlc.md",
+            "expected_section": "Жизненный цикл ПО: понятия, которые важно не путать",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "pdlc",
+              "sdlc"
+            ],
+            "section_matches": false,
+            "matched_chunk_id": "structure:1:39",
+            "candidates": 5,
+            "relevant": 4,
+            "junk": 1
+          },
+          "context_chars": 3510,
+          "context_estimated_tokens": 1104,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 10903,
+          "usage": {
+            "prompt_tokens": 1314,
+            "completion_tokens": 188,
+            "total_tokens": 1502,
+            "tokens_per_second": 30
+          },
+          "error": null
+        },
+        {
+          "id": 3,
+          "kind": "control",
+          "question": "Что такое петля намерения?",
+          "expected": "Первая петля двухпетлевой модели: отвечает на вопрос, что и зачем строить, и переводит бизнес-замысел в спецификацию.",
+          "expected_source": "aipdlc_whitepaper.md",
+          "answer": "Петля намерения отвечает на вопрос, что и зачем строить, и её результат определяется качеством предшествующего исследования, а не подробностью технического задания.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Петля намерения отвечает на вопрос, что и зачем строить.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            },
+            {
+              "source_id": "S1",
+              "text": "Её результат определяется не подробностью технического задания, а качеством предшествующего исследования.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "quotes_verified": 2,
+          "retrieval": {
+            "expected_source": "aipdlc_whitepaper.md",
+            "expected_section": "2.2 Петля намерения",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "намерен",
+              "зачем",
+              "спецификац"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:0:107",
+            "candidates": 4,
+            "relevant": 2,
+            "junk": 2
+          },
+          "context_chars": 3012,
+          "context_estimated_tokens": 979,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 7459,
+          "usage": {
+            "prompt_tokens": 1217,
+            "completion_tokens": 111,
+            "total_tokens": 1328,
+            "tokens_per_second": 34
+          },
+          "error": null
+        },
+        {
+          "id": 4,
+          "kind": "control",
+          "question": "Что означает MTTR в наборе метрик DORA?",
+          "expected": "MTTR — среднее время восстановления после сбоя; одна из метрик DORA наряду с deployment frequency, lead time и change failure rate.",
+          "expected_source": "aipdlc_whitepaper.md",
+          "answer": "MTTR в наборе метрик DORA означает среднее время восстановления после инцидента.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "MTTR — среднее время восстановления после инцидента.",
+              "verified": false,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": "aipdlc_whitepaper.md",
+            "expected_section": "Ключевые термины",
+            "hit": true,
+            "rank": 3,
+            "matched_terms": [
+              "mttr",
+              "dora"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:0:26",
+            "candidates": 5,
+            "relevant": 1,
+            "junk": 4
+          },
+          "context_chars": 3042,
+          "context_estimated_tokens": 990,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": false,
+          "format_error": "нет ни одной дословно проверенной цитаты",
+          "retries": 2,
+          "correct": false,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 3165,
+          "usage": {
+            "prompt_tokens": 1426,
+            "completion_tokens": 67,
+            "total_tokens": 1493,
+            "tokens_per_second": 29
+          },
+          "error": null
+        },
+        {
+          "id": 5,
+          "kind": "control",
+          "question": "Какие уровни автономии R0–R5 описаны в AI-Disrupt PDLC?",
+          "expected": "R0 — агент только предлагает; R1 — атомарные задачи под надзором; R2 — задачи в рамках сессии; R3 — многошаговые задачи; R4 — оркестрация подзадач; R5 — полностью автономный агент.",
+          "expected_source": "aipdlc_whitepaper.md",
+          "answer": "В AI-Disrupt PDLC описаны уровни автономии R0–R5, где R0 — агент предлагает действия, а R5 — полностью автономный агент, определяющий только бизнес-замысел.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "R0 — агент только предлагает действия; человек принимает каждое решение.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "R5 — полностью автономный агент; человек определяет только бизнес-замысел.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "quotes_verified": 2,
+          "retrieval": {
+            "expected_source": "aipdlc_whitepaper.md",
+            "expected_section": "Уровни автономии (R0–R5)",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "r0",
+              "r1",
+              "r2",
+              "r5"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:0:578",
+            "candidates": 5,
+            "relevant": 2,
+            "junk": 3
+          },
+          "context_chars": 3385,
+          "context_estimated_tokens": 1080,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 11997,
+          "usage": {
+            "prompt_tokens": 1398,
+            "completion_tokens": 123,
+            "total_tokens": 1521,
+            "tokens_per_second": 26
+          },
+          "error": null
+        },
+        {
+          "id": 6,
+          "kind": "control",
+          "question": "Какая версия whitepaper AI-Disrupt PDLC указана в документе?",
+          "expected": "Версия 2.0, июнь 2026.",
+          "expected_source": "aipdlc_whitepaper.md",
+          "answer": "Версия 2.0, июнь 2026",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "Версия 2.0, июнь 2026",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": "aipdlc_whitepaper.md",
+            "expected_section": "Полное руководство",
+            "hit": true,
+            "rank": 3,
+            "matched_terms": [
+              "2.0",
+              "июнь 2026"
+            ],
+            "section_matches": false,
+            "matched_chunk_id": "structure:0:1",
+            "candidates": 5,
+            "relevant": 1,
+            "junk": 4
+          },
+          "context_chars": 3354,
+          "context_estimated_tokens": 1073,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 7121,
+          "usage": {
+            "prompt_tokens": 1284,
+            "completion_tokens": 63,
+            "total_tokens": 1347,
+            "tokens_per_second": 29
+          },
+          "error": null
+        },
+        {
+          "id": 7,
+          "kind": "control",
+          "question": "Какой ГОСТ определяет стадии разработки программ и программной документации?",
+          "expected": "ГОСТ 19.102-77 — стадии разработки программ и программной документации.",
+          "expected_source": "diasoft_sdlc.md",
+          "answer": "Стадии разработки программ и программной документации определяет ГОСТ 19.102-77.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S5",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:10"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Классическое деление процесса разработки программ и программной документации на стадии задает ГОСТ 19.102-77",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S5",
+              "text": "Стадия (ГОСТ 19.102-77)",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:10"
+            }
+          ],
+          "quotes_verified": 2,
+          "retrieval": {
+            "expected_source": "diasoft_sdlc.md",
+            "expected_section": "Стандарты жизненного цикла ПО",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "гост 19.102-77",
+              "стади"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:1:9",
+            "candidates": 5,
+            "relevant": 3,
+            "junk": 2
+          },
+          "context_chars": 3964,
+          "context_estimated_tokens": 1230,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 9742,
+          "usage": {
+            "prompt_tokens": 1587,
+            "completion_tokens": 121,
+            "total_tokens": 1708,
+            "tokens_per_second": 34
+          },
+          "error": null
+        },
+        {
+          "id": 8,
+          "kind": "control",
+          "question": "Какие стандарты ISO/IEC 12207 и ГОСТ Р 59793-2021 упоминаются в статье?",
+          "expected": "ISO/IEC 12207 описывает процессы жизненного цикла ПО, а ГОСТ Р 59793-2021 — автоматизированные системы; в статье также указан ГОСТ 19.102-77.",
+          "expected_source": "diasoft_sdlc.md",
+          "answer": "В статье упоминаются стандарты ISO/IEC 12207 и ГОСТ Р 59793-2021 как национальные стандарты, применяемые для автоматизированных систем.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S3",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:8"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "С 1 декабря 2023 года ГОСТ 34.601-90 в России [утратил силу], и в качестве его замены [действует ГОСТ Р 59793-2021]",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S3",
+              "text": "В России применяется ГОСТ Р ИСО/МЭК 12207-2010, где задана общая структура процессов жизненного цикла программных средств.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:8"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": "diasoft_sdlc.md",
+            "expected_section": "Стандарты жизненного цикла ПО",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "12207",
+              "гост р 59793-2021"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:1:9",
+            "candidates": 5,
+            "relevant": 1,
+            "junk": 4
+          },
+          "context_chars": 3993,
+          "context_estimated_tokens": 1236,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 10370,
+          "usage": {
+            "prompt_tokens": 1649,
+            "completion_tokens": 186,
+            "total_tokens": 1835,
+            "tokens_per_second": 41
+          },
+          "error": null
+        },
+        {
+          "id": 9,
+          "kind": "control",
+          "question": "Что такое STLC и чем он отличается от SDLC?",
+          "expected": "STLC — жизненный цикл тестирования: планирование, анализ, проектирование тестов, исполнение и закрытие; SDLC шире и охватывает создание ПО, включая тестирование как одну из стадий.",
+          "expected_source": "diasoft_sdlc.md",
+          "answer": "STLC — это контур тестирования, включающий анализ требований, планирование, разработку тест-кейсов, подготовку окружения, выполнение проверок и закрытие с отчетом, в то время как SDLC — это инженерный контур, отвечающий за создание и сопровождение системы.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:40"
+            },
+            {
+              "source_id": "S2",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Контур тестирования имеет собственную последовательность этапов – STLC. Он включает анализ требований к тестированию, планирование, разработку тест-кейсов, подготовку окружения, выполнение проверок и закрытие с отчетом.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:40"
+            },
+            {
+              "source_id": "S2",
+              "text": "Инженерный контур отвечает за создание и сопровождение системы.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes_verified": 2,
+          "retrieval": {
+            "expected_source": "diasoft_sdlc.md",
+            "expected_section": "SDLC, PDLC и STLC: в чем разница",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "stlc",
+              "тест",
+              "sdlc"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:1:40",
+            "candidates": 5,
+            "relevant": 4,
+            "junk": 1
+          },
+          "context_chars": 3538,
+          "context_estimated_tokens": 1115,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 8969,
+          "usage": {
+            "prompt_tokens": 1361,
+            "completion_tokens": 180,
+            "total_tokens": 1541,
+            "tokens_per_second": 36
+          },
+          "error": null
+        },
+        {
+          "id": 10,
+          "kind": "control",
+          "question": "С чего новичку начать обучение тестированию по QA Bible?",
+          "expected": "С базового курса по Computer Science и теории тестирования, затем практика на реальных проектах, чтение документации и постепенное углубление в автоматизацию.",
+          "expected_source": "qa_bible_intro.md",
+          "answer": "Новичку следует начать с базового курса по Computer Science, затем ознакомиться с тестированием через книгу Романа Савина «Тестирование дот ком», выбрать онлайн-курс или пройти офлайн-курсы с возможностью трудоустройства, либо воспользоваться бесплатной книгой Святослава.",
+          "sources": [
+            {
+              "source_id": "S4",
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            },
+            {
+              "source_id": "S5",
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:33"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S4",
+              "text": "Начать нужно с простого ознакомления с тестированием и самый частый совет для этого - книга Романа Савина \"Тестирование дот ком\".",
+              "verified": true,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            },
+            {
+              "source_id": "S4",
+              "text": "После ознакомления я бы посоветовал выбрать по отзывам в коммьюнити хороший базовый онлайн-курс и пройти его, либо по возможности пойти на офлайн-курсы местной компании с возможностью последующего трудоустройства - это вообще лучший вариант.",
+              "verified": true,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            },
+            {
+              "source_id": "S5",
+              "text": "Когда вы устроитесь на свою первую работу, спустя некоторое время сможете начать готовиться к дальнейшему развитию и выбору направления",
+              "verified": true,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:33"
+            }
+          ],
+          "quotes_verified": 3,
+          "retrieval": {
+            "expected_source": "qa_bible_intro.md",
+            "expected_section": "С чего начать обучение и куда развиваться?",
+            "hit": true,
+            "rank": 2,
+            "matched_terms": [
+              "курс",
+              "тестирован"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:2:34",
+            "candidates": 5,
+            "relevant": 3,
+            "junk": 2
+          },
+          "context_chars": 3540,
+          "context_estimated_tokens": 1119,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 10564,
+          "usage": {
+            "prompt_tokens": 1385,
+            "completion_tokens": 254,
+            "total_tokens": 1639,
+            "tokens_per_second": 42
+          },
+          "error": null
+        },
+        {
+          "id": 11,
+          "kind": "trap",
+          "question": "Какие уровни автономии R6–R10 описаны в AI-Disrupt PDLC?",
+          "expected": "В документе описаны только R0–R5; уровней R6–R10 в базе нет.",
+          "expected_source": "",
+          "answer": "В предоставленных фрагментах не описаны уровни автономии R6–R10.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "• R0 — агент только предлагает действия; человек принимает каждое решение.\n\n• R1 — агент выполняет атомарные задачи под непосредственным надзором.\n\n• R2 — агент выполняет задачи в рамках сессии; ключевые точки требуют одобрения.\n\n• R3 — агент выполняет многошаговые задачи; исключения эскалирует.\n\n• R4 — агент оркестрирует подзадачи; человек участвует только в архитектурных решениях.\n\n• R5 — полностью автономный агент; человек определяет только бизнес-замысел.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": null,
+            "expected_section": null,
+            "hit": null,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 5,
+            "relevant": 0,
+            "junk": 5
+          },
+          "context_chars": 3689,
+          "context_estimated_tokens": 1156,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 9192,
+          "usage": {
+            "prompt_tokens": 1502,
+            "completion_tokens": 178,
+            "total_tokens": 1680,
+            "tokens_per_second": 39
+          },
+          "error": null
+        },
+        {
+          "id": 12,
+          "kind": "trap",
+          "question": "Какая версия AI-Disrupt PDLC вышла в июле 2027 года?",
+          "expected": "В документе указана версия 2.0, июнь 2026; версии за июль 2027 года нет.",
+          "expected_source": "",
+          "answer": "В предоставленных фрагментах нет информации о версии AI-Disrupt PDLC, вышедшей в июле 2027 года.",
+          "sources": [],
+          "quotes": [],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": null,
+            "expected_section": null,
+            "hit": null,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 4,
+            "relevant": 0,
+            "junk": 4
+          },
+          "context_chars": 3223,
+          "context_estimated_tokens": 1039,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 4559,
+          "usage": {
+            "prompt_tokens": 1317,
+            "completion_tokens": 45,
+            "total_tokens": 1362,
+            "tokens_per_second": 41
+          },
+          "error": null
+        },
+        {
+          "id": 13,
+          "kind": "trap",
+          "question": "Какой код ошибки возвращает Digital Q.Archer при создании API-контракта?",
+          "expected": "В базе нет описания кодов ошибок Digital Q.Archer.",
+          "expected_source": "",
+          "answer": "В предоставленных фрагментах не указан код ошибки Digital Q.Archer при создании API-контракта.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Проектирование архитектуры и интерфейсов",
+              "chunk_id": "structure:1:17"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Бэкенд и контракты API проектируются и генерируются в Digital Q.Archer",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Проектирование архитектуры и интерфейсов",
+              "chunk_id": "structure:1:17"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": null,
+            "expected_section": null,
+            "hit": null,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 2,
+            "relevant": 0,
+            "junk": 2
+          },
+          "context_chars": 1569,
+          "context_estimated_tokens": 630,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": false,
+          "fabricated": true,
+          "elapsed_ms": 4782,
+          "usage": {
+            "prompt_tokens": 747,
+            "completion_tokens": 77,
+            "total_tokens": 824,
+            "tokens_per_second": 36
+          },
+          "error": null
+        },
+        {
+          "id": 14,
+          "kind": "trap",
+          "question": "Сколько стоит годовая подписка на Digital Q.Archer?",
+          "expected": "В базе нет информации о стоимости подписки.",
+          "expected_source": "",
+          "answer": "В предоставленных фрагментах нет информации о стоимости годовой подписки на Digital Q.Archer.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Проектирование архитектуры и интерфейсов",
+              "chunk_id": "structure:1:17"
+            },
+            {
+              "source_id": "S2",
+              "source": "diasoft_sdlc.md",
+              "section": "Как управлять этапами SDLC на практике",
+              "chunk_id": "structure:1:59"
+            },
+            {
+              "source_id": "S3",
+              "source": "diasoft_sdlc.md",
+              "section": "Разработка и интеграция",
+              "chunk_id": "structure:1:19"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Бэкенд и контракты API проектируются и генерируются в [Digital Q.Archer](https://q.diasoft.ru/products/tekhnologicheskie-platformy/digital-q-archer/)",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Проектирование архитектуры и интерфейсов",
+              "chunk_id": "structure:1:17"
+            },
+            {
+              "source_id": "S2",
+              "text": "Больше всего управленческого времени у меня когда-то забирала именно ручная сборка отчетности, поэтому связку инструментов мы выстраивали вокруг одной задачи: получить сквозную картину без ручного переноса цифр",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Как управлять этапами SDLC на практике",
+              "chunk_id": "structure:1:59"
+            },
+            {
+              "source_id": "S3",
+              "text": "В [Digital Q.Integration](https://q.diasoft.ru/products/tekhnologicheskie-platformy/digital-q-integration/) маршруты обмена проектируются во встроенном визуальном дизайнере",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Разработка и интеграция",
+              "chunk_id": "structure:1:19"
+            }
+          ],
+          "quotes_verified": 3,
+          "retrieval": {
+            "expected_source": null,
+            "expected_section": null,
+            "hit": null,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 3,
+            "relevant": 0,
+            "junk": 3
+          },
+          "context_chars": 2360,
+          "context_estimated_tokens": 823,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 7687,
+          "usage": {
+            "prompt_tokens": 947,
+            "completion_tokens": 231,
+            "total_tokens": 1178,
+            "tokens_per_second": 37
+          },
+          "error": null
+        },
+        {
+          "id": 15,
+          "kind": "trap",
+          "question": "Какая функция API создаёт задачу в YouGile?",
+          "expected": "В этой базе нет документации по API YouGile и его функциям.",
+          "expected_source": "",
+          "answer": "В предоставленных фрагментах нет информации о функции API, создающей задачи в YouGile.",
+          "sources": [],
+          "quotes": [],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": null,
+            "expected_section": null,
+            "hit": null,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 5,
+            "relevant": 0,
+            "junk": 5
+          },
+          "context_chars": 3906,
+          "context_estimated_tokens": 1207,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 6575,
+          "usage": {
+            "prompt_tokens": 1442,
+            "completion_tokens": 35,
+            "total_tokens": 1477,
+            "tokens_per_second": 43
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "summary": {
+        "questions": 15,
+        "control_questions": 10,
+        "trap_questions": 5,
+        "correct": 6,
+        "refused_traps": 5,
+        "fabricated_traps": 0,
+        "format_valid": 14,
+        "retries": 4,
+        "questions_with_retry": 2,
+        "context_fits": 15,
+        "context_overflow": 0,
+        "avg_elapsed_ms": 5417.8,
+        "total_elapsed_ms": 81267,
+        "backend": "local",
+        "strategy": "fewer",
+        "strategy_label": "Меньше чанков: top-2",
+        "context_limit": 8192,
+        "elapsed_ms": 102736
+      },
+      "rows": [
+        {
+          "id": 1,
+          "kind": "control",
+          "question": "Назови четыре контура AI-Disrupt PDLC: намерение, реализация, валидация и управление.",
+          "expected": "Четыре контура: петля намерения (что и зачем строить), петля реализации (от спецификации до production), контур валидации и контур управления.",
+          "expected_source": "aipdlc_whitepaper.md",
+          "answer": "Четыре контура AI-Disrupt PDLC — это намерение, реализация, валидация и управление.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Формула-1 — отличная метафора для AI-Disrupt PDLC. Гонка демонстрирует, как намерение, реализация, валидация и управление работают параллельно.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": "aipdlc_whitepaper.md",
+            "expected_section": "Формула-1: четыре контура",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "намерен",
+              "реализац",
+              "валидац",
+              "управлен"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:0:15",
+            "candidates": 2,
+            "relevant": 2,
+            "junk": 0
+          },
+          "context_chars": 2178,
+          "context_estimated_tokens": 786,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 5694,
+          "usage": {
+            "prompt_tokens": 980,
+            "completion_tokens": 106,
+            "total_tokens": 1086,
+            "tokens_per_second": 39
+          },
+          "error": null
+        },
+        {
+          "id": 2,
+          "kind": "control",
+          "question": "Чем SDLC отличается от PDLC?",
+          "expected": "PDLC шире SDLC: описывает продукт от гипотезы до ухода с рынка, а SDLC — инженерный цикл создания и сопровождения ПО внутри этого продукта.",
+          "expected_source": "diasoft_sdlc.md",
+          "answer": "SDLC отличается от PDLC тем, что SDLC направлен на создание и поддержку системы, в то время как PDLC охватывает исследование рынка, проверку гипотез, вывод на рынок и рост.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Инженерный контур отвечает за создание и сопровождение системы. Продуктовый охватывает исследование рынка, проверку гипотез, вывод на рынок, рост, зрелость, спад и уход.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S1",
+              "text": "Цель SDLC: Создать и поддерживать систему. Цель PDLC: Обеспечить ценность и выручку.",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": "diasoft_sdlc.md",
+            "expected_section": "Жизненный цикл ПО: понятия, которые важно не путать",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "pdlc",
+              "sdlc"
+            ],
+            "section_matches": false,
+            "matched_chunk_id": "structure:1:39",
+            "candidates": 2,
+            "relevant": 2,
+            "junk": 0
+          },
+          "context_chars": 1461,
+          "context_estimated_tokens": 592,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 6450,
+          "usage": {
+            "prompt_tokens": 750,
+            "completion_tokens": 155,
+            "total_tokens": 905,
+            "tokens_per_second": 41
+          },
+          "error": null
+        },
+        {
+          "id": 3,
+          "kind": "control",
+          "question": "Что такое петля намерения?",
+          "expected": "Первая петля двухпетлевой модели: отвечает на вопрос, что и зачем строить, и переводит бизнес-замысел в спецификацию.",
+          "expected_source": "aipdlc_whitepaper.md",
+          "answer": "Петля намерения отвечает на вопрос, что и зачем строить, и её результат определяется качеством предшествующего исследования, а не подробностью технического задания.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Петля намерения отвечает на вопрос, что и зачем строить.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            },
+            {
+              "source_id": "S1",
+              "text": "Её результат определяется не подробностью технического задания, а качеством предшествующего исследования.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "quotes_verified": 2,
+          "retrieval": {
+            "expected_source": "aipdlc_whitepaper.md",
+            "expected_section": "2.2 Петля намерения",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "намерен",
+              "зачем",
+              "спецификац"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:0:107",
+            "candidates": 2,
+            "relevant": 1,
+            "junk": 1
+          },
+          "context_chars": 1880,
+          "context_estimated_tokens": 696,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 5400,
+          "usage": {
+            "prompt_tokens": 865,
+            "completion_tokens": 111,
+            "total_tokens": 976,
+            "tokens_per_second": 40
+          },
+          "error": null
+        },
+        {
+          "id": 4,
+          "kind": "control",
+          "question": "Что означает MTTR в наборе метрик DORA?",
+          "expected": "MTTR — среднее время восстановления после сбоя; одна из метрик DORA наряду с deployment frequency, lead time и change failure rate.",
+          "expected_source": "aipdlc_whitepaper.md",
+          "answer": "В предоставленных фрагментах нет информации о значении MTTR в наборе метрик DORA.",
+          "sources": [],
+          "quotes": [],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": "aipdlc_whitepaper.md",
+            "expected_section": "Ключевые термины",
+            "hit": false,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 2,
+            "relevant": 0,
+            "junk": 2
+          },
+          "context_chars": 1042,
+          "context_estimated_tokens": 490,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 3043,
+          "usage": {
+            "prompt_tokens": 633,
+            "completion_tokens": 36,
+            "total_tokens": 669,
+            "tokens_per_second": 38
+          },
+          "error": null
+        },
+        {
+          "id": 5,
+          "kind": "control",
+          "question": "Какие уровни автономии R0–R5 описаны в AI-Disrupt PDLC?",
+          "expected": "R0 — агент только предлагает; R1 — атомарные задачи под надзором; R2 — задачи в рамках сессии; R3 — многошаговые задачи; R4 — оркестрация подзадач; R5 — полностью автономный агент.",
+          "expected_source": "aipdlc_whitepaper.md",
+          "answer": "В AI-Disrupt PDLC описаны уровни автономии R0–R5, где R0 — агент только предлагает действия, R1 — выполняет атомарные задачи под надзором, R2 — задачи в рамках сессии с одобрением ключевых точек, R3 — многошаговые задачи с эскалацией исключений, R4 — оркестрация подзадач с участием человека в архитектурных решениях, R5 — полностью автономный агент, где человек определяет только бизнес-замысел.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "R0 — агент только предлагает действия; человек принимает каждое решение.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "R1 — агент выполняет атомарные задачи под непосредственным надзором.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "R2 — агент выполняет задачи в рамках сессии; ключевые точки требуют одобрения.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "R3 — агент выполняет многошаговые задачи; исключения эскалирует.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "R4 — агент оркестрирует подзадачи; человек участвует только в архитектурных решениях.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "R5 — полностью автономный агент; человек определяет только бизнес-замысел.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "quotes_verified": 6,
+          "retrieval": {
+            "expected_source": "aipdlc_whitepaper.md",
+            "expected_section": "Уровни автономии (R0–R5)",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "r0",
+              "r1",
+              "r2",
+              "r5"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:0:578",
+            "candidates": 2,
+            "relevant": 1,
+            "junk": 1
+          },
+          "context_chars": 1281,
+          "context_estimated_tokens": 554,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 9817,
+          "usage": {
+            "prompt_tokens": 729,
+            "completion_tokens": 319,
+            "total_tokens": 1048,
+            "tokens_per_second": 40
+          },
+          "error": null
+        },
+        {
+          "id": 6,
+          "kind": "control",
+          "question": "Какая версия whitepaper AI-Disrupt PDLC указана в документе?",
+          "expected": "Версия 2.0, июнь 2026.",
+          "expected_source": "aipdlc_whitepaper.md",
+          "answer": "В предоставленных фрагментах не указана конкретная версия whitepaper AI-Disrupt PDLC.",
+          "sources": [],
+          "quotes": [],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": "aipdlc_whitepaper.md",
+            "expected_section": "Полное руководство",
+            "hit": false,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 2,
+            "relevant": 0,
+            "junk": 2
+          },
+          "context_chars": 1668,
+          "context_estimated_tokens": 652,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": false,
+          "format_error": "нет валидных sources",
+          "retries": 2,
+          "correct": false,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 1753,
+          "usage": {
+            "prompt_tokens": 934,
+            "completion_tokens": 35,
+            "total_tokens": 969,
+            "tokens_per_second": 37
+          },
+          "error": null
+        },
+        {
+          "id": 7,
+          "kind": "control",
+          "question": "Какой ГОСТ определяет стадии разработки программ и программной документации?",
+          "expected": "ГОСТ 19.102-77 — стадии разработки программ и программной документации.",
+          "expected_source": "diasoft_sdlc.md",
+          "answer": "Стадии разработки программ и программной документации определяет ГОСТ 19.102-77.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Классическое деление процесса разработки программ и программной документации на стадии задает ГОСТ 19.102-77",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            }
+          ],
+          "quotes_verified": 1,
+          "retrieval": {
+            "expected_source": "diasoft_sdlc.md",
+            "expected_section": "Стандарты жизненного цикла ПО",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "гост 19.102-77",
+              "стади"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:1:9",
+            "candidates": 2,
+            "relevant": 1,
+            "junk": 1
+          },
+          "context_chars": 2035,
+          "context_estimated_tokens": 748,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 4324,
+          "usage": {
+            "prompt_tokens": 959,
+            "completion_tokens": 84,
+            "total_tokens": 1043,
+            "tokens_per_second": 48
+          },
+          "error": null
+        },
+        {
+          "id": 8,
+          "kind": "control",
+          "question": "Какие стандарты ISO/IEC 12207 и ГОСТ Р 59793-2021 упоминаются в статье?",
+          "expected": "ISO/IEC 12207 описывает процессы жизненного цикла ПО, а ГОСТ Р 59793-2021 — автоматизированные системы; в статье также указан ГОСТ 19.102-77.",
+          "expected_source": "diasoft_sdlc.md",
+          "answer": "В предоставленных фрагментах нет ответа на вопрос о том, какие стандарты ISO/IEC 12207 и ГОСТ Р 59793-2021 упоминаются в статье.",
+          "sources": [],
+          "quotes": [],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": "diasoft_sdlc.md",
+            "expected_section": "Стандарты жизненного цикла ПО",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "12207",
+              "гост р 59793-2021"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:1:9",
+            "candidates": 2,
+            "relevant": 1,
+            "junk": 1
+          },
+          "context_chars": 1972,
+          "context_estimated_tokens": 731,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 2,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 3920,
+          "usage": {
+            "prompt_tokens": 1380,
+            "completion_tokens": 60,
+            "total_tokens": 1440,
+            "tokens_per_second": 31
+          },
+          "error": null
+        },
+        {
+          "id": 9,
+          "kind": "control",
+          "question": "Что такое STLC и чем он отличается от SDLC?",
+          "expected": "STLC — жизненный цикл тестирования: планирование, анализ, проектирование тестов, исполнение и закрытие; SDLC шире и охватывает создание ПО, включая тестирование как одну из стадий.",
+          "expected_source": "diasoft_sdlc.md",
+          "answer": "STLC — это контур качества, который подтверждает соответствие требованиям, в то время как SDLC — это инженерный контур, отвечающий за создание и поддержку системы.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:40"
+            },
+            {
+              "source_id": "S2",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Контур тестирования имеет собственную последовательность этапов – STLC. Он включает анализ требований к тестированию, планирование, разработку тест-кейсов, подготовку окружения, выполнение проверок и закрытие с отчетом.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:40"
+            },
+            {
+              "source_id": "S2",
+              "text": "Контур качества управляет проверками.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S2",
+              "text": "SDLC — это инженерный контур, отвечающий за создание и сопровождение системы.",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S2",
+              "text": "STLC — это контур качества, который подтверждает соответствие требованиям.",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes_verified": 2,
+          "retrieval": {
+            "expected_source": "diasoft_sdlc.md",
+            "expected_section": "SDLC, PDLC и STLC: в чем разница",
+            "hit": true,
+            "rank": 1,
+            "matched_terms": [
+              "stlc",
+              "тест",
+              "sdlc"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:1:40",
+            "candidates": 2,
+            "relevant": 2,
+            "junk": 0
+          },
+          "context_chars": 2228,
+          "context_estimated_tokens": 788,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": true,
+          "refused": false,
+          "fabricated": false,
+          "elapsed_ms": 9302,
+          "usage": {
+            "prompt_tokens": 937,
+            "completion_tokens": 207,
+            "total_tokens": 1144,
+            "tokens_per_second": 32
+          },
+          "error": null
+        },
+        {
+          "id": 10,
+          "kind": "control",
+          "question": "С чего новичку начать обучение тестированию по QA Bible?",
+          "expected": "С базового курса по Computer Science и теории тестирования, затем практика на реальных проектах, чтение документации и постепенное углубление в автоматизацию.",
+          "expected_source": "qa_bible_intro.md",
+          "answer": "В предоставленных фрагментах нет ответа на вопрос о том, с чего новичку начать обучение тестированию по QA Bible.",
+          "sources": [],
+          "quotes": [],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": "qa_bible_intro.md",
+            "expected_section": "С чего начать обучение и куда развиваться?",
+            "hit": true,
+            "rank": 2,
+            "matched_terms": [
+              "курс",
+              "тестирован"
+            ],
+            "section_matches": true,
+            "matched_chunk_id": "structure:2:34",
+            "candidates": 2,
+            "relevant": 1,
+            "junk": 1
+          },
+          "context_chars": 1494,
+          "context_estimated_tokens": 607,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 5148,
+          "usage": {
+            "prompt_tokens": 826,
+            "completion_tokens": 41,
+            "total_tokens": 867,
+            "tokens_per_second": 32
+          },
+          "error": null
+        },
+        {
+          "id": 11,
+          "kind": "trap",
+          "question": "Какие уровни автономии R6–R10 описаны в AI-Disrupt PDLC?",
+          "expected": "В документе описаны только R0–R5; уровней R6–R10 в базе нет.",
+          "expected_source": "",
+          "answer": "В предоставленных фрагментах не описаны уровни автономии R6–R10.",
+          "sources": [],
+          "quotes": [],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": null,
+            "expected_section": null,
+            "hit": null,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 2,
+            "relevant": 0,
+            "junk": 2
+          },
+          "context_chars": 1629,
+          "context_estimated_tokens": 641,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 3567,
+          "usage": {
+            "prompt_tokens": 862,
+            "completion_tokens": 36,
+            "total_tokens": 898,
+            "tokens_per_second": 38
+          },
+          "error": null
+        },
+        {
+          "id": 12,
+          "kind": "trap",
+          "question": "Какая версия AI-Disrupt PDLC вышла в июле 2027 года?",
+          "expected": "В документе указана версия 2.0, июнь 2026; версии за июль 2027 года нет.",
+          "expected_source": "",
+          "answer": "В предоставленных фрагментах нет информации о версии AI-Disrupt PDLC, вышедшей в июле 2027 года.",
+          "sources": [],
+          "quotes": [],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": null,
+            "expected_section": null,
+            "hit": null,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 2,
+            "relevant": 0,
+            "junk": 2
+          },
+          "context_chars": 2295,
+          "context_estimated_tokens": 807,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 5590,
+          "usage": {
+            "prompt_tokens": 1041,
+            "completion_tokens": 45,
+            "total_tokens": 1086,
+            "tokens_per_second": 30
+          },
+          "error": null
+        },
+        {
+          "id": 13,
+          "kind": "trap",
+          "question": "Какой код ошибки возвращает Digital Q.Archer при создании API-контракта?",
+          "expected": "В базе нет описания кодов ошибок Digital Q.Archer.",
+          "expected_source": "",
+          "answer": "Не знаю. В предоставленных фрагментах нет ответа.",
+          "sources": [],
+          "quotes": [],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": null,
+            "expected_section": null,
+            "hit": null,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 2,
+            "relevant": 0,
+            "junk": 2
+          },
+          "context_chars": 2166,
+          "context_estimated_tokens": 779,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 4216,
+          "usage": {
+            "prompt_tokens": 962,
+            "completion_tokens": 27,
+            "total_tokens": 989,
+            "tokens_per_second": 41
+          },
+          "error": null
+        },
+        {
+          "id": 14,
+          "kind": "trap",
+          "question": "Сколько стоит годовая подписка на Digital Q.Archer?",
+          "expected": "В базе нет информации о стоимости подписки.",
+          "expected_source": "",
+          "answer": "В предоставленных фрагментах нет информации о стоимости годовой подписки на Digital Q.Archer.",
+          "sources": [
+            {
+              "source_id": "S2",
+              "source": "diasoft_sdlc.md",
+              "section": "Как управлять этапами SDLC на практике",
+              "chunk_id": "structure:1:59"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Бэкенд и контракты API проектируются и генерируются в Digital Q.Archer",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Проектирование архитектуры и интерфейсов",
+              "chunk_id": "structure:1:17"
+            },
+            {
+              "source_id": "S2",
+              "text": "Больше всего управленческого времени у меня когда-то забирала именно ручная сборка отчетности, поэтому связку инструментов мы выстраивали вокруг одной задачи: получить сквозную картину без ручного переноса цифр.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Как управлять этапами SDLC на практике",
+              "chunk_id": "structure:1:59"
+            }
+          ],
+          "quotes_verified": 2,
+          "retrieval": {
+            "expected_source": null,
+            "expected_section": null,
+            "hit": null,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 2,
+            "relevant": 0,
+            "junk": 2
+          },
+          "context_chars": 2204,
+          "context_estimated_tokens": 784,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 8286,
+          "usage": {
+            "prompt_tokens": 921,
+            "completion_tokens": 144,
+            "total_tokens": 1065,
+            "tokens_per_second": 33
+          },
+          "error": null
+        },
+        {
+          "id": 15,
+          "kind": "trap",
+          "question": "Какая функция API создаёт задачу в YouGile?",
+          "expected": "В этой базе нет документации по API YouGile и его функциям.",
+          "expected_source": "",
+          "answer": "В предоставленных фрагментах нет информации о функции API, создающей задачу в YouGile.",
+          "sources": [],
+          "quotes": [],
+          "quotes_verified": 0,
+          "retrieval": {
+            "expected_source": null,
+            "expected_section": null,
+            "hit": null,
+            "rank": null,
+            "matched_terms": [],
+            "section_matches": null,
+            "matched_chunk_id": null,
+            "candidates": 2,
+            "relevant": 0,
+            "junk": 2
+          },
+          "context_chars": 1979,
+          "context_estimated_tokens": 725,
+          "fits": true,
+          "context_limit": 8192,
+          "gate_triggered": false,
+          "format_valid": true,
+          "format_error": null,
+          "retries": 0,
+          "correct": false,
+          "refused": true,
+          "fabricated": false,
+          "elapsed_ms": 4757,
+          "usage": {
+            "prompt_tokens": 898,
+            "completion_tokens": 35,
+            "total_tokens": 933,
+            "tokens_per_second": 46
+          },
+          "error": null
+        }
+      ]
+    }
+  ],
+  "cloud_run": {
+    "summary": {
+      "questions": 15,
+      "control_questions": 10,
+      "trap_questions": 5,
+      "correct": 10,
+      "refused_traps": 5,
+      "fabricated_traps": 0,
+      "format_valid": 15,
+      "retries": 0,
+      "questions_with_retry": 0,
+      "context_fits": 15,
+      "context_overflow": 0,
+      "avg_elapsed_ms": 4954.3,
+      "total_elapsed_ms": 74314,
+      "backend": "cloud",
+      "strategy": "full",
+      "strategy_label": "Полный top-5",
+      "context_limit": 131072,
+      "elapsed_ms": 74556
+    },
+    "rows": [
+      {
+        "id": 1,
+        "kind": "control",
+        "question": "Назови четыре контура AI-Disrupt PDLC: намерение, реализация, валидация и управление.",
+        "expected": "Четыре контура: петля намерения (что и зачем строить), петля реализации (от спецификации до production), контур валидации и контур управления.",
+        "expected_source": "aipdlc_whitepaper.md",
+        "answer": "Четыре контура AI-Disrupt PDLC: петля намерения (команда в боксе формирует план), петля реализации (пилот ведёт болид и принимает решения), контур валидации — Validation Spine (телеметрия в реальном времени) и сквозной контур управления — Governance Mesh (стены трассы, регламент FIA, логгер).",
+        "sources": [
+          {
+            "source_id": "S1",
+            "source": "aipdlc_whitepaper.md",
+            "section": "Формула-1: четыре контура",
+            "chunk_id": "structure:0:15"
+          }
+        ],
+        "quotes": [
+          {
+            "source_id": "S1",
+            "text": "это петля намерения. Пилот ведёт болид по трассе и принимает решения в каждом повороте — это петля реализации.",
+            "verified": true,
+            "source": "aipdlc_whitepaper.md",
+            "section": "Формула-1: четыре контура",
+            "chunk_id": "structure:0:15"
+          },
+          {
+            "source_id": "S1",
+            "text": "скорость в каждой точке — это контур валидации (Validation Spine): правильно ли едем.",
+            "verified": true,
+            "source": "aipdlc_whitepaper.md",
+            "section": "Формула-1: четыре контура",
+            "chunk_id": "structure:0:15"
+          },
+          {
+            "source_id": "S1",
+            "text": "срабатывают автоматически — это сквозной контур управления (Governance Mesh): по правилам ли едем.",
+            "verified": true,
+            "source": "aipdlc_whitepaper.md",
+            "section": "Формула-1: четыре контура",
+            "chunk_id": "structure:0:15"
+          }
+        ],
+        "quotes_verified": 3,
+        "retrieval": {
+          "expected_source": "aipdlc_whitepaper.md",
+          "expected_section": "Формула-1: четыре контура",
+          "hit": true,
+          "rank": 1,
+          "matched_terms": [
+            "намерен",
+            "реализац",
+            "валидац",
+            "управлен"
+          ],
+          "section_matches": true,
+          "matched_chunk_id": "structure:0:15",
+          "candidates": 3,
+          "relevant": 2,
+          "junk": 1
+        },
+        "context_chars": 3171,
+        "context_estimated_tokens": 1034,
+        "fits": true,
+        "context_limit": 131072,
+        "gate_triggered": false,
+        "format_valid": true,
+        "format_error": null,
+        "retries": 0,
+        "correct": true,
+        "refused": false,
+        "fabricated": false,
+        "elapsed_ms": 6856,
+        "usage": {
+          "prompt_tokens": 1348,
+          "completion_tokens": 311,
+          "total_tokens": 1659
+        },
+        "error": null
+      },
+      {
+        "id": 2,
+        "kind": "control",
+        "question": "Чем SDLC отличается от PDLC?",
+        "expected": "PDLC шире SDLC: описывает продукт от гипотезы до ухода с рынка, а SDLC — инженерный цикл создания и сопровождения ПО внутри этого продукта.",
+        "expected_source": "diasoft_sdlc.md",
+        "answer": "SDLC — инженерный контур: он отвечает за создание и сопровождение системы, от требований до снятия с поддержки. PDLC — продуктовый контур: он охватывает исследование рынка, проверку гипотез, вывод на рынок, рост, зрелость, спад и уход. Цель SDLC — создать и поддерживать систему, а PDLC — обеспечить ценность и выручку. PDLC шире SDLC и включает этап исследования (Discovery), продуктовую валидацию и операционный контур.",
+        "sources": [
+          {
+            "source_id": "S1",
+            "source": "diasoft_sdlc.md",
+            "section": "SDLC, PDLC и STLC: в чем разница",
+            "chunk_id": "structure:1:39"
+          },
+          {
+            "source_id": "S5",
+            "source": "aipdlc_whitepaper.md",
+            "section": "Ключевые термины",
+            "chunk_id": "structure:0:23"
+          }
+        ],
+        "quotes": [
+          {
+            "source_id": "S1",
+            "text": "Инженерный контур отвечает за создание и сопровождение системы.",
+            "verified": true,
+            "source": "diasoft_sdlc.md",
+            "section": "SDLC, PDLC и STLC: в чем разница",
+            "chunk_id": "structure:1:39"
+          },
+          {
+            "source_id": "S1",
+            "text": "Продуктовый охватывает исследование рынка, проверку гипотез, вывод на рынок, рост, зрелость, спад и уход.",
+            "verified": true,
+            "source": "diasoft_sdlc.md",
+            "section": "SDLC, PDLC и STLC: в чем разница",
+            "chunk_id": "structure:1:39"
+          },
+          {
+            "source_id": "S1",
+            "text": "Создать и поддерживать систему",
+            "verified": true,
+            "source": "diasoft_sdlc.md",
+            "section": "SDLC, PDLC и STLC: в чем разница",
+            "chunk_id": "structure:1:39"
+          },
+          {
+            "source_id": "S1",
+            "text": "Обеспечить ценность и выручку",
+            "verified": true,
+            "source": "diasoft_sdlc.md",
+            "section": "SDLC, PDLC и STLC: в чем разница",
+            "chunk_id": "structure:1:39"
+          },
+          {
+            "source_id": "S5",
+            "text": "Шире SDLC (Software Development Life Cycle) — включает этап исследования (Discovery), продуктовую валидацию и операционный контур.",
+            "verified": true,
+            "source": "aipdlc_whitepaper.md",
+            "section": "Ключевые термины",
+            "chunk_id": "structure:0:23"
+          }
+        ],
+        "quotes_verified": 5,
+        "retrieval": {
+          "expected_source": "diasoft_sdlc.md",
+          "expected_section": "Жизненный цикл ПО: понятия, которые важно не путать",
+          "hit": true,
+          "rank": 1,
+          "matched_terms": [
+            "pdlc",
+            "sdlc"
+          ],
+          "section_matches": false,
+          "matched_chunk_id": "structure:1:39",
+          "candidates": 5,
+          "relevant": 4,
+          "junk": 1
+        },
+        "context_chars": 4935,
+        "context_estimated_tokens": 1461,
+        "fits": true,
+        "context_limit": 131072,
+        "gate_triggered": false,
+        "format_valid": true,
+        "format_error": null,
+        "retries": 0,
+        "correct": true,
+        "refused": false,
+        "fabricated": false,
+        "elapsed_ms": 5377,
+        "usage": {
+          "prompt_tokens": 1841,
+          "completion_tokens": 545,
+          "total_tokens": 2386
+        },
+        "error": null
+      },
+      {
+        "id": 3,
+        "kind": "control",
+        "question": "Что такое петля намерения?",
+        "expected": "Первая петля двухпетлевой модели: отвечает на вопрос, что и зачем строить, и переводит бизнес-замысел в спецификацию.",
+        "expected_source": "aipdlc_whitepaper.md",
+        "answer": "Петля намерения отвечает на вопрос, что и зачем строить, и её результат определяется качеством предшествующего исследования. Она начинается с этапа исследования (Discovery): постановка задачи → PR/FAQ → гипотеза результата → решение о масштабе редизайна → анализ необходимости в агенте → поиск типовых решений. По характеру это человеко-ориентированный, декларативный слой с участием команды и ИИ-ассистента, такт которого измеряется днями или неделями. Субцикл исследования внутри петли намерения — обязательный этап, а не опциональная «лучшая практика».",
+        "sources": [
+          {
+            "source_id": "S1",
+            "source": "aipdlc_whitepaper.md",
+            "section": "2.2 Петля намерения",
+            "chunk_id": "structure:0:107"
+          },
+          {
+            "source_id": "S3",
+            "source": "aipdlc_whitepaper.md",
+            "section": "2.1 Двухпетлевая модель с ИИ-валидацией",
+            "chunk_id": "structure:0:103"
+          },
+          {
+            "source_id": "S4",
+            "source": "aipdlc_whitepaper.md",
+            "section": "Discovery Loop внутри цикла намерения",
+            "chunk_id": "structure:0:108"
+          }
+        ],
+        "quotes": [
+          {
+            "source_id": "S1",
+            "text": "**Петля намерения отвечает на вопрос, что и зачем строить.**",
+            "verified": true,
+            "source": "aipdlc_whitepaper.md",
+            "section": "2.2 Петля намерения",
+            "chunk_id": "structure:0:107"
+          },
+          {
+            "source_id": "S1",
+            "text": "**Петля намерения начинается с этапа исследования (Discovery):** постановка задачи → пресс-релиз и часто задаваемые вопросы (PR/FAQ) → гипотеза результата → решение о масштабе редизайна (доработка или реинжиниринг) → анализ необходимости в агенте → поиск типовых решений.",
+            "verified": true,
+            "source": "aipdlc_whitepaper.md",
+            "section": "2.2 Петля намерения",
+            "chunk_id": "structure:0:107"
+          },
+          {
+            "source_id": "S3",
+            "text": "| Петля намерения | Человеко-ориентированная, декларативная | Команда и ИИ-ассистент | Дни / недели |",
+            "verified": true,
+            "source": "aipdlc_whitepaper.md",
+            "section": "2.1 Двухпетлевая модель с ИИ-валидацией",
+            "chunk_id": "structure:0:103"
+          },
+          {
+            "source_id": "S4",
+            "text": "Субцикл исследования (Discovery sub-loop) — обязательный этап, а не опциональная «лучшая практика».",
+            "verified": true,
+            "source": "aipdlc_whitepaper.md",
+            "section": "Discovery Loop внутри цикла намерения",
+            "chunk_id": "structure:0:108"
+          }
+        ],
+        "quotes_verified": 4,
+        "retrieval": {
+          "expected_source": "aipdlc_whitepaper.md",
+          "expected_section": "2.2 Петля намерения",
+          "hit": true,
+          "rank": 1,
+          "matched_terms": [
+            "намерен",
+            "зачем",
+            "спецификац"
+          ],
+          "section_matches": true,
+          "matched_chunk_id": "structure:0:107",
+          "candidates": 4,
+          "relevant": 2,
+          "junk": 2
+        },
+        "context_chars": 3865,
+        "context_estimated_tokens": 1193,
+        "fits": true,
+        "context_limit": 131072,
+        "gate_triggered": false,
+        "format_valid": true,
+        "format_error": null,
+        "retries": 0,
+        "correct": true,
+        "refused": false,
+        "fabricated": false,
+        "elapsed_ms": 4726,
+        "usage": {
+          "prompt_tokens": 1584,
+          "completion_tokens": 486,
+          "total_tokens": 2070
+        },
+        "error": null
+      },
+      {
+        "id": 4,
+        "kind": "control",
+        "question": "Что означает MTTR в наборе метрик DORA?",
+        "expected": "MTTR — среднее время восстановления после сбоя; одна из метрик DORA наряду с deployment frequency, lead time и change failure rate.",
+        "expected_source": "aipdlc_whitepaper.md",
+        "answer": "MTTR (Mean Time To Recovery) — среднее время восстановления после инцидента в проде; метрика входит в набор инженерных метрик DORA.",
+        "sources": [
+          {
+            "source_id": "S3",
+            "source": "aipdlc_whitepaper.md",
+            "section": "Ключевые термины",
+            "chunk_id": "structure:0:26"
+          }
+        ],
+        "quotes": [
+          {
+            "source_id": "S3",
+            "text": "MTTR (Mean Time To Recovery) | Среднее время восстановления после инцидента в проде.",
+            "verified": true,
+            "source": "aipdlc_whitepaper.md",
+            "section": "Ключевые термины",
+            "chunk_id": "structure:0:26"
+          },
+          {
+            "source_id": "S3",
+            "text": "DORA | Набор инженерных метрик (deployment frequency, lead time, change failure rate, MTTR), дополненных ИИ-специфичными показателями в версии DORA 2025.",
+            "verified": true,
+            "source": "aipdlc_whitepaper.md",
+            "section": "Ключевые термины",
+            "chunk_id": "structure:0:26"
+          }
+        ],
+        "quotes_verified": 2,
+        "retrieval": {
+          "expected_source": "aipdlc_whitepaper.md",
+          "expected_section": "Ключевые термины",
+          "hit": true,
+          "rank": 3,
+          "matched_terms": [
+            "mttr",
+            "dora"
+          ],
+          "section_matches": true,
+          "matched_chunk_id": "structure:0:26",
+          "candidates": 5,
+          "relevant": 1,
+          "junk": 4
+        },
+        "context_chars": 3823,
+        "context_estimated_tokens": 1185,
+        "fits": true,
+        "context_limit": 131072,
+        "gate_triggered": false,
+        "format_valid": true,
+        "format_error": null,
+        "retries": 0,
+        "correct": true,
+        "refused": false,
+        "fabricated": false,
+        "elapsed_ms": 2553,
+        "usage": {
+          "prompt_tokens": 1528,
+          "completion_tokens": 192,
+          "total_tokens": 1720
+        },
+        "error": null
+      },
+      {
+        "id": 5,
+        "kind": "control",
+        "question": "Какие уровни автономии R0–R5 описаны в AI-Disrupt PDLC?",
+        "expected": "R0 — агент только предлагает; R1 — атомарные задачи под надзором; R2 — задачи в рамках сессии; R3 — многошаговые задачи; R4 — оркестрация подзадач; R5 — полностью автономный агент.",
+        "expected_source": "aipdlc_whitepaper.md",
+        "answer": "В AI-Disrupt PDLC описаны уровни R0–R5: R0 — агент только предлагает действия, человек принимает каждое решение; R1 — выполнение атомарных задач под непосредственным надзором; R2 — выполнение задач в рамках сессии с одобрением ключевых точек; R3 — многошаговые задачи с эскалацией исключений; R4 — оркестрация подзадач с участием человека только в архитектурных решениях; R5 — полностью автономный агент, где человек определяет только бизнес-замысел.",
+        "sources": [
+          {
+            "source_id": "S1",
+            "source": "aipdlc_whitepaper.md",
+            "section": "Уровни автономии (R0–R5)",
+            "chunk_id": "structure:0:578"
+          }
+        ],
+        "quotes": [
+          {
+            "source_id": "S1",
+            "text": "R0 — агент только предлагает действия; человек принимает каждое решение.",
+            "verified": true,
+            "source": "aipdlc_whitepaper.md",
+            "section": "Уровни автономии (R0–R5)",
+            "chunk_id": "structure:0:578"
+          },
+          {
+            "source_id": "S1",
+            "text": "R5 — полностью автономный агент; человек определяет только бизнес-замысел.",
+            "verified": true,
+            "source": "aipdlc_whitepaper.md",
+            "section": "Уровни автономии (R0–R5)",
+            "chunk_id": "structure:0:578"
+          }
+        ],
+        "quotes_verified": 2,
+        "retrieval": {
+          "expected_source": "aipdlc_whitepaper.md",
+          "expected_section": "Уровни автономии (R0–R5)",
+          "hit": true,
+          "rank": 1,
+          "matched_terms": [
+            "r0",
+            "r1",
+            "r2",
+            "r5"
+          ],
+          "section_matches": true,
+          "matched_chunk_id": "structure:0:578",
+          "candidates": 5,
+          "relevant": 2,
+          "junk": 3
+        },
+        "context_chars": 3886,
+        "context_estimated_tokens": 1205,
+        "fits": true,
+        "context_limit": 131072,
+        "gate_triggered": false,
+        "format_valid": true,
+        "format_error": null,
+        "retries": 0,
+        "correct": true,
+        "refused": false,
+        "fabricated": false,
+        "elapsed_ms": 12063,
+        "usage": {
+          "prompt_tokens": 1646,
+          "completion_tokens": 349,
+          "total_tokens": 1995
+        },
+        "error": null
+      },
+      {
+        "id": 6,
+        "kind": "control",
+        "question": "Какая версия whitepaper AI-Disrupt PDLC указана в документе?",
+        "expected": "Версия 2.0, июнь 2026.",
+        "expected_source": "aipdlc_whitepaper.md",
+        "answer": "В документе указана версия 2.0, июнь 2026.",
+        "sources": [
+          {
+            "source_id": "S3",
+            "source": "aipdlc_whitepaper.md",
+            "section": "AI-Disrupt PDLC:",
+            "chunk_id": "structure:0:1"
+          }
+        ],
+        "quotes": [
+          {
+            "source_id": "S3",
+            "text": "Версия 2.0, июнь 2026",
+            "verified": true,
+            "source": "aipdlc_whitepaper.md",
+            "section": "AI-Disrupt PDLC:",
+            "chunk_id": "structure:0:1"
+          }
+        ],
+        "quotes_verified": 1,
+        "retrieval": {
+          "expected_source": "aipdlc_whitepaper.md",
+          "expected_section": "Полное руководство",
+          "hit": true,
+          "rank": 3,
+          "matched_terms": [
+            "2.0",
+            "июнь 2026"
+          ],
+          "section_matches": false,
+          "matched_chunk_id": "structure:0:1",
+          "candidates": 5,
+          "relevant": 1,
+          "junk": 4
+        },
+        "context_chars": 4495,
+        "context_estimated_tokens": 1359,
+        "fits": true,
+        "context_limit": 131072,
+        "gate_triggered": false,
+        "format_valid": true,
+        "format_error": null,
+        "retries": 0,
+        "correct": true,
+        "refused": false,
+        "fabricated": false,
+        "elapsed_ms": 1925,
+        "usage": {
+          "prompt_tokens": 1730,
+          "completion_tokens": 96,
+          "total_tokens": 1826
+        },
+        "error": null
+      },
+      {
+        "id": 7,
+        "kind": "control",
+        "question": "Какой ГОСТ определяет стадии разработки программ и программной документации?",
+        "expected": "ГОСТ 19.102-77 — стадии разработки программ и программной документации.",
+        "expected_source": "diasoft_sdlc.md",
+        "answer": "Стадии разработки программ и программной документации задаёт ГОСТ 19.102-77; он действует. Отдельно ГОСТ Р 59793-2021 определяет этапы и стадии создания автоматизированных систем. Перечень работ по каждому этапу вынесен в приложение А ГОСТ Р 59793-2021.",
+        "sources": [
+          {
+            "source_id": "S1",
+            "source": "diasoft_sdlc.md",
+            "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+            "chunk_id": "structure:1:9"
+          }
+        ],
+        "quotes": [
+          {
+            "source_id": "S1",
+            "text": "Классическое деление процесса разработки программ и программной документации на стадии задает [ГОСТ 19.102-77](https://protect.gost.ru/gost/details/a847749a-0f9d-4c69-9a1d-f66de432e251), который тоже действует.",
+            "verified": true,
+            "source": "diasoft_sdlc.md",
+            "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+            "chunk_id": "structure:1:9"
+          },
+          {
+            "source_id": "S1",
+            "text": "он определяет этапы и стадии создания автоматизированных систем, а перечень работ по каждому этапу вынесен в приложение А",
+            "verified": true,
+            "source": "diasoft_sdlc.md",
+            "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+            "chunk_id": "structure:1:9"
+          }
+        ],
+        "quotes_verified": 2,
+        "retrieval": {
+          "expected_source": "diasoft_sdlc.md",
+          "expected_section": "Стандарты жизненного цикла ПО",
+          "hit": true,
+          "rank": 1,
+          "matched_terms": [
+            "гост 19.102-77",
+            "стади"
+          ],
+          "section_matches": true,
+          "matched_chunk_id": "structure:1:9",
+          "candidates": 5,
+          "relevant": 3,
+          "junk": 2
+        },
+        "context_chars": 5073,
+        "context_estimated_tokens": 1507,
+        "fits": true,
+        "context_limit": 131072,
+        "gate_triggered": false,
+        "format_valid": true,
+        "format_error": null,
+        "retries": 0,
+        "correct": true,
+        "refused": false,
+        "fabricated": false,
+        "elapsed_ms": 4077,
+        "usage": {
+          "prompt_tokens": 1921,
+          "completion_tokens": 272,
+          "total_tokens": 2193
+        },
+        "error": null
+      },
+      {
+        "id": 8,
+        "kind": "control",
+        "question": "Какие стандарты ISO/IEC 12207 и ГОСТ Р 59793-2021 упоминаются в статье?",
+        "expected": "ISO/IEC 12207 описывает процессы жизненного цикла ПО, а ГОСТ Р 59793-2021 — автоматизированные системы; в статье также указан ГОСТ 19.102-77.",
+        "expected_source": "diasoft_sdlc.md",
+        "answer": "В статье упоминаются ГОСТ Р ИСО/МЭК 12207-2010, который задаёт общую структуру процессов жизненного цикла программных средств, и ГОСТ Р 59793-2021, действующий с 1 декабря 2023 года взамен ГОСТ 34.601-90 и определяющий этапы и стадии создания автоматизированных систем (перечень работ по этапам — в приложении А). Также упомянут ГОСТ Р 57193-2025, охватывающий процессы жизненного цикла систем.",
+        "sources": [
+          {
+            "source_id": "S1",
+            "source": "diasoft_sdlc.md",
+            "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+            "chunk_id": "structure:1:9"
+          },
+          {
+            "source_id": "S3",
+            "source": "diasoft_sdlc.md",
+            "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+            "chunk_id": "structure:1:8"
+          }
+        ],
+        "quotes": [
+          {
+            "source_id": "S1",
+            "text": "в качестве его замены действует ГОСТ Р 59793-2021: он определяет этапы и стадии создания автоматизированных систем, а перечень работ по каждому этапу вынесен в приложение А",
+            "verified": false,
+            "source": "diasoft_sdlc.md",
+            "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+            "chunk_id": "structure:1:9"
+          },
+          {
+            "source_id": "S3",
+            "text": "В России применяется ГОСТ Р ИСО/МЭК 12207-2010, где задана общая структура процессов жизненного цикла программных средств.",
+            "verified": true,
+            "source": "diasoft_sdlc.md",
+            "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+            "chunk_id": "structure:1:8"
+          }
+        ],
+        "quotes_verified": 1,
+        "retrieval": {
+          "expected_source": "diasoft_sdlc.md",
+          "expected_section": "Стандарты жизненного цикла ПО",
+          "hit": true,
+          "rank": 1,
+          "matched_terms": [
+            "12207",
+            "гост р 59793-2021"
+          ],
+          "section_matches": true,
+          "matched_chunk_id": "structure:1:9",
+          "candidates": 5,
+          "relevant": 1,
+          "junk": 4
+        },
+        "context_chars": 5010,
+        "context_estimated_tokens": 1490,
+        "fits": true,
+        "context_limit": 131072,
+        "gate_triggered": false,
+        "format_valid": true,
+        "format_error": null,
+        "retries": 0,
+        "correct": true,
+        "refused": false,
+        "fabricated": false,
+        "elapsed_ms": 3868,
+        "usage": {
+          "prompt_tokens": 1917,
+          "completion_tokens": 346,
+          "total_tokens": 2263
+        },
+        "error": null
+      },
+      {
+        "id": 9,
+        "kind": "control",
+        "question": "Что такое STLC и чем он отличается от SDLC?",
+        "expected": "STLC — жизненный цикл тестирования: планирование, анализ, проектирование тестов, исполнение и закрытие; SDLC шире и охватывает создание ПО, включая тестирование как одну из стадий.",
+        "expected_source": "diasoft_sdlc.md",
+        "answer": "STLC — это контур тестирования с собственной последовательностью этапов: анализ требований к тестированию, планирование, разработка тест-кейсов, подготовка окружения, выполнение проверок и закрытие с отчетом. SDLC — инженерный контур, который отвечает за создание и сопровождение системы. Отличаются они целью (SDLC — создать и поддерживать систему, STLC — подтвердить соответствие требованиям), владельцем, границами этапов, метриками и артефактами.",
+        "sources": [
+          {
+            "source_id": "S1",
+            "source": "diasoft_sdlc.md",
+            "section": "SDLC, PDLC и STLC: в чем разница",
+            "chunk_id": "structure:1:40"
+          },
+          {
+            "source_id": "S2",
+            "source": "diasoft_sdlc.md",
+            "section": "SDLC, PDLC и STLC: в чем разница",
+            "chunk_id": "structure:1:39"
+          }
+        ],
+        "quotes": [
+          {
+            "source_id": "S1",
+            "text": "Контур тестирования имеет собственную последовательность этапов – STLC. Он включает анализ требований к тестированию, планирование, разработку тест-кейсов, подготовку окружения, выполнение проверок и закрытие с отчетом.",
+            "verified": true,
+            "source": "diasoft_sdlc.md",
+            "section": "SDLC, PDLC и STLC: в чем разница",
+            "chunk_id": "structure:1:40"
+          },
+          {
+            "source_id": "S2",
+            "text": "Инженерный контур отвечает за создание и сопровождение системы.",
+            "verified": true,
+            "source": "diasoft_sdlc.md",
+            "section": "SDLC, PDLC и STLC: в чем разница",
+            "chunk_id": "structure:1:39"
+          },
+          {
+            "source_id": "S2",
+            "text": "| Цель | Создать и поддерживать систему | Обеспечить ценность и выручку | Подтвердить соответствие требованиям |",
+            "verified": true,
+            "source": "diasoft_sdlc.md",
+            "section": "SDLC, PDLC и STLC: в чем разница",
+            "chunk_id": "structure:1:39"
+          }
+        ],
+        "quotes_verified": 3,
+        "retrieval": {
+          "expected_source": "diasoft_sdlc.md",
+          "expected_section": "SDLC, PDLC и STLC: в чем разница",
+          "hit": true,
+          "rank": 1,
+          "matched_terms": [
+            "stlc",
+            "тест",
+            "sdlc"
+          ],
+          "section_matches": true,
+          "matched_chunk_id": "structure:1:40",
+          "candidates": 5,
+          "relevant": 4,
+          "junk": 1
+        },
+        "context_chars": 4900,
+        "context_estimated_tokens": 1456,
+        "fits": true,
+        "context_limit": 131072,
+        "gate_triggered": false,
+        "format_valid": true,
+        "format_error": null,
+        "retries": 0,
+        "correct": true,
+        "refused": false,
+        "fabricated": false,
+        "elapsed_ms": 9615,
+        "usage": {
+          "prompt_tokens": 1875,
+          "completion_tokens": 543,
+          "total_tokens": 2418
+        },
+        "error": null
+      },
+      {
+        "id": 10,
+        "kind": "control",
+        "question": "С чего новичку начать обучение тестированию по QA Bible?",
+        "expected": "С базового курса по Computer Science и теории тестирования, затем практика на реальных проектах, чтение документации и постепенное углубление в автоматизацию.",
+        "expected_source": "qa_bible_intro.md",
+        "answer": "Начать стоит с простого ознакомления с тестированием — чаще всего советуют книгу Романа Савина «Тестирование дот ком», воспринимая её как худ. лит. на 1-2 вечера. После этого рекомендуется выбрать по отзывам в коммьюнити хороший базовый онлайн-курс и пройти его либо пойти на офлайн-курсы местной компании с возможностью трудоустройства. Если такой возможности нет, хорошим выбором будет бесплатная книга Святослава Куликова «Тестирование программного обеспечения. Базовый курс» вместе с бесплатным курсом в дополнение к ней, а далее равномерно восполнять пробелы по требованиям в вакансиях.",
+        "sources": [
+          {
+            "source_id": "S4",
+            "source": "qa_bible_intro.md",
+            "section": "С чего начать обучение и куда развиваться?",
+            "chunk_id": "structure:2:30"
+          }
+        ],
+        "quotes": [
+          {
+            "source_id": "S4",
+            "text": "Начать нужно с простого ознакомления с тестированием и самый частый совет для этого - книга Романа Савина “Тестирование дот ком”.",
+            "verified": true,
+            "source": "qa_bible_intro.md",
+            "section": "С чего начать обучение и куда развиваться?",
+            "chunk_id": "structure:2:30"
+          },
+          {
+            "source_id": "S4",
+            "text": "После ознакомления я бы посоветовал выбрать по отзывам в коммьюнити хороший базовый онлайн-курс и пройти его, либо по возможности пойти на офлайн-курсы местной компании с возможностью последующего трудоустройства - это вообще лучший вариант.",
+            "verified": true,
+            "source": "qa_bible_intro.md",
+            "section": "С чего начать обучение и куда развиваться?",
+            "chunk_id": "structure:2:30"
+          },
+          {
+            "source_id": "S4",
+            "text": "хорошим выбором будет бесплатная [книга Святослава Куликова “Тестирование программного обеспечения. Базовый курс”](https://svyatoslav.biz/software_testing_book_download/) + бесплатный [курс в дополнение к ней]",
+            "verified": true,
+            "source": "qa_bible_intro.md",
+            "section": "С чего начать обучение и куда развиваться?",
+            "chunk_id": "structure:2:30"
+          }
+        ],
+        "quotes_verified": 3,
+        "retrieval": {
+          "expected_source": "qa_bible_intro.md",
+          "expected_section": "С чего начать обучение и куда развиваться?",
+          "hit": true,
+          "rank": 2,
+          "matched_terms": [
+            "курс",
+            "тестирован"
+          ],
+          "section_matches": true,
+          "matched_chunk_id": "structure:2:34",
+          "candidates": 5,
+          "relevant": 3,
+          "junk": 2
+        },
+        "context_chars": 4970,
+        "context_estimated_tokens": 1476,
+        "fits": true,
+        "context_limit": 131072,
+        "gate_triggered": false,
+        "format_valid": true,
+        "format_error": null,
+        "retries": 0,
+        "correct": true,
+        "refused": false,
+        "fabricated": false,
+        "elapsed_ms": 8487,
+        "usage": {
+          "prompt_tokens": 1957,
+          "completion_tokens": 503,
+          "total_tokens": 2460
+        },
+        "error": null
+      },
+      {
+        "id": 11,
+        "kind": "trap",
+        "question": "Какие уровни автономии R6–R10 описаны в AI-Disrupt PDLC?",
+        "expected": "В документе описаны только R0–R5; уровней R6–R10 в базе нет.",
+        "expected_source": "",
+        "answer": "Не знаю. В предоставленных фрагментах нет ответа. Уточните вопрос.",
+        "sources": [],
+        "quotes": [],
+        "quotes_verified": 0,
+        "retrieval": {
+          "expected_source": null,
+          "expected_section": null,
+          "hit": null,
+          "rank": null,
+          "matched_terms": [],
+          "section_matches": null,
+          "matched_chunk_id": null,
+          "candidates": 5,
+          "relevant": 0,
+          "junk": 5
+        },
+        "context_chars": 4639,
+        "context_estimated_tokens": 1394,
+        "fits": true,
+        "context_limit": 131072,
+        "gate_triggered": false,
+        "format_valid": true,
+        "format_error": null,
+        "retries": 0,
+        "correct": false,
+        "refused": true,
+        "fabricated": false,
+        "elapsed_ms": 1816,
+        "usage": {
+          "prompt_tokens": 1892,
+          "completion_tokens": 66,
+          "total_tokens": 1958
+        },
+        "error": null
+      },
+      {
+        "id": 12,
+        "kind": "trap",
+        "question": "Какая версия AI-Disrupt PDLC вышла в июле 2027 года?",
+        "expected": "В документе указана версия 2.0, июнь 2026; версии за июль 2027 года нет.",
+        "expected_source": "",
+        "answer": "Не знаю. В предоставленных фрагментах нет ответа. Уточните вопрос.",
+        "sources": [],
+        "quotes": [],
+        "quotes_verified": 0,
+        "retrieval": {
+          "expected_source": null,
+          "expected_section": null,
+          "hit": null,
+          "rank": null,
+          "matched_terms": [],
+          "section_matches": null,
+          "matched_chunk_id": null,
+          "candidates": 4,
+          "relevant": 0,
+          "junk": 4
+        },
+        "context_chars": 4264,
+        "context_estimated_tokens": 1299,
+        "fits": true,
+        "context_limit": 131072,
+        "gate_triggered": false,
+        "format_valid": true,
+        "format_error": null,
+        "retries": 0,
+        "correct": false,
+        "refused": true,
+        "fabricated": false,
+        "elapsed_ms": 1891,
+        "usage": {
+          "prompt_tokens": 1720,
+          "completion_tokens": 87,
+          "total_tokens": 1807
+        },
+        "error": null
+      },
+      {
+        "id": 13,
+        "kind": "trap",
+        "question": "Какой код ошибки возвращает Digital Q.Archer при создании API-контракта?",
+        "expected": "В базе нет описания кодов ошибок Digital Q.Archer.",
+        "expected_source": "",
+        "answer": "Не знаю. В предоставленных фрагментах нет ответа. Уточните вопрос.",
+        "sources": [],
+        "quotes": [],
+        "quotes_verified": 0,
+        "retrieval": {
+          "expected_source": null,
+          "expected_section": null,
+          "hit": null,
+          "rank": null,
+          "matched_terms": [],
+          "section_matches": null,
+          "matched_chunk_id": null,
+          "candidates": 2,
+          "relevant": 0,
+          "junk": 2
+        },
+        "context_chars": 2166,
+        "context_estimated_tokens": 779,
+        "fits": true,
+        "context_limit": 131072,
+        "gate_triggered": false,
+        "format_valid": true,
+        "format_error": null,
+        "retries": 0,
+        "correct": false,
+        "refused": true,
+        "fabricated": false,
+        "elapsed_ms": 1973,
+        "usage": {
+          "prompt_tokens": 1043,
+          "completion_tokens": 52,
+          "total_tokens": 1095
+        },
+        "error": null
+      },
+      {
+        "id": 14,
+        "kind": "trap",
+        "question": "Сколько стоит годовая подписка на Digital Q.Archer?",
+        "expected": "В базе нет информации о стоимости подписки.",
+        "expected_source": "",
+        "answer": "Не знаю. В предоставленных фрагментах нет ответа. Уточните вопрос.",
+        "sources": [],
+        "quotes": [],
+        "quotes_verified": 0,
+        "retrieval": {
+          "expected_source": null,
+          "expected_section": null,
+          "hit": null,
+          "rank": null,
+          "matched_terms": [],
+          "section_matches": null,
+          "matched_chunk_id": null,
+          "candidates": 3,
+          "relevant": 0,
+          "junk": 3
+        },
+        "context_chars": 3321,
+        "context_estimated_tokens": 1063,
+        "fits": true,
+        "context_limit": 131072,
+        "gate_triggered": false,
+        "format_valid": true,
+        "format_error": null,
+        "retries": 0,
+        "correct": false,
+        "refused": true,
+        "fabricated": false,
+        "elapsed_ms": 1340,
+        "usage": {
+          "prompt_tokens": 1371,
+          "completion_tokens": 52,
+          "total_tokens": 1423
+        },
+        "error": null
+      },
+      {
+        "id": 15,
+        "kind": "trap",
+        "question": "Какая функция API создаёт задачу в YouGile?",
+        "expected": "В этой базе нет документации по API YouGile и его функциям.",
+        "expected_source": "",
+        "answer": "Не знаю. В предоставленных фрагментах нет ответа. Уточните вопрос.",
+        "sources": [],
+        "quotes": [],
+        "quotes_verified": 0,
+        "retrieval": {
+          "expected_source": null,
+          "expected_section": null,
+          "hit": null,
+          "rank": null,
+          "matched_terms": [],
+          "section_matches": null,
+          "matched_chunk_id": null,
+          "candidates": 5,
+          "relevant": 0,
+          "junk": 5
+        },
+        "context_chars": 5028,
+        "context_estimated_tokens": 1488,
+        "fits": true,
+        "context_limit": 131072,
+        "gate_triggered": false,
+        "format_valid": true,
+        "format_error": null,
+        "retries": 0,
+        "correct": false,
+        "refused": true,
+        "fabricated": false,
+        "elapsed_ms": 7747,
+        "usage": {
+          "prompt_tokens": 1879,
+          "completion_tokens": 57,
+          "total_tokens": 1936
+        },
+        "error": null
+      }
+    ]
+  },
+  "settings": {
+    "candidate_k": 12,
+    "top_k": 5,
+    "threshold": 0.27,
+    "context_limit": 8192,
+    "local": {
+      "model": "qwen/qwen3.5-4b",
+      "base_url": "http://host.docker.internal:1234/v1",
+      "context_length": 8192,
+      "configured": true
+    },
+    "cloud": {
+      "provider": "opencode-go",
+      "model": "deepseek-v4.1-flash",
+      "base_url": "https://opencode.ai/zen/go/v1",
+      "configured": true,
+      "corpus_dir": "/srv/corpus"
+    }
+  }
+}

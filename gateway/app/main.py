@@ -49,6 +49,7 @@ def _upstreams() -> dict[str, str]:
         "lesson-25": "http://lesson-25-api:8000",
         "lesson-26": "http://lesson-26-api:8000",
         "lesson-27": "http://lesson-27-api:8000",
+        "lesson-28": "http://lesson-28-api:8000",
     }
     for lesson, value in default.items():
         override = os.getenv(f"{lesson.upper().replace('-', '_')}_URL", "")
@@ -87,6 +88,7 @@ TITLES = {
     "lesson-25": "Урок 25 — мини-чат с RAG и памятью",
     "lesson-26": "Урок 26 — локальная LLM и бюджет железа",
     "lesson-27": "Урок 27 — интеграция локальной LLM",
+    "lesson-28": "Урок 28 — локальная LLM + RAG",
 }
 
 #: заголовки, которые нельзя пробрасывать как есть
@@ -137,7 +139,11 @@ async def proxy(lesson: str, path: str, request: Request):
         if key.lower() not in HOP_BY_HOP
     }
     body = await request.body()
-    client = httpx.AsyncClient(timeout=httpx.Timeout(300.0, connect=10.0))
+    client = httpx.AsyncClient(
+        timeout=httpx.Timeout(
+            float(os.getenv("GATEWAY_UPSTREAM_TIMEOUT", "1800")), connect=10.0
+        )
+    )
 
     try:
         upstream = client.build_request(
@@ -148,6 +154,21 @@ async def proxy(lesson: str, path: str, request: Request):
             content=body,
         )
         response = await client.send(upstream, stream=True)
+    except httpx.TimeoutException as exc:
+        await client.aclose()
+        logger.warning("upstream %s: таймаут: %s", url, exc)
+        return JSONResponse(
+            {
+                "detail": (
+                    f"API урока {lesson} не ответил за "
+                    f"{os.getenv('GATEWAY_UPSTREAM_TIMEOUT', '1800')} с. "
+                    "Для длинного прогона повторите запрос или увеличьте "
+                    "GATEWAY_UPSTREAM_TIMEOUT."
+                ),
+                "kind": "gateway_timeout",
+            },
+            status_code=504,
+        )
     except httpx.HTTPError as exc:
         await client.aclose()
         logger.warning("upstream %s недоступен: %s", url, exc)

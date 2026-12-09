@@ -243,6 +243,18 @@ services:
       - "host.docker.internal:host-gateway"
     restart: unless-stopped
 
+  lesson-28-api:
+    build: ./Lesson 28/app/api
+    volumes:
+      - ./Lesson 28/app/config:/srv/config:ro
+      - lesson-28-data:/srv/data
+    environment:
+      LESSON28_LOCAL_BASE_URL: http://host.docker.internal:1234/v1
+      LESSON28_DATA_DIR: /srv/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+
   gateway:
     build: ./gateway
     environment:
@@ -273,6 +285,7 @@ services:
       LESSON_25_URL: http://lesson-25-api:8000
       LESSON_26_URL: http://lesson-26-api:8000
       LESSON_27_URL: http://lesson-27-api:8000
+      LESSON_28_URL: http://lesson-28-api:8000
     ports:
       - "${API_PORT:-8000}:8000"
     depends_on:
@@ -303,6 +316,7 @@ services:
       - lesson-25-api
       - lesson-26-api
       - lesson-27-api
+      - lesson-28-api
     healthcheck:
       test:
         - CMD
@@ -346,6 +360,7 @@ services:
       LESSON_25_API_BASE_URL: http://gateway:8000/lesson-25
       LESSON_26_API_BASE_URL: http://gateway:8000/lesson-26
       LESSON_27_API_BASE_URL: http://gateway:8000/lesson-27
+      LESSON_28_API_BASE_URL: http://gateway:8000/lesson-28
     ports:
       - "${FRONT_PORT:-8500}:8501"
     depends_on:
@@ -355,3 +370,4 @@ services:
 
 volumes:
   lesson-25-data:
+  lesson-28-data:

@@ -60,6 +60,14 @@ REASONING_LABELS = {
 }
 
 BASE_CSS = f"""
+      /* R-022: во время rerun не показываем устаревшие элементы — иначе
+         на экране остаётся «призрак» предыдущей таблицы/ответа. */
+      [data-stale="true"] {{
+          opacity: 0 !important;
+          visibility: hidden !important;
+          pointer-events: none !important;
+          transition: none !important;
+      }}
       [data-testid="stSidebarHeader"] {{ height: 0 !important; min-height: 0 !important; padding: 0 !important; }}
       [data-testid="stSidebarHeader"] > div {{ display: none !important; }}
       [data-testid="stSidebarUserContent"] {{ padding-top: 0 !important; }}
