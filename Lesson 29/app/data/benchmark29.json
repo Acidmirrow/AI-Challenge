@@ -1,0 +1,3090 @@
+{
+  "generated_at": "2026-12-10T11:59:45+00:00",
+  "questions": [
+    {
+      "id": 1,
+      "kind": "control",
+      "question": "Назови четыре контура AI-Disrupt PDLC: намерение, реализация, валидация и управление.",
+      "expected": "Четыре контура: петля намерения (что и зачем строить), петля реализации (от спецификации до production), контур валидации и контур управления.",
+      "source": "aipdlc_whitepaper.md",
+      "section": "Формула-1: четыре контура",
+      "terms": [
+        "намерен",
+        "реализац",
+        "валидац",
+        "управлен"
+      ],
+      "min_hits": 3
+    },
+    {
+      "id": 2,
+      "kind": "control",
+      "question": "Чем SDLC отличается от PDLC?",
+      "expected": "PDLC шире SDLC: описывает продукт от гипотезы до ухода с рынка, а SDLC — инженерный цикл создания и сопровождения ПО внутри этого продукта.",
+      "source": "diasoft_sdlc.md",
+      "section": "Жизненный цикл ПО: понятия, которые важно не путать",
+      "terms": [
+        "pdlc",
+        "sdlc",
+        "шире"
+      ],
+      "min_hits": 2
+    },
+    {
+      "id": 3,
+      "kind": "control",
+      "question": "Что такое петля намерения?",
+      "expected": "Первая петля двухпетлевой модели: отвечает на вопрос, что и зачем строить, и переводит бизнес-замысел в спецификацию.",
+      "source": "aipdlc_whitepaper.md",
+      "section": "2.2 Петля намерения",
+      "terms": [
+        "намерен",
+        "зачем",
+        "спецификац"
+      ],
+      "min_hits": 2
+    },
+    {
+      "id": 4,
+      "kind": "control",
+      "question": "Что означает MTTR в наборе метрик DORA?",
+      "expected": "MTTR — среднее время восстановления после сбоя; одна из метрик DORA наряду с deployment frequency, lead time и change failure rate.",
+      "source": "aipdlc_whitepaper.md",
+      "section": "Ключевые термины",
+      "terms": [
+        "mttr",
+        "dora"
+      ],
+      "min_hits": 2
+    },
+    {
+      "id": 5,
+      "kind": "control",
+      "question": "Какие уровни автономии R0–R5 описаны в AI-Disrupt PDLC?",
+      "expected": "R0 — агент только предлагает; R1 — атомарные задачи под надзором; R2 — задачи в рамках сессии; R3 — многошаговые задачи; R4 — оркестрация подзадач; R5 — полностью автономный агент.",
+      "source": "aipdlc_whitepaper.md",
+      "section": "Уровни автономии (R0–R5)",
+      "terms": [
+        "r0",
+        "r1",
+        "r2",
+        "r5"
+      ],
+      "min_hits": 4
+    },
+    {
+      "id": 6,
+      "kind": "control",
+      "question": "Какая версия whitepaper AI-Disrupt PDLC указана в документе?",
+      "expected": "Версия 2.0, июнь 2026.",
+      "source": "aipdlc_whitepaper.md",
+      "section": "Полное руководство",
+      "terms": [
+        "2.0",
+        "июнь 2026"
+      ],
+      "min_hits": 2
+    },
+    {
+      "id": 7,
+      "kind": "control",
+      "question": "Какой ГОСТ определяет стадии разработки программ и программной документации?",
+      "expected": "ГОСТ 19.102-77 — стадии разработки программ и программной документации.",
+      "source": "diasoft_sdlc.md",
+      "section": "Стандарты жизненного цикла ПО",
+      "terms": [
+        "гост 19.102-77",
+        "стади"
+      ],
+      "min_hits": 2
+    },
+    {
+      "id": 8,
+      "kind": "control",
+      "question": "Какие стандарты ISO/IEC 12207 и ГОСТ Р 59793-2021 упоминаются в статье?",
+      "expected": "ISO/IEC 12207 описывает процессы жизненного цикла ПО, а ГОСТ Р 59793-2021 — автоматизированные системы; в статье также указан ГОСТ 19.102-77.",
+      "source": "diasoft_sdlc.md",
+      "section": "Стандарты жизненного цикла ПО",
+      "terms": [
+        "12207",
+        "гост р 59793-2021"
+      ],
+      "min_hits": 2
+    },
+    {
+      "id": 9,
+      "kind": "control",
+      "question": "Что такое STLC и чем он отличается от SDLC?",
+      "expected": "STLC — жизненный цикл тестирования: планирование, анализ, проектирование тестов, исполнение и закрытие; SDLC шире и охватывает создание ПО, включая тестирование как одну из стадий.",
+      "source": "diasoft_sdlc.md",
+      "section": "SDLC, PDLC и STLC: в чем разница",
+      "terms": [
+        "stlc",
+        "тест",
+        "sdlc"
+      ],
+      "min_hits": 2
+    },
+    {
+      "id": 10,
+      "kind": "control",
+      "question": "С чего новичку начать обучение тестированию по QA Bible?",
+      "expected": "С базового курса по Computer Science и теории тестирования, затем практика на реальных проектах, чтение документации и постепенное углубление в автоматизацию.",
+      "source": "qa_bible_intro.md",
+      "section": "С чего начать обучение и куда развиваться?",
+      "terms": [
+        "курс",
+        "практик",
+        "тестирован"
+      ],
+      "min_hits": 2
+    }
+  ],
+  "variants": [
+    {
+      "id": "q4-4b-8k-strict",
+      "model": "qwen/qwen3.5-4b",
+      "quantization": "Q4 (MLX 4bit)",
+      "context": 8192,
+      "prompt": "strict",
+      "prompt_label": "Строгий JSON + цитаты",
+      "note": "Базовый вариант",
+      "error": null,
+      "correct": 8,
+      "questions": 10,
+      "format_valid": 9,
+      "load_s": 8.18,
+      "ram_gb": 4.86,
+      "avg_ttft_s": 4.735,
+      "avg_tokens_per_s": 40.34,
+      "total_elapsed_s": 84.19,
+      "rows": [
+        {
+          "id": 1,
+          "question": "Назови четыре контура AI-Disrupt PDLC: намерение, реализация, валидация и управление.",
+          "answer": "Четыре контура AI-Disrupt PDLC: намерение, реализация, валидация и управление.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Формула-1 — отличная метафора для AI-Disrupt PDLC. Гонка демонстрирует, как намерение, реализация, валидация и управление работают параллельно.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "намерен",
+            "реализац",
+            "валидац",
+            "управлен"
+          ],
+          "ttft_s": 3.277,
+          "tokens_per_second": 46.06,
+          "elapsed_s": 5.86,
+          "ram_gb": 3.78,
+          "prompt_tokens": 1228,
+          "completion_tokens": 105
+        },
+        {
+          "id": 2,
+          "question": "Чем SDLC отличается от PDLC?",
+          "answer": "SDLC отличается от PDLC тем, что SDLC направлен на создание и поддержку системы, в то время как PDLC охватывает обеспечение ценности и выручки, включая исследование рынка и вывод на рынок.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "SDLC, PDLC и STLC: в чем разница",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "pdlc",
+            "sdlc"
+          ],
+          "ttft_s": 4.273,
+          "tokens_per_second": 43.19,
+          "elapsed_s": 6.384,
+          "ram_gb": 3.86,
+          "prompt_tokens": 1657,
+          "completion_tokens": 87
+        },
+        {
+          "id": 3,
+          "question": "Что такое петля намерения?",
+          "answer": "Петля намерения отвечает на вопрос, что и зачем строить, и её результат определяется качеством предшествующего исследования, а не подробностью технического задания.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Петля намерения отвечает на вопрос, что и зачем строить.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "намерен",
+            "зачем"
+          ],
+          "ttft_s": 5.101,
+          "tokens_per_second": 40.07,
+          "elapsed_s": 7.175,
+          "ram_gb": 3.95,
+          "prompt_tokens": 1450,
+          "completion_tokens": 80
+        },
+        {
+          "id": 4,
+          "question": "Что означает MTTR в наборе метрик DORA?",
+          "answer": "MTTR в наборе метрик DORA означает Среднее время восстановления после инцидента в проде.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "MTTR (Mean Time To Recovery) | Среднее время восстановления после инцидента в проде.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "mttr",
+            "dora"
+          ],
+          "ttft_s": 3.945,
+          "tokens_per_second": 43.37,
+          "elapsed_s": 5.799,
+          "ram_gb": 4.05,
+          "prompt_tokens": 1426,
+          "completion_tokens": 77
+        },
+        {
+          "id": 5,
+          "question": "Какие уровни автономии R0–R5 описаны в AI-Disrupt PDLC?",
+          "answer": "В AI-Disrupt PDLC описаны уровни автономии R0–R5, где R0 — агент только предлагает действия, а R5 — полностью автономный агент, определяющий только бизнес-замысел.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "R0 — агент только предлагает действия; человек принимает каждое решение.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "R5 — полностью автономный агент; человек определяет только бизнес-замысел.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": false,
+          "matched_terms": [
+            "r0",
+            "r5"
+          ],
+          "ttft_s": 4.054,
+          "tokens_per_second": 43.29,
+          "elapsed_s": 7.024,
+          "ram_gb": 4.25,
+          "prompt_tokens": 1529,
+          "completion_tokens": 124
+        },
+        {
+          "id": 6,
+          "question": "Какая версия whitepaper AI-Disrupt PDLC указана в документе?",
+          "answer": "В документе указана версия 2.0.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "Версия 2.0, июнь 2026",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": false,
+          "matched_terms": [
+            "2.0"
+          ],
+          "ttft_s": 4.756,
+          "tokens_per_second": 40.04,
+          "elapsed_s": 6.256,
+          "ram_gb": 4.28,
+          "prompt_tokens": 1600,
+          "completion_tokens": 57
+        },
+        {
+          "id": 7,
+          "question": "Какой ГОСТ определяет стадии разработки программ и программной документации?",
+          "answer": "Стадии разработки программ и программной документации определяет ГОСТ 19.102-77.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Классическое деление процесса разработки программ и программной документации на стадии задает ГОСТ 19.102-77, который тоже действует.",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            }
+          ],
+          "format_valid": false,
+          "format_error": "нет источников или проверенных цитат",
+          "correct": true,
+          "matched_terms": [
+            "гост 19.102-77",
+            "стади"
+          ],
+          "ttft_s": 5.353,
+          "tokens_per_second": 33.8,
+          "elapsed_s": 8.092,
+          "ram_gb": 4.39,
+          "prompt_tokens": 1878,
+          "completion_tokens": 89
+        },
+        {
+          "id": 8,
+          "question": "Какие стандарты ISO/IEC 12207 и ГОСТ Р 59793-2021 упоминаются в статье?",
+          "answer": "В статье упоминаются стандарты ISO/IEC 12207, ГОСТ Р 59793-2021 и ГОСТ 19.102-77.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S3",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:8"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S3",
+              "text": "В России применяется ГОСТ Р ИСО/МЭК 12207-2010, где задана общая структура процессов жизненного цикла программных средств.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:8"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "12207",
+            "гост р 59793-2021"
+          ],
+          "ttft_s": 5.767,
+          "tokens_per_second": 37.89,
+          "elapsed_s": 10.451,
+          "ram_gb": 4.59,
+          "prompt_tokens": 1915,
+          "completion_tokens": 173
+        },
+        {
+          "id": 9,
+          "question": "Что такое STLC и чем он отличается от SDLC?",
+          "answer": "STLC (Software Testing Life Cycle) — это контур качества, управляемый руководителем тестирования, цель которого подтвердить соответствие требованиям, а SDLC (Software Development Life Cycle) — это инженерный контур, управляемый руководителем разработки, цель которого создать и поддерживать систему. STLC включает анализ требований, планирование, разработку тест-кейсов, подготовку окружения, выполнение проверок и закрытие с отчетом, тогда как SDLC охватывает создание системы от требований до снятия с поддержки. Разница заключается в ответственности, целях, владельцах и метриках: SDLC фокусируется на сроках поставки и дефектах, а STLC — на покрытии и доле найденных дефектов.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:40"
+            },
+            {
+              "source_id": "S2",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Контур тестирования имеет собственную последовательность этапов – STLC. Он включает анализ требований к тестированию, планирование, разработку тест-кейсов, подготовку окружения, выполнение проверок и закрытие с отчетом.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:40"
+            },
+            {
+              "source_id": "S2",
+              "text": "Инженерный контур отвечает за создание и сопровождение системы. Продуктовый охватывает исследование рынка, проверку гипотез, вывод на рынок, рост, зрелость, спад и уход. Контур качества управляет проверками.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S2",
+              "text": "Цель STLC: Подтвердить соответствие требованиям. Владелец STLC: Руководитель тестирования.",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S2",
+              "text": "Цель SDLC: Создать и поддерживать систему. Владелец SDLC: Руководитель разработки.",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "stlc",
+            "тест",
+            "sdlc"
+          ],
+          "ttft_s": 5.119,
+          "tokens_per_second": 33.69,
+          "elapsed_s": 16.267,
+          "ram_gb": 4.8,
+          "prompt_tokens": 1708,
+          "completion_tokens": 373
+        },
+        {
+          "id": 10,
+          "question": "С чего новичку начать обучение тестированию по QA Bible?",
+          "answer": "Новичку следует начать с базового ознакомления с тестированием, например, прочитав книгу Романа Савина «Тестирование дот ком», и затем выбрать и пройти хороший базовый онлайн-курс или офлайн-курс.",
+          "sources": [
+            {
+              "source_id": "S4",
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S4",
+              "text": "Начать нужно с простого ознакомления с тестированием и самый частый совет для этого - книга Романа Савина “Тестирование дот ком”.",
+              "verified": true,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            },
+            {
+              "source_id": "S4",
+              "text": "После ознакомления я бы посоветовал выбрать по отзывам в коммьюнити хороший базовый онлайн-курс и пройти его, либо по возможности пойти на офлайн-курсы местной компании с возможностью последующего трудоустройства - это вообще лучший вариант.",
+              "verified": true,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "курс",
+            "тестирован"
+          ],
+          "ttft_s": 5.702,
+          "tokens_per_second": 41.96,
+          "elapsed_s": 10.426,
+          "ram_gb": 4.86,
+          "prompt_tokens": 1780,
+          "completion_tokens": 195
+        }
+      ]
+    },
+    {
+      "id": "q8-4b-8k-strict",
+      "model": "qwen3.5-4b",
+      "quantization": "Q8_0 (GGUF)",
+      "context": 8192,
+      "prompt": "strict",
+      "prompt_label": "Строгий JSON + цитаты",
+      "note": "То же семейство, 8-bit",
+      "error": null,
+      "correct": 7,
+      "questions": 10,
+      "format_valid": 8,
+      "load_s": 2.77,
+      "ram_gb": 7.74,
+      "avg_ttft_s": 4.663,
+      "avg_tokens_per_s": 17.73,
+      "total_elapsed_s": 117.71,
+      "rows": [
+        {
+          "id": 1,
+          "question": "Назови четыре контура AI-Disrupt PDLC: намерение, реализация, валидация и управление.",
+          "answer": "В предоставленных фрагментах не содержится прямого перечисления четырех контуров AI-Disrupt PDLC с названиями «намерение, реализация, валидация и управление». Упоминаются только три петли (намерение, реализация, валидация) или два значения термина AI SDLC/PDLC.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            },
+            {
+              "source_id": "S2",
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.1 Двухпетлевая модель с ИИ-валидацией",
+              "chunk_id": "structure:0:101"
+            },
+            {
+              "source_id": "S3",
+              "source": "diasoft_sdlc.md",
+              "section": "AI SDLC и AI PDLC: как ИИ меняет цикл разработки",
+              "chunk_id": "structure:1:42"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "**Формула-1 — отличная метафора для AI-Disrupt PDLC.** Гонка демонстрирует, как намерение, реализация, валидация и управление работают параллельно.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            },
+            {
+              "source_id": "S2",
+              "text": "**Мы считаем, что валидация должна быть встроена в петли намерения и исполнения, а не превращаться в самостоятельный слой или третью петлю.**",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.1 Двухпетлевая модель с ИИ-валидацией",
+              "chunk_id": "structure:0:101"
+            },
+            {
+              "source_id": "S3",
+              "text": "Второе – создание самих систем машинного обучения, где появляются свои шаги: подготовка и разметка данных, обучение, валидация модели, вывод в эксплуатацию, наблюдение за дрейфом качества и переобучение.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "AI SDLC и AI PDLC: как ИИ меняет цикл разработки",
+              "chunk_id": "structure:1:42"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "намерен",
+            "реализац",
+            "валидац",
+            "управлен"
+          ],
+          "ttft_s": 4.056,
+          "tokens_per_second": 21.97,
+          "elapsed_s": 16.66,
+          "ram_gb": 5.78,
+          "prompt_tokens": 1228,
+          "completion_tokens": 276
+        },
+        {
+          "id": 2,
+          "question": "Чем SDLC отличается от PDLC?",
+          "answer": "SDLC фокусируется на создании и поддержке системы, тогда как PDLC охватывает обеспечение ценности и выручки через исследование рынка и вывод продукта.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S5",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:23"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Инженерный контур отвечает за создание и сопровождение системы. Продуктовый охватывает исследование рынка, проверку гипотез, вывод на рынок, рост, зрелость, спад и уход.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S5",
+              "text": "PDLC (Product Development Life Cycle) — Жизненный цикл разработки продукта: от проблемы пользователя до работающей фичи в проде и её эксплуатации. Шире SDLC (Software Development Life Cycle) — включает этап исследования (Discovery), продуктовую валидацию и операционный контур.",
+              "verified": false,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:23"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "pdlc",
+            "sdlc"
+          ],
+          "ttft_s": 3.51,
+          "tokens_per_second": 0.38,
+          "elapsed_s": 12.653,
+          "ram_gb": 6.02,
+          "prompt_tokens": 1657,
+          "completion_tokens": 190
+        },
+        {
+          "id": 3,
+          "question": "Что такое петля намерения?",
+          "answer": "Петля намерения отвечает на вопрос, что и зачем строить, и её результат определяется качеством предшествующего исследования.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Петля намерения отвечает на вопрос, что и зачем строить.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "намерен",
+            "зачем"
+          ],
+          "ttft_s": 4.55,
+          "tokens_per_second": 19.03,
+          "elapsed_s": 8.468,
+          "ram_gb": 6.69,
+          "prompt_tokens": 1450,
+          "completion_tokens": 73
+        },
+        {
+          "id": 4,
+          "question": "Что означает MTTR в наборе метрик DORA?",
+          "answer": "MTTR означает Среднее время восстановления после инцидента в проде.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "MTTR (Mean Time To Recovery) — Среднее время восстановления после инцидента в проде.",
+              "verified": false,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "format_valid": false,
+          "format_error": "нет источников или проверенных цитат",
+          "correct": false,
+          "matched_terms": [
+            "mttr"
+          ],
+          "ttft_s": 3.798,
+          "tokens_per_second": 17.49,
+          "elapsed_s": 7.808,
+          "ram_gb": 7.07,
+          "prompt_tokens": 1426,
+          "completion_tokens": 70
+        },
+        {
+          "id": 5,
+          "question": "Какие уровни автономии R0–R5 описаны в AI-Disrupt PDLC?",
+          "answer": "В документе описаны уровни автономии L1–L5, а не R0–R5. Уровни R0–R5 относятся к агентному кодированию и имеют следующие определения.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.5 Агентное кодирование: уровни автономии и task horizon",
+              "chunk_id": "structure:0:163"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "• R0 — агент только предлагает действия; человек принимает каждое решение.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "• R5 — полностью автономный агент; человек определяет только бизнес-замысел.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S3",
+              "text": "| L1 | Автодополнение | Секунды | GitHub Copilot autocomplete |",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.5 Агентное кодирование: уровни автономии и task horizon",
+              "chunk_id": "structure:0:163"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": false,
+          "matched_terms": [
+            "r0",
+            "r5"
+          ],
+          "ttft_s": 3.535,
+          "tokens_per_second": 19.94,
+          "elapsed_s": 11.606,
+          "ram_gb": 7.3,
+          "prompt_tokens": 1529,
+          "completion_tokens": 160
+        },
+        {
+          "id": 6,
+          "question": "Какая версия whitepaper AI-Disrupt PDLC указана в документе?",
+          "answer": "В документе указана версия 2.0.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "Версия 2.0, июнь 2026",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": false,
+          "matched_terms": [
+            "2.0"
+          ],
+          "ttft_s": 4.244,
+          "tokens_per_second": 21.01,
+          "elapsed_s": 6.998,
+          "ram_gb": 7.54,
+          "prompt_tokens": 1600,
+          "completion_tokens": 57
+        },
+        {
+          "id": 7,
+          "question": "Какой ГОСТ определяет стадии разработки программ и программной документации?",
+          "answer": "Стадии разработки программ и программной документации определяет ГОСТ 19.102-77.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Классическое деление процесса разработки программ и программной документации на стадии задает ГОСТ 19.102-77, который тоже действует.",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            }
+          ],
+          "format_valid": false,
+          "format_error": "нет источников или проверенных цитат",
+          "correct": true,
+          "matched_terms": [
+            "гост 19.102-77",
+            "стади"
+          ],
+          "ttft_s": 4.814,
+          "tokens_per_second": 18.56,
+          "elapsed_s": 9.642,
+          "ram_gb": 7.74,
+          "prompt_tokens": 1878,
+          "completion_tokens": 89
+        },
+        {
+          "id": 8,
+          "question": "Какие стандарты ISO/IEC 12207 и ГОСТ Р 59793-2021 упоминаются в статье?",
+          "answer": "В статье упоминаются стандарты ISO/IEC 12207 (в России применяется ГОСТ Р ИСО/МЭК 12207-2010) и ГОСТ Р 59793-2021.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S3",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:8"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S3",
+              "text": "В России применяется ГОСТ Р ИСО/МЭК 12207-2010",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:8"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "12207",
+            "гост р 59793-2021"
+          ],
+          "ttft_s": 5.843,
+          "tokens_per_second": 20.15,
+          "elapsed_s": 14.453,
+          "ram_gb": 7.72,
+          "prompt_tokens": 1915,
+          "completion_tokens": 170
+        },
+        {
+          "id": 9,
+          "question": "Что такое STLC и чем он отличается от SDLC?",
+          "answer": "STLC (Software Testing Life Cycle) — это контур качества, управляющий проверками для подтверждения соответствия требованиям. Он отличается от SDLC (Software Development Life Cycle), который отвечает за создание и поддержку системы.",
+          "sources": [
+            {
+              "source_id": "S2",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:40"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S2",
+              "text": "Контур качества управляет проверками.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S2",
+              "text": "Цель SDLC: Создать и поддерживать систему",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S2",
+              "text": "Цель STLC: Подтвердить соответствие требованиям",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "stlc",
+            "sdlc"
+          ],
+          "ttft_s": 5.656,
+          "tokens_per_second": 20.34,
+          "elapsed_s": 12.625,
+          "ram_gb": 6.91,
+          "prompt_tokens": 1708,
+          "completion_tokens": 140
+        },
+        {
+          "id": 10,
+          "question": "С чего новичку начать обучение тестированию по QA Bible?",
+          "answer": "Новичку следует начать с базового ознакомления через книгу Романа Савина «Тестирование дот ком» или книгу Святослава Куликова «Тестирование программного обеспечения. Базовый курс», после чего пройти хороший онлайн-курс.",
+          "sources": [
+            {
+              "source_id": "S4",
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S4",
+              "text": "Начать нужно с простого ознакомления с тестированием и самый частый совет для этого - книга Романа Савина \"Тестирование дот ком\".",
+              "verified": true,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            },
+            {
+              "source_id": "S4",
+              "text": "После ознакомления я бы посоветовал выбрать по отзывам в коммьюнити хороший базовый онлайн-курс и пройти его",
+              "verified": true,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "курс",
+            "тестирован"
+          ],
+          "ttft_s": 6.627,
+          "tokens_per_second": 18.43,
+          "elapsed_s": 16.093,
+          "ram_gb": 5.94,
+          "prompt_tokens": 1780,
+          "completion_tokens": 173
+        }
+      ]
+    },
+    {
+      "id": "q4-4b-4k-strict",
+      "model": "qwen/qwen3.5-4b",
+      "quantization": "Q4 (MLX 4bit)",
+      "context": 4096,
+      "prompt": "strict",
+      "prompt_label": "Строгий JSON + цитаты",
+      "note": "Контекст 4096",
+      "error": null,
+      "correct": 7,
+      "questions": 10,
+      "format_valid": 7,
+      "load_s": 13.95,
+      "ram_gb": 3.06,
+      "avg_ttft_s": 5.837,
+      "avg_tokens_per_s": 40.12,
+      "total_elapsed_s": 105.12,
+      "rows": [
+        {
+          "id": 1,
+          "question": "Назови четыре контура AI-Disrupt PDLC: намерение, реализация, валидация и управление.",
+          "answer": "Четыре контура AI-Disrupt PDLC — это намерение, реализация, валидация и управление, которые работают параллельно, как в гонке Формулы-1.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Гонка демонстрирует, как намерение, реализация, валидация и управление работают параллельно.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "намерен",
+            "реализац",
+            "валидац",
+            "управлен"
+          ],
+          "ttft_s": 4.817,
+          "tokens_per_second": 44.37,
+          "elapsed_s": 7.462,
+          "ram_gb": 2.25,
+          "prompt_tokens": 1228,
+          "completion_tokens": 107
+        },
+        {
+          "id": 2,
+          "question": "Чем SDLC отличается от PDLC?",
+          "answer": "SDLC отличается от PDLC тем, что SDLC направлен на создание и поддержку системы, в то время как PDLC охватывает обеспечение ценности и выручки, включая исследование рынка и вывод на рынок.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "SDLC, PDLC и STLC: в чем разница",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "pdlc",
+            "sdlc"
+          ],
+          "ttft_s": 5.378,
+          "tokens_per_second": 44.91,
+          "elapsed_s": 7.408,
+          "ram_gb": 2.31,
+          "prompt_tokens": 1657,
+          "completion_tokens": 87
+        },
+        {
+          "id": 3,
+          "question": "Что такое петля намерения?",
+          "answer": "Петля намерения отвечает на вопрос, что и зачем строить, и её результат определяется качеством предшествующего исследования, а не подробностью технического задания.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Петля намерения отвечает на вопрос, что и зачем строить.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "намерен",
+            "зачем"
+          ],
+          "ttft_s": 4.396,
+          "tokens_per_second": 44.8,
+          "elapsed_s": 6.29,
+          "ram_gb": 2.42,
+          "prompt_tokens": 1450,
+          "completion_tokens": 80
+        },
+        {
+          "id": 4,
+          "question": "Что означает MTTR в наборе метрик DORA?",
+          "answer": "MTTR означает Среднее время восстановления после инцидента в проде.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "MTTR (Mean Time To Recovery) — Среднее время восстановления после инцидента в проде.",
+              "verified": false,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "format_valid": false,
+          "format_error": "нет источников или проверенных цитат",
+          "correct": false,
+          "matched_terms": [
+            "mttr"
+          ],
+          "ttft_s": 4.426,
+          "tokens_per_second": 41.69,
+          "elapsed_s": 6.289,
+          "ram_gb": 2.51,
+          "prompt_tokens": 1426,
+          "completion_tokens": 70
+        },
+        {
+          "id": 5,
+          "question": "Какие уровни автономии R0–R5 описаны в AI-Disrupt PDLC?",
+          "answer": "В AI-Disrupt PDLC описаны уровни автономии R0–R5, где R0 — агент только предлагает действия, а R5 — полностью автономный агент, определяющий только бизнес-замысел.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "R0 — агент только предлагает действия; человек принимает каждое решение.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "R5 — полностью автономный агент; человек определяет только бизнес-замысел.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": false,
+          "matched_terms": [
+            "r0",
+            "r5"
+          ],
+          "ttft_s": 5.583,
+          "tokens_per_second": 41.83,
+          "elapsed_s": 8.629,
+          "ram_gb": 2.7,
+          "prompt_tokens": 1529,
+          "completion_tokens": 124
+        },
+        {
+          "id": 6,
+          "question": "Какая версия whitepaper AI-Disrupt PDLC указана в документе?",
+          "answer": "В документе указана версия 2.0.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "Версия 2.0, июнь 2026",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": false,
+          "matched_terms": [
+            "2.0"
+          ],
+          "ttft_s": 6.313,
+          "tokens_per_second": 42.77,
+          "elapsed_s": 7.722,
+          "ram_gb": 2.75,
+          "prompt_tokens": 1600,
+          "completion_tokens": 57
+        },
+        {
+          "id": 7,
+          "question": "Какой ГОСТ определяет стадии разработки программ и программной документации?",
+          "answer": "Стадии разработки программ и программной документации определяет ГОСТ 19.102-77.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Классическое деление процесса разработки программ и программной документации на стадии задает ГОСТ 19.102-77, который тоже действует.",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            }
+          ],
+          "format_valid": false,
+          "format_error": "нет источников или проверенных цитат",
+          "correct": true,
+          "matched_terms": [
+            "гост 19.102-77",
+            "стади"
+          ],
+          "ttft_s": 5.771,
+          "tokens_per_second": 34.76,
+          "elapsed_s": 8.473,
+          "ram_gb": 2.84,
+          "prompt_tokens": 1878,
+          "completion_tokens": 89
+        },
+        {
+          "id": 8,
+          "question": "Какие стандарты ISO/IEC 12207 и ГОСТ Р 59793-2021 упоминаются в статье?",
+          "answer": "В статье упоминаются стандарты ISO/IEC 12207, ГОСТ Р 59793-2021 и ГОСТ 19.102-77.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S3",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:8"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S3",
+              "text": "В России применяется ГОСТ Р ИСО/МЭК 12207-2010",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:8"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "12207",
+            "гост р 59793-2021"
+          ],
+          "ttft_s": 7.152,
+          "tokens_per_second": 35.1,
+          "elapsed_s": 11.772,
+          "ram_gb": 3.05,
+          "prompt_tokens": 1915,
+          "completion_tokens": 159
+        },
+        {
+          "id": 9,
+          "question": "Что такое STLC и чем он отличается от SDLC?",
+          "answer": "STLC (Software Testing Life Cycle) — это контур качества, управляемый руководителем тестирования, цель которого подтвердить соответствие требованиям, а SDLC (Software Development Life Cycle) — это инженерный контур, управляемый руководителем разработки, цель которого создать и поддерживать систему. STLC включает анализ требований, планирование, разработку тест-кейсов, подготовку окружения, выполнение проверок и закрытие с отчетом, тогда как SDLC охватывает создание системы от требований до снятия с поддержки. Разница заключается в том, что STLC подтверждает соответствие требованиям, а SDLC создает и поддерживает систему, и их метрики часто не связаны между собой.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:40"
+            },
+            {
+              "source_id": "S2",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Контур тестирования имеет собственную последовательность этапов – STLC. Он включает анализ требований к тестированию, планирование, разработку тест-кейсов, подготовку окружения, выполнение проверок и закрытие с отчетом.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:40"
+            },
+            {
+              "source_id": "S2",
+              "text": "Инженерный контур отвечает за создание и сопровождение системы. Продуктовый охватывает исследование рынка, проверку гипотез, вывод на рынок, рост, зрелость, спад и уход. Контур качества управляет проверками.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S2",
+              "text": "| **Признак** | ** SDLC** | ** PDLC** | ** STLC** | |---|---|---|---| | Цель | Создать и поддерживать систему | Обеспечить ценность и выручку | Подтвердить соответствие требованиям | | Владелец | Руководитель разработки | Продакт-менеджер | Руководитель тестирования | | Начало и конец | От требований до снятия с поддержки | От гипотезы до ухода с рынка | От анализа требований к проверкам до отчета | | Метрики | Срок поставки, дефекты, доступность | Выручка, удержание, доля рынка | Покрытие, доля найденных дефектов | | Артефакты | ТЗ, архитектура, код, релизы | Гипотезы, дорожная карта, экономика | План проверок, тест-кейсы, отчеты |",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "stlc",
+            "тест",
+            "sdlc"
+          ],
+          "ttft_s": 7.448,
+          "tokens_per_second": 35.64,
+          "elapsed_s": 21.31,
+          "ram_gb": 3.06,
+          "prompt_tokens": 1708,
+          "completion_tokens": 490
+        },
+        {
+          "id": 10,
+          "question": "С чего новичку начать обучение тестированию по QA Bible?",
+          "answer": "{\"answer\": \"Новичку следует начать с базового курса по Computer Science и простого ознакомления с тестированием через книгу Романа Савина «Тестирование дот ком», которую можно воспринимать как художественную литературу. После этого рекомендуется выбрать и пройти хороший базовый онлайн-курс или офлайн-курс в местной компании с возможностью трудоустройства. Если возможности для платного обучения нет, можно использовать бесплатную книгу Святослава Куликова «Тестирование программного обеспечения. Базовый курс» с бесплатным дополнительным курсом, а затем равномерно восполнять пробелы, подготавливаясь к собеседованиям.\", \"sources\": [{\"source_id\": \"S4\"}], \"quotes\": [{\"source_id\": \"S4\", \"text\": \"Начать нужно с простого ознакомления с тестированием и самый частый совет для этого - книга Романа Савина \\\"Тестирование дот ком\". Воспринимайте ее просто как худ. лит. на 1-2 вечера, т.к. местами она спорная и устаревшая, но простыми словами даст хоть какое-то представление о тестировании.\"}, {\"source_id\": \"S4\", \"text\": \"После ознакомления я бы посоветовал выбрать по отзывам в коммьюнити хороший базовый онлайн-курс и пройти его, либо по возможности пойти на офлайн-курсы местной компании с возможностью последующего трудоустройства - это вообще лучший вариант.\"}, {\"source_id\": \"S4\", \"text\": \"Если нет возможности, то хорошим выбором будет бесплатная [книга Святослава Куликова \\\"Тестирование программного обеспечения. Базовый курс\\\"] + бесплатный [курс в дополнение к ней] и далее уже имея общее представление и понимая азы равномерно восполнять пробелы, подготавливаясь к собеседованиям по требованиям в вакансиях.\"}]}",
+          "sources": [],
+          "quotes": [],
+          "format_valid": false,
+          "format_error": "JSON не разобран: Expecting ',' delimiter: line 1 column 827 (char 826)",
+          "correct": true,
+          "matched_terms": [
+            "курс",
+            "тестирован"
+          ],
+          "ttft_s": 7.087,
+          "tokens_per_second": 35.29,
+          "elapsed_s": 19.133,
+          "ram_gb": 2.68,
+          "prompt_tokens": 1780,
+          "completion_tokens": 420
+        }
+      ]
+    },
+    {
+      "id": "q4-4b-2k-strict",
+      "model": "qwen/qwen3.5-4b",
+      "quantization": "Q4 (MLX 4bit)",
+      "context": 2048,
+      "prompt": "strict",
+      "prompt_label": "Строгий JSON + цитаты",
+      "note": "Контекст 2048",
+      "error": null,
+      "correct": 9,
+      "questions": 10,
+      "format_valid": 9,
+      "load_s": 8.03,
+      "ram_gb": 5.8,
+      "avg_ttft_s": 5.353,
+      "avg_tokens_per_s": 38.84,
+      "total_elapsed_s": 101.17,
+      "rows": [
+        {
+          "id": 1,
+          "question": "Назови четыре контура AI-Disrupt PDLC: намерение, реализация, валидация и управление.",
+          "answer": "Четыре контура AI-Disrupt PDLC — это намерение, реализация, валидация и управление, которые работают параллельно, как в гонке Формулы-1.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Гонка демонстрирует, как намерение, реализация, валидация и управление работают параллельно.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "намерен",
+            "реализац",
+            "валидац",
+            "управлен"
+          ],
+          "ttft_s": 3.425,
+          "tokens_per_second": 43.16,
+          "elapsed_s": 6.056,
+          "ram_gb": 4.63,
+          "prompt_tokens": 1228,
+          "completion_tokens": 107
+        },
+        {
+          "id": 2,
+          "question": "Чем SDLC отличается от PDLC?",
+          "answer": "SDLC отличается от PDLC тем, что SDLC направлен на создание и поддержку системы, в то время как PDLC охватывает обеспечение ценности и выручки, включая исследование рынка и вывод на рынок.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "SDLC, PDLC и STLC: в чем разница",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "pdlc",
+            "sdlc"
+          ],
+          "ttft_s": 5.665,
+          "tokens_per_second": 38.06,
+          "elapsed_s": 8.133,
+          "ram_gb": 4.75,
+          "prompt_tokens": 1657,
+          "completion_tokens": 87
+        },
+        {
+          "id": 3,
+          "question": "Что такое петля намерения?",
+          "answer": "Петля намерения отвечает на вопрос, что и зачем строить, и её результат определяется качеством предшествующего исследования, а не подробностью технического задания.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Петля намерения отвечает на вопрос, что и зачем строить.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            },
+            {
+              "source_id": "S1",
+              "text": "Её результат определяется не подробностью технического задания, а качеством предшествующего исследования.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "намерен",
+            "зачем"
+          ],
+          "ttft_s": 3.793,
+          "tokens_per_second": 40.63,
+          "elapsed_s": 6.611,
+          "ram_gb": 4.93,
+          "prompt_tokens": 1450,
+          "completion_tokens": 111
+        },
+        {
+          "id": 4,
+          "question": "Что означает MTTR в наборе метрик DORA?",
+          "answer": "MTTR в наборе метрик DORA означает Среднее время восстановления после инцидента в проде.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "MTTR (Mean Time To Recovery) | Среднее время восстановления после инцидента в проде.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "mttr",
+            "dora"
+          ],
+          "ttft_s": 4.733,
+          "tokens_per_second": 47.46,
+          "elapsed_s": 6.428,
+          "ram_gb": 4.95,
+          "prompt_tokens": 1426,
+          "completion_tokens": 77
+        },
+        {
+          "id": 5,
+          "question": "Какие уровни автономии R0–R5 описаны в AI-Disrupt PDLC?",
+          "answer": "В AI-Disrupt PDLC описаны уровни автономии R0–R5, где R0 — агент только предлагает действия, а R5 — полностью автономный агент, определяющий только бизнес-замысел.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "R0 — агент только предлагает действия; человек принимает каждое решение.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "R5 — полностью автономный агент; человек определяет только бизнес-замысел.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": false,
+          "matched_terms": [
+            "r0",
+            "r5"
+          ],
+          "ttft_s": 4.49,
+          "tokens_per_second": 38.32,
+          "elapsed_s": 7.831,
+          "ram_gb": 5.15,
+          "prompt_tokens": 1529,
+          "completion_tokens": 124
+        },
+        {
+          "id": 6,
+          "question": "Какая версия whitepaper AI-Disrupt PDLC указана в документе?",
+          "answer": "В документе указана версия 2.0, дата выпуска — июнь 2026 года.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "Версия 2.0, июнь 2026",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "2.0",
+            "июнь 2026"
+          ],
+          "ttft_s": 4.681,
+          "tokens_per_second": 41.06,
+          "elapsed_s": 6.477,
+          "ram_gb": 5.2,
+          "prompt_tokens": 1600,
+          "completion_tokens": 69
+        },
+        {
+          "id": 7,
+          "question": "Какой ГОСТ определяет стадии разработки программ и программной документации?",
+          "answer": "Стадии разработки программ и программной документации определяет ГОСТ 19.102-77.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Классическое деление процесса разработки программ и программной документации на стадии задает ГОСТ 19.102-77, который тоже действует.",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            }
+          ],
+          "format_valid": false,
+          "format_error": "нет источников или проверенных цитат",
+          "correct": true,
+          "matched_terms": [
+            "гост 19.102-77",
+            "стади"
+          ],
+          "ttft_s": 5.62,
+          "tokens_per_second": 35.91,
+          "elapsed_s": 8.245,
+          "ram_gb": 5.28,
+          "prompt_tokens": 1878,
+          "completion_tokens": 89
+        },
+        {
+          "id": 8,
+          "question": "Какие стандарты ISO/IEC 12207 и ГОСТ Р 59793-2021 упоминаются в статье?",
+          "answer": "В статье упоминаются стандарты ISO/IEC 12207, ГОСТ Р 59793-2021 и ГОСТ 19.102-77.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S3",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:8"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S3",
+              "text": "В России применяется ГОСТ Р ИСО/МЭК 12207-2010, где задана общая структура процессов жизненного цикла программных средств.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:8"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "12207",
+            "гост р 59793-2021"
+          ],
+          "ttft_s": 6.799,
+          "tokens_per_second": 38.45,
+          "elapsed_s": 11.417,
+          "ram_gb": 5.52,
+          "prompt_tokens": 1915,
+          "completion_tokens": 173
+        },
+        {
+          "id": 9,
+          "question": "Что такое STLC и чем он отличается от SDLC?",
+          "answer": "STLC (Software Testing Life Cycle) — это контур качества, управляемый руководителем тестирования, цель которого подтвердить соответствие требованиям, а SDLC (Software Development Life Cycle) — это инженерный контур, управляемый руководителем разработки, цель которого создать и поддерживать систему. STLC включает анализ требований, планирование, разработку тест-кейсов, подготовку окружения, выполнение проверок и закрытие с отчетом, тогда как SDLC охватывает создание системы от требований до снятия с поддержки. Разница заключается в ответственности, целях, владельцах и метриках: SDLC фокусируется на сроках поставки и дефектах, а STLC — на покрытии и доле найденных дефектов.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:40"
+            },
+            {
+              "source_id": "S2",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Контур тестирования имеет собственную последовательность этапов – STLC. Он включает анализ требований к тестированию, планирование, разработку тест-кейсов, подготовку окружения, выполнение проверок и закрытие с отчетом.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:40"
+            },
+            {
+              "source_id": "S2",
+              "text": "Три аббревиатуры описывают разные контуры ответственности, и путаница между ними стоит компаниям дорого.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S2",
+              "text": "| **Признак** | ** SDLC** | ** PDLC** | ** STLC** |",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S2",
+              "text": "| ** Цель** | Создать и поддерживать систему | Обеспечить ценность и выручку | Подтвердить соответствие требованиям |",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S2",
+              "text": "| Владелец | Руководитель разработки | Продакт-менеджер | Руководитель тестирования |",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            },
+            {
+              "source_id": "S2",
+              "text": "| Метрики | Срок поставки, дефекты, доступность | Выручка, удержание, доля рынка | Покрытие, доля найденных дефектов |",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "stlc",
+            "тест",
+            "sdlc"
+          ],
+          "ttft_s": 6.845,
+          "tokens_per_second": 33.49,
+          "elapsed_s": 19.96,
+          "ram_gb": 5.72,
+          "prompt_tokens": 1708,
+          "completion_tokens": 432
+        },
+        {
+          "id": 10,
+          "question": "С чего новичку начать обучение тестированию по QA Bible?",
+          "answer": "Новичку следует начать с простого ознакомления с тестированием, например, прочитав книгу Романа Савина «Тестирование дот ком», и затем выбрать хороший базовый онлайн-курс или офлайн-курс с возможностью трудоустройства. Если нет возможности пройти платный курс, можно воспользоваться бесплатной книгой Святослава Куликова «Тестирование программного обеспечения. Базовый курс» и соответствующим бесплатным курсом, а также начать с базового курса по Computer Science.",
+          "sources": [
+            {
+              "source_id": "S4",
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S4",
+              "text": "Начать нужно с простого ознакомления с тестированием и самый частый совет для этого - книга Романа Савина \"Тестирование дот ком\".",
+              "verified": true,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            },
+            {
+              "source_id": "S4",
+              "text": "После ознакомления я бы посоветовал выбрать по отзывам в коммьюнити хороший базовый онлайн-курс и пройти его, либо по возможности пойти на офлайн-курсы местной компании с возможностью последующего трудоустройства - это вообще лучший вариант.",
+              "verified": true,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            },
+            {
+              "source_id": "S4",
+              "text": "Если нет возможности, то хорошим выбором будет бесплатная [книга Святослава Куликова \"Тестирование программного обеспечения. Базовый курс\"] + бесплатный [курс в дополнение к ней] и далее уже имея общее представление и понимая азы равномерно восполнять пробелы, подготавливаясь к собеседованиям по требованиям в вакансиях.",
+              "verified": false,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            },
+            {
+              "source_id": "S4",
+              "text": "Уровень 0: базовый курс по Computer Science.",
+              "verified": true,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "курс",
+            "тестирован"
+          ],
+          "ttft_s": 7.476,
+          "tokens_per_second": 31.86,
+          "elapsed_s": 19.335,
+          "ram_gb": 5.8,
+          "prompt_tokens": 1780,
+          "completion_tokens": 373
+        }
+      ]
+    },
+    {
+      "id": "q4-4b-8k-short",
+      "model": "qwen/qwen3.5-4b",
+      "quantization": "Q4 (MLX 4bit)",
+      "context": 8192,
+      "prompt": "short",
+      "prompt_label": "Короткий JSON + короткие цитаты",
+      "note": "Короткий JSON, короткие цитаты",
+      "error": null,
+      "correct": 8,
+      "questions": 10,
+      "format_valid": 7,
+      "load_s": 8.65,
+      "ram_gb": 5.57,
+      "avg_ttft_s": 5.636,
+      "avg_tokens_per_s": 39.21,
+      "total_elapsed_s": 84.09,
+      "rows": [
+        {
+          "id": 1,
+          "question": "Назови четыре контура AI-Disrupt PDLC: намерение, реализация, валидация и управление.",
+          "answer": "Четыре контура AI-Disrupt PDLC — это намерение, реализация, валидация и управление, которые работают параллельно, как в гонке Формулы-1.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Гонка демонстрирует, как намерение, реализация, валидация и управление работают параллельно.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "намерен",
+            "реализац",
+            "валидац",
+            "управлен"
+          ],
+          "ttft_s": 4.947,
+          "tokens_per_second": 33.61,
+          "elapsed_s": 8.29,
+          "ram_gb": 4.64,
+          "prompt_tokens": 1256,
+          "completion_tokens": 107
+        },
+        {
+          "id": 2,
+          "question": "Чем SDLC отличается от PDLC?",
+          "answer": "SDLC фокусируется на создании и поддержке системы, в то время как PDLC направлен на обеспечение ценности и выручки продукта.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "PDLC: Обеспечить ценность и выручку",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "format_valid": false,
+          "format_error": "нет источников или проверенных цитат",
+          "correct": true,
+          "matched_terms": [
+            "pdlc",
+            "sdlc"
+          ],
+          "ttft_s": 7.109,
+          "tokens_per_second": 34.85,
+          "elapsed_s": 9.882,
+          "ram_gb": 4.71,
+          "prompt_tokens": 1685,
+          "completion_tokens": 92
+        },
+        {
+          "id": 3,
+          "question": "Что такое петля намерения?",
+          "answer": "Петля намерения отвечает на вопрос, что и зачем строить, и её результат определяется качеством предшествующего исследования, а не подробностью технического задания.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Петля намерения отвечает на вопрос, что и зачем строить.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "намерен",
+            "зачем"
+          ],
+          "ttft_s": 5.724,
+          "tokens_per_second": 44.85,
+          "elapsed_s": 7.602,
+          "ram_gb": 4.9,
+          "prompt_tokens": 1478,
+          "completion_tokens": 80
+        },
+        {
+          "id": 4,
+          "question": "Что означает MTTR в наборе метрик DORA?",
+          "answer": "MTTR в наборе метрик DORA означает Среднее время восстановления после инцидента в проде.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "MTTR (Mean Time To Recovery) — Среднее время восстановления после инцидента в проде.",
+              "verified": false,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "format_valid": false,
+          "format_error": "нет источников или проверенных цитат",
+          "correct": true,
+          "matched_terms": [
+            "mttr",
+            "dora"
+          ],
+          "ttft_s": 4.57,
+          "tokens_per_second": 35.87,
+          "elapsed_s": 6.814,
+          "ram_gb": 4.92,
+          "prompt_tokens": 1454,
+          "completion_tokens": 77
+        },
+        {
+          "id": 5,
+          "question": "Какие уровни автономии R0–R5 описаны в AI-Disrupt PDLC?",
+          "answer": "В AI-Disrupt PDLC описаны уровни автономии R0–R5, где агент варьируется от предложения действий до полной автономии.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "R0 — агент только предлагает действия; человек принимает каждое решение.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "R5 — полностью автономный агент; человек определяет только бизнес-замысел.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": false,
+          "matched_terms": [
+            "r0",
+            "r5"
+          ],
+          "ttft_s": 4.222,
+          "tokens_per_second": 38.05,
+          "elapsed_s": 7.224,
+          "ram_gb": 5.0,
+          "prompt_tokens": 1557,
+          "completion_tokens": 109
+        },
+        {
+          "id": 6,
+          "question": "Какая версия whitepaper AI-Disrupt PDLC указана в документе?",
+          "answer": "В документе указана версия 2.0.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "Версия 2.0, июнь 2026",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": false,
+          "matched_terms": [
+            "2.0"
+          ],
+          "ttft_s": 6.225,
+          "tokens_per_second": 45.82,
+          "elapsed_s": 7.553,
+          "ram_gb": 5.1,
+          "prompt_tokens": 1628,
+          "completion_tokens": 57
+        },
+        {
+          "id": 7,
+          "question": "Какой ГОСТ определяет стадии разработки программ и программной документации?",
+          "answer": "Стадии разработки программ и программной документации определяет ГОСТ 19.102-77.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Классическое деление процесса разработки программ и программной документации на стадии задает ГОСТ 19.102-77",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "гост 19.102-77",
+            "стади"
+          ],
+          "ttft_s": 6.833,
+          "tokens_per_second": 39.56,
+          "elapsed_s": 9.107,
+          "ram_gb": 5.2,
+          "prompt_tokens": 1906,
+          "completion_tokens": 84
+        },
+        {
+          "id": 8,
+          "question": "Какие стандарты ISO/IEC 12207 и ГОСТ Р 59793-2021 упоминаются в статье?",
+          "answer": "В статье упоминаются стандарты ISO/IEC 12207, ГОСТ Р 59793-2021 и ГОСТ 19.102-77.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S3",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:8"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S3",
+              "text": "В России применяется ГОСТ Р ИСО/МЭК 12207-2010",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:8"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "12207",
+            "гост р 59793-2021"
+          ],
+          "ttft_s": 6.054,
+          "tokens_per_second": 41.62,
+          "elapsed_s": 9.96,
+          "ram_gb": 5.4,
+          "prompt_tokens": 1943,
+          "completion_tokens": 159
+        },
+        {
+          "id": 9,
+          "question": "Что такое STLC и чем он отличается от SDLC?",
+          "answer": "STLC (цикл тестирования) отличается от SDLC (цикл разработки) тем, что его цель — подтвердить соответствие требованиям, а не создать систему. Владелец STLC — руководитель тестирования, тогда как у SDLC это руководитель разработки.",
+          "sources": [
+            {
+              "source_id": "S2",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S2",
+              "text": "Цель STLC: Подтвердить соответствие требованиям",
+              "verified": false,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "format_valid": false,
+          "format_error": "нет источников или проверенных цитат",
+          "correct": true,
+          "matched_terms": [
+            "stlc",
+            "тест",
+            "sdlc"
+          ],
+          "ttft_s": 5.709,
+          "tokens_per_second": 41.62,
+          "elapsed_s": 8.087,
+          "ram_gb": 5.54,
+          "prompt_tokens": 1736,
+          "completion_tokens": 94
+        },
+        {
+          "id": 10,
+          "question": "С чего новичку начать обучение тестированию по QA Bible?",
+          "answer": "Новичку следует начать с базового курса по Computer Science и простого ознакомления с тестированием через книгу Романа Савина «Тестирование дот ком», воспринимая её как художественную литературу. После этого рекомендуется выбрать и пройти хороший базовый онлайн-курс или офлайн-курс с возможностью трудоустройства.",
+          "sources": [
+            {
+              "source_id": "S4",
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S4",
+              "text": "Начать нужно с простого ознакомления с тестированием и самый частый совет для этого - книга Романа Савина \"Тестирование дот ком\".",
+              "verified": true,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "курс",
+            "тестирован"
+          ],
+          "ttft_s": 4.969,
+          "tokens_per_second": 36.25,
+          "elapsed_s": 9.049,
+          "ram_gb": 5.57,
+          "prompt_tokens": 1808,
+          "completion_tokens": 145
+        }
+      ]
+    },
+    {
+      "id": "q4-4b-8k-plain",
+      "model": "qwen/qwen3.5-4b",
+      "quantization": "Q4 (MLX 4bit)",
+      "context": 8192,
+      "prompt": "plain",
+      "prompt_label": "Обычный текст без JSON",
+      "note": "Без JSON: обычный текст",
+      "error": null,
+      "correct": 10,
+      "questions": 10,
+      "format_valid": 0,
+      "load_s": 7.51,
+      "ram_gb": 5.65,
+      "avg_ttft_s": 4.633,
+      "avg_tokens_per_s": 40.42,
+      "total_elapsed_s": 84.74,
+      "rows": [
+        {
+          "id": 1,
+          "question": "Назови четыре контура AI-Disrupt PDLC: намерение, реализация, валидация и управление.",
+          "answer": "В источнике S1 (раздел «Формула-1: четыре контура») описаны следующие четыре контура AI-Disrupt PDLC:\n\n1.  **Намерение** (Intent Loop) — формирование плана и целей (аналог команды в боксе и планирования на пит-стопе).\n2.  **Реализация** (Execution Loop) — выполнение действий и принятие решений в процессе (аналог вождения болида по трассе).\n3.  **Валидация** (Validation Spine) — контроль правильности выполнения через телеметрию и данные в реальном времени.\n4.  **Управление** (Governance Mesh) — соблюдение правил, регламентов и автоматические ограничения (аналог стен трассы, штрафов и логов).\n\n**Раздел источника:** S1 (aipdlc_whitepaper.md, раздел «Формула-1: четыре контура»).",
+          "sources": [],
+          "quotes": [],
+          "format_valid": false,
+          "format_error": "plain-шаблон не требует JSON",
+          "correct": true,
+          "matched_terms": [
+            "намерен",
+            "реализац",
+            "валидац",
+            "управлен"
+          ],
+          "ttft_s": 3.76,
+          "tokens_per_second": 41.25,
+          "elapsed_s": 9.004,
+          "ram_gb": 4.71,
+          "prompt_tokens": 1007,
+          "completion_tokens": 209
+        },
+        {
+          "id": 2,
+          "question": "Чем SDLC отличается от PDLC?",
+          "answer": "**SDLC** (Software Development Life Cycle) — это инженерный контур, отвечающий за создание и поддержку системы. Его цель — разработка продукта, а метрики — сроки поставки, количество дефектов и доступность.\n\n**PDLC** (Product Development Life Cycle) — это продуктовый контур, охватывающий исследование рынка, проверку гипотез, вывод на рынок и управление продуктом. Его цель — обеспечение ценности и выручки, а метрики — выручка, удержание пользователей и доля рынка.\n\nОсновное отличие: SDLC фокусируется на техническом создании и поддержке кода, тогда как PDLC фокусируется на бизнес-ценности, рыночном успехе и управлении продуктом от идеи до ухода с рынка.\n\n**Раздел источника:**\n[S1] diasoft_sdlc.md · SDLC, PDLC и STLC: в чем разница",
+          "sources": [],
+          "quotes": [],
+          "format_valid": false,
+          "format_error": "plain-шаблон не требует JSON",
+          "correct": true,
+          "matched_terms": [
+            "pdlc",
+            "sdlc"
+          ],
+          "ttft_s": 6.07,
+          "tokens_per_second": 37.79,
+          "elapsed_s": 11.055,
+          "ram_gb": 4.86,
+          "prompt_tokens": 1436,
+          "completion_tokens": 184
+        },
+        {
+          "id": 3,
+          "question": "Что такое петля намерения?",
+          "answer": "**Петля намерения** — это человеко-ориентированный, декларативный контур разработки, отвечающий на вопросы «что и зачем строить». Её результат зависит от качества предварительного исследования, а не от детализации технического задания.\n\nКлючевые характеристики:\n*   **Цель:** Формирование стратегического смысла и постановка задачи.\n*   **Участники:** Команда и ИИ-ассистент.\n*   **Временной масштаб:** Дни или недели.\n*   **Артефакты:** SDD (документ спецификации системы), ADR (резолюция архитектурных решений), карта вовлечения человека.\n*   **Структура:** Включает обязательный субцикл исследования (Discovery sub-loop), где намерение и реализация развиваются параллельно, а не последовательно.",
+          "sources": [],
+          "quotes": [],
+          "format_valid": false,
+          "format_error": "plain-шаблон не требует JSON",
+          "correct": true,
+          "matched_terms": [
+            "намерен",
+            "зачем",
+            "спецификац"
+          ],
+          "ttft_s": 4.638,
+          "tokens_per_second": 36.96,
+          "elapsed_s": 9.942,
+          "ram_gb": 4.99,
+          "prompt_tokens": 1229,
+          "completion_tokens": 193
+        },
+        {
+          "id": 4,
+          "question": "Что означает MTTR в наборе метрик DORA?",
+          "answer": "MTTR (Mean Time To Recovery) в наборе метрик DORA означает среднее время восстановления системы после инцидента в продакшене.\n\n**Источник:** [S3]",
+          "sources": [],
+          "quotes": [],
+          "format_valid": false,
+          "format_error": "plain-шаблон не требует JSON",
+          "correct": true,
+          "matched_terms": [
+            "mttr",
+            "dora"
+          ],
+          "ttft_s": 3.55,
+          "tokens_per_second": 47.71,
+          "elapsed_s": 4.516,
+          "ram_gb": 5.06,
+          "prompt_tokens": 1205,
+          "completion_tokens": 41
+        },
+        {
+          "id": 5,
+          "question": "Какие уровни автономии R0–R5 описаны в AI-Disrupt PDLC?",
+          "answer": "В документе **AI-Disrupt PDLC** описаны уровни автономии **R0–R5**:\n\n*   **R0**: Агент лишь предлагает действия; человек принимает каждое решение.\n*   **R1**: Агент выполняет атомарные задачи под непосредственным надзором.\n*   **R2**: Агент выполняет задачи в рамках сессии; ключевые точки требуют одобрения.\n*   **R3**: Агент выполняет многошаговые задачи; исключения эскалируются.\n*   **R4**: Агент оркестрирует подзадачи; человек участвует только в архитектурных решениях.\n*   **R5**: Полностью автономный агент; человек определяет только бизнес-замысел.\n\n**Раздел источника:**\n[S1] aipdlc_whitepaper.md · Уровни автономии (R0–R5) · chunk_id=structure:0:578",
+          "sources": [],
+          "quotes": [],
+          "format_valid": false,
+          "format_error": "plain-шаблон не требует JSON",
+          "correct": true,
+          "matched_terms": [
+            "r0",
+            "r1",
+            "r2",
+            "r5"
+          ],
+          "ttft_s": 3.637,
+          "tokens_per_second": 38.37,
+          "elapsed_s": 8.905,
+          "ram_gb": 5.12,
+          "prompt_tokens": 1308,
+          "completion_tokens": 197
+        },
+        {
+          "id": 6,
+          "question": "Какая версия whitepaper AI-Disrupt PDLC указана в документе?",
+          "answer": "В документе указана версия **2.0** (дата выпуска — июнь 2026).\n\n**Источник:** [S3]",
+          "sources": [],
+          "quotes": [],
+          "format_valid": false,
+          "format_error": "plain-шаблон не требует JSON",
+          "correct": true,
+          "matched_terms": [
+            "2.0",
+            "июнь 2026"
+          ],
+          "ttft_s": 4.171,
+          "tokens_per_second": 47.68,
+          "elapsed_s": 4.889,
+          "ram_gb": 5.2,
+          "prompt_tokens": 1379,
+          "completion_tokens": 30
+        },
+        {
+          "id": 7,
+          "question": "Какой ГОСТ определяет стадии разработки программ и программной документации?",
+          "answer": "ГОСТ, определяющий стадии разработки программ и программной документации, — это **ГОСТ 19.102-77**.\n\nВ отличие от ГОСТ Р 59793-2021, который определяет этапы создания автоматизированных систем в целом, ГОСТ 19.102-77 классически делит процесс разработки именно на стадии (Техническое задание, Эскизный проект, Технический проект, Рабочий проект, Внедрение).\n\n**Раздел источника:** [S1]",
+          "sources": [],
+          "quotes": [],
+          "format_valid": false,
+          "format_error": "plain-шаблон не требует JSON",
+          "correct": true,
+          "matched_terms": [
+            "гост 19.102-77",
+            "стади"
+          ],
+          "ttft_s": 4.738,
+          "tokens_per_second": 39.43,
+          "elapsed_s": 7.801,
+          "ram_gb": 5.29,
+          "prompt_tokens": 1657,
+          "completion_tokens": 116
+        },
+        {
+          "id": 8,
+          "question": "Какие стандарты ISO/IEC 12207 и ГОСТ Р 59793-2021 упоминаются в статье?",
+          "answer": "В статье упоминаются следующие стандарты:\n\n*   **ISO/IEC 12207** — в России применяется в виде **ГОСТ Р ИСО/МЭК 12207-2010**, который определяет общую структуру процессов жизненного цикла программных средств.\n*   **ГОСТ Р 59793-2021** — введен в действие с 1 декабря 2023 года как замена утратившему силу ГОСТ 34.601-90; он определяет этапы и стадии создания автоматизированных систем.\n*   **ГОСТ 19.102-77** — классический стандарт, задающий деление процесса разработки программ и документации на стадии.\n\nРаздел источника: [S1]",
+          "sources": [],
+          "quotes": [],
+          "format_valid": false,
+          "format_error": "plain-шаблон не требует JSON",
+          "correct": true,
+          "matched_terms": [
+            "12207",
+            "гост р 59793-2021"
+          ],
+          "ttft_s": 4.852,
+          "tokens_per_second": 39.68,
+          "elapsed_s": 9.286,
+          "ram_gb": 5.51,
+          "prompt_tokens": 1694,
+          "completion_tokens": 173
+        },
+        {
+          "id": 9,
+          "question": "Что такое STLC и чем он отличается от SDLC?",
+          "answer": "**STLC** (Software Testing Life Cycle) — это цикл тестирования, включающий этапы: анализ требований, планирование, разработку тест-кейсов, подготовку окружения, выполнение проверок и закрытие с отчетом.\n\n**Отличие от SDLC** (Software Development Life Cycle):\n*   **Цель:** SDLC направлен на создание и поддержку системы, тогда как STLC — на подтверждение соответствия требованиям.\n*   **Владелец:** SDLC отвечает руководитель разработки, STLC — руководитель тестирования.\n*   **Метрики:** SDLC измеряется по срокам, дефектам и доступности; STLC — по покрытию тестами и доле найденных дефектов.\n*   **Функция:** SDLC охватывает весь процесс разработки, а STLC является самостоятельным контуром качества, управляющим проверками.\n\n**Источник:** [S1], [S2], [S4]",
+          "sources": [],
+          "quotes": [],
+          "format_valid": false,
+          "format_error": "plain-шаблон не требует JSON",
+          "correct": true,
+          "matched_terms": [
+            "stlc",
+            "тест",
+            "sdlc"
+          ],
+          "ttft_s": 4.712,
+          "tokens_per_second": 39.22,
+          "elapsed_s": 9.974,
+          "ram_gb": 5.65,
+          "prompt_tokens": 1487,
+          "completion_tokens": 200
+        },
+        {
+          "id": 10,
+          "question": "С чего новичку начать обучение тестированию по QA Bible?",
+          "answer": "Новичку рекомендуется начать с простого ознакомления, например, прочитав книгу Романа Савина «Тестирование до кода» (как художественную литературу), или воспользовавшись бесплатным курсом Святослава Куликова. После этого следует выбрать и пройти качественный базовый онлайн-курс или офлайн-курс с возможностью трудоустройства.\n\n**Раздел источника:** qa_bible_intro.md",
+          "sources": [],
+          "quotes": [],
+          "format_valid": false,
+          "format_error": "plain-шаблон не требует JSON",
+          "correct": true,
+          "matched_terms": [
+            "курс",
+            "тестирован"
+          ],
+          "ttft_s": 6.203,
+          "tokens_per_second": 36.09,
+          "elapsed_s": 8.852,
+          "ram_gb": 5.62,
+          "prompt_tokens": 1559,
+          "completion_tokens": 92
+        }
+      ]
+    },
+    {
+      "id": "q4-9b-8k-strict",
+      "model": "qwen/qwen3.5-9b",
+      "quantization": "Q4 (MLX 4bit)",
+      "context": 8192,
+      "prompt": "strict",
+      "prompt_label": "Строгий JSON + цитаты",
+      "note": "9B вместо 4B",
+      "error": null,
+      "correct": 7,
+      "questions": 10,
+      "format_valid": 6,
+      "load_s": 9.49,
+      "ram_gb": 3.27,
+      "avg_ttft_s": 9.62,
+      "avg_tokens_per_s": 21.97,
+      "total_elapsed_s": 187.66,
+      "rows": [
+        {
+          "id": 1,
+          "question": "Назови четыре контура AI-Disrupt PDLC: намерение, реализация, валидация и управление.",
+          "answer": "В предоставленных фрагментах нет информации о четырех контурах AI-Disrupt PDLC. Упомянуты только три контура: намерение, реализация и валидация, а также сквозной контур управления, но четкого перечисления именно четырех контуров в контексте AI-Disrupt PDLC не содержится.",
+          "sources": [],
+          "quotes": [],
+          "format_valid": false,
+          "format_error": "нет источников или проверенных цитат",
+          "correct": false,
+          "matched_terms": [
+            "намерен",
+            "реализац",
+            "валидац",
+            "управлен"
+          ],
+          "ttft_s": 5.975,
+          "tokens_per_second": 22.7,
+          "elapsed_s": 10.127,
+          "ram_gb": 2.6,
+          "prompt_tokens": 1228,
+          "completion_tokens": 89
+        },
+        {
+          "id": 2,
+          "question": "Чем SDLC отличается от PDLC?",
+          "answer": "{\"answer\": \"SDLC шире, чем PDLC, так как PDLC включает в себя SDLC, а также этапы исследования, продуктовую валидацию и операционный контур.\", \"sources\": [{\"source_id\": \"S1\"}, {\"source_id\": \"S5\"}], \"quotes\": [{\"source_id\": \"S1\", \"text\": \"Инженерный контур отвечает за создание и сопровождение системы. Продуктовый охватывает исследование рынка, проверку гипотез, вывод на рынок, рост, зрелость, спад и уход.\"}, {\"source_id\": \"S5\", \"text\": \"PDLC (Product Development Life Cycle) | Жизненный цикл разработки продукта: от проблемы пользователя до работающей фичи в проде и её эксплуатации. Шире SDLC (Software Development Life Cycle) — включает этап исследования (Discovery), продуктовую валидацию и операционный контур.\"}]",
+          "sources": [],
+          "quotes": [],
+          "format_valid": false,
+          "format_error": "JSON не разобран: Expecting ',' delimiter: line 1 column 720 (char 719)",
+          "correct": true,
+          "matched_terms": [
+            "pdlc",
+            "sdlc",
+            "шире"
+          ],
+          "ttft_s": 8.999,
+          "tokens_per_second": 21.26,
+          "elapsed_s": 18.433,
+          "ram_gb": 2.83,
+          "prompt_tokens": 1657,
+          "completion_tokens": 199
+        },
+        {
+          "id": 3,
+          "question": "Что такое петля намерения?",
+          "answer": "Петля намерения отвечает на вопрос, что и зачем строить. Она начинается с этапа исследования (Discovery) и включает постановку задачи, создание пресс-релиза, формулировку гипотезы результата, решение о масштабе редизайна, анализ необходимости в агенте и поиск типовых решений.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            },
+            {
+              "source_id": "S2",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            },
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.1 Двухпетлевая модель с ИИ-валидацией",
+              "chunk_id": "structure:0:103"
+            },
+            {
+              "source_id": "S4",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Discovery Loop внутри цикла намерения",
+              "chunk_id": "structure:0:108"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Петля намерения отвечает на вопрос, что и зачем строить.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            },
+            {
+              "source_id": "S1",
+              "text": "Петля намерения начинается с этапа исследования (Discovery): постановка задачи → пресс-релиз и часто задаваемые вопросы (PR/FAQ) → гипотеза результата → решение о масштабе редизайна (доработка или реинжиниринг) → анализ необходимости в агенте → поиск типовых решений.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.2 Петля намерения",
+              "chunk_id": "structure:0:107"
+            },
+            {
+              "source_id": "S2",
+              "text": "Команда в боксе перед гонкой и в каждом пит-стопе формирует план: резина, дозаправка, атака соперника — это петля намерения.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Формула-1: четыре контура",
+              "chunk_id": "structure:0:15"
+            },
+            {
+              "source_id": "S3",
+              "text": "Петля намерения | Человеко-ориентированная, декларативная | Команда и ИИ-ассистент | Дни / недели",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "2.1 Двухпетлевая модель с ИИ-валидацией",
+              "chunk_id": "structure:0:103"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "намерен",
+            "зачем"
+          ],
+          "ttft_s": 7.929,
+          "tokens_per_second": 20.93,
+          "elapsed_s": 22.481,
+          "ram_gb": 2.97,
+          "prompt_tokens": 1450,
+          "completion_tokens": 302
+        },
+        {
+          "id": 4,
+          "question": "Что означает MTTR в наборе метрик DORA?",
+          "answer": "MTTR означает среднее время восстановления после инцидента в проде.",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "MTTR (Mean Time To Recovery) — Среднее время восстановления после инцидента в проде.",
+              "verified": false,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Ключевые термины",
+              "chunk_id": "structure:0:26"
+            }
+          ],
+          "format_valid": false,
+          "format_error": "нет источников или проверенных цитат",
+          "correct": false,
+          "matched_terms": [
+            "mttr"
+          ],
+          "ttft_s": 9.501,
+          "tokens_per_second": 22.76,
+          "elapsed_s": 12.482,
+          "ram_gb": 3.0,
+          "prompt_tokens": 1426,
+          "completion_tokens": 65
+        },
+        {
+          "id": 5,
+          "question": "Какие уровни автономии R0–R5 описаны в AI-Disrupt PDLC?",
+          "answer": "Уровни автономии R0–R5 описаны в документе aipdlc_whitepaper.md. R0 — агент только предлагает действия; человек принимает каждое решение. R1 — агент выполняет атомарные задачи под непосредственным надзором. R2 — агент выполняет задачи в рамках сессии; ключевые точки требуют одобрения. R3 — агент выполняет многошаговые задачи; исключения эскалирует. R4 — агент оркестрирует подзадачи; человек участвует только в архитектурных решениях. R5 — полностью автономный агент; человек определяет только бизнес-замысел.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "• R0 — агент только предлагает действия; человек принимает каждое решение.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "• R1 — агент выполняет атомарные задачи под непосредственным надзором.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "• R2 — агент выполняет задачи в рамках сессии; ключевые точки требуют одобрения.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "• R3 — агент выполняет многошаговые задачи; исключения эскалирует.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "• R4 — агент оркестрирует подзадачи; человек участвует только в архитектурных решениях.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            },
+            {
+              "source_id": "S1",
+              "text": "• R5 — полностью автономный агент; человек определяет только бизнес-замысел.",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "Уровни автономии (R0–R5)",
+              "chunk_id": "structure:0:578"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "r0",
+            "r1",
+            "r2",
+            "r5"
+          ],
+          "ttft_s": 8.56,
+          "tokens_per_second": 21.29,
+          "elapsed_s": 24.604,
+          "ram_gb": 3.27,
+          "prompt_tokens": 1529,
+          "completion_tokens": 340
+        },
+        {
+          "id": 6,
+          "question": "Какая версия whitepaper AI-Disrupt PDLC указана в документе?",
+          "answer": "Версия 2.0",
+          "sources": [
+            {
+              "source_id": "S3",
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S3",
+              "text": "Версия 2.0, июнь 2026",
+              "verified": true,
+              "source": "aipdlc_whitepaper.md",
+              "section": "AI-Disrupt PDLC:",
+              "chunk_id": "structure:0:1"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": false,
+          "matched_terms": [
+            "2.0"
+          ],
+          "ttft_s": 9.324,
+          "tokens_per_second": 23.79,
+          "elapsed_s": 11.742,
+          "ram_gb": 2.9,
+          "prompt_tokens": 1600,
+          "completion_tokens": 55
+        },
+        {
+          "id": 7,
+          "question": "Какой ГОСТ определяет стадии разработки программ и программной документации?",
+          "answer": "Стадии разработки программ и программной документации определяет ГОСТ 19.102-77.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S5",
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:10"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Классическое деление процесса разработки программ и программной документации на стадии задает ГОСТ 19.102-77",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:9"
+            },
+            {
+              "source_id": "S5",
+              "text": "Стадия (ГОСТ 19.102-77)",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "Стандарты жизненного цикла ПО: ISO/IEC 12207, ГОСТ Р 59793 и ГОСТ 19.102-77",
+              "chunk_id": "structure:1:10"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "гост 19.102-77",
+            "стади"
+          ],
+          "ttft_s": 13.063,
+          "tokens_per_second": 21.86,
+          "elapsed_s": 18.702,
+          "ram_gb": 2.71,
+          "prompt_tokens": 1878,
+          "completion_tokens": 121
+        },
+        {
+          "id": 8,
+          "question": "Какие стандарты ISO/IEC 12207 и ГОСТ Р 59793-2021 упоминаются в статье?",
+          "answer": "{\"answer\": \"В статье упоминаются стандарты ISO/IEC 12207, ГОСТ Р 59793-2021 и ГОСТ 19.102-77.\", \"sources\": [{\"source_id\": \"S1\"}, {\"source_id\": \"S3\"}], \"quotes\": [{\"source_id\": \"S1\", \"text\": \"С 1 декабря 2023 года ГОСТ 34.601-90 в России утратил силу, и в качестве его замены действует ГОСТ Р 59793-2021\"}, {\"source_id\": \"S3\", \"text\": \"В России применяется ГОСТ Р ИСО/МЭК 12207-2010, где задана общая структура процессов жизненного цикла программных средств\"}]",
+          "sources": [],
+          "quotes": [],
+          "format_valid": false,
+          "format_error": "JSON не разобран: Expecting ',' delimiter: line 1 column 459 (char 458)",
+          "correct": true,
+          "matched_terms": [
+            "12207",
+            "гост р 59793-2021"
+          ],
+          "ttft_s": 11.111,
+          "tokens_per_second": 21.72,
+          "elapsed_s": 19.517,
+          "ram_gb": 2.76,
+          "prompt_tokens": 1915,
+          "completion_tokens": 180
+        },
+        {
+          "id": 9,
+          "question": "Что такое STLC и чем он отличается от SDLC?",
+          "answer": "STLC — это контур качества, управляющий проверками, тогда как SDLC — это инженерный контур, отвечающий за создание и сопровождение системы.",
+          "sources": [
+            {
+              "source_id": "S1",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:40"
+            },
+            {
+              "source_id": "S2",
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S1",
+              "text": "Контур тестирования имеет собственную последовательность этапов – STLC.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:40"
+            },
+            {
+              "source_id": "S2",
+              "text": "Инженерный контур отвечает за создание и сопровождение системы.",
+              "verified": true,
+              "source": "diasoft_sdlc.md",
+              "section": "SDLC, PDLC и STLC: в чем разница",
+              "chunk_id": "structure:1:39"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "stlc",
+            "sdlc"
+          ],
+          "ttft_s": 11.935,
+          "tokens_per_second": 22.07,
+          "elapsed_s": 17.403,
+          "ram_gb": 2.48,
+          "prompt_tokens": 1708,
+          "completion_tokens": 118
+        },
+        {
+          "id": 10,
+          "question": "С чего новичку начать обучение тестированию по QA Bible?",
+          "answer": "Новичку следует начать с ознакомления с книгой Романа Савина «Тестирование дот ком» и выбора хорошего базового онлайн-курса. Если онлайн-курсы недоступны, можно использовать бесплатную книгу Святослава Куликова «Тестирование программного обеспечения. Базовый курс» и соответствующий бесплатный курс. После получения первого опыта работы рекомендуется готовиться к дальнейшему развитию, выбрав одно из направлений, таких как автоматизация, мобильное или веб-тестирование, а также посещать митапы и конференции.",
+          "sources": [
+            {
+              "source_id": "S4",
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            },
+            {
+              "source_id": "S5",
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:33"
+            }
+          ],
+          "quotes": [
+            {
+              "source_id": "S4",
+              "text": "Начать нужно с простого ознакомления с тестированием и самый частый совет для этого - книга Романа Савина «Тестирование дот ком».",
+              "verified": true,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            },
+            {
+              "source_id": "S4",
+              "text": "После ознакомления я бы посоветовал выбрать по отзывам в коммьюнити хороший базовый онлайн-курс и пройти его, либо по возможности пойти на офлайн-курсы местной компании с возможностью последующего трудоустройства.",
+              "verified": false,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            },
+            {
+              "source_id": "S4",
+              "text": "Если нет возможности, то хорошим выбором будет бесплатная книга Святослава Куликова «Тестирование программного обеспечения. Базовый курс» + бесплатный курс в дополнение к ней.",
+              "verified": false,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:30"
+            },
+            {
+              "source_id": "S5",
+              "text": "Когда вы устроитесь на свою первую работу, спустя некоторое время сможете начать готовиться к дальнейшему развитию и выбору направления.",
+              "verified": false,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:33"
+            },
+            {
+              "source_id": "S5",
+              "text": "Вы можете сосредоточиться на mobile/web/desktop платформе, профессионально развиваться в менеджеры или автоматизацию, готовиться к узкой специализации - безопасности или performance и т. д.",
+              "verified": true,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:33"
+            },
+            {
+              "source_id": "S5",
+              "text": "Помимо прочего, специалисту, планирующему развиваться профессионально, желательно как можно раньше начать сначала посещать релевантные митапы и конференции.",
+              "verified": false,
+              "source": "qa_bible_intro.md",
+              "section": "С чего начать обучение и куда развиваться?",
+              "chunk_id": "structure:2:33"
+            }
+          ],
+          "format_valid": true,
+          "format_error": null,
+          "correct": true,
+          "matched_terms": [
+            "курс",
+            "тестирован"
+          ],
+          "ttft_s": 9.799,
+          "tokens_per_second": 21.32,
+          "elapsed_s": 31.567,
+          "ram_gb": 2.46,
+          "prompt_tokens": 1780,
+          "completion_tokens": 460
+        }
+      ]
+    }
+  ],
+  "selected": "q4-4b-8k-strict",
+  "selected_reason": "Максимум верных среди конфигураций с валидным форматом и запасом контекста: 8/10; RAM 4.86 ГБ; TTFT 4.735 с; 40.34 tok/s."
+}
