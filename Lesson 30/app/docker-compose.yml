@@ -1,0 +1,36 @@
+name: hybrid-local-cloud-lab
+
+services:
+  api:
+    build: ./api
+    volumes:
+      - ./config:/srv/config:ro
+      - lesson30_data:/srv/data
+    environment:
+      LESSON30_LOCAL_BASE_URL: http://host.docker.internal:1234/v1
+      LESSON30_DATA_DIR: /srv/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "${API_PORT:-8030}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3).status == 200 else 1)"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    restart: unless-stopped
+
+  front:
+    build: ./front
+    environment:
+      LESSON_30_API_BASE_URL: http://api:8000
+    ports:
+      - "${FRONT_PORT:-8530}:8501"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  lesson30_data:
