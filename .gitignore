@@ -39,3 +39,12 @@ Lesson 19/app/data/output/*
 Lesson 21/app/data/*.sqlite3
 Lesson 21/app/data/*.sqlite3-*
 Lesson 21/app/data/*.json
+
+# Урок 31: AI Inbox (монорепа, артефакты сборки и локальные секреты)
+Lesson 31/**/dist/
+Lesson 31/**/dist-server*/
+Lesson 31/**/.expo/
+Lesson 31/**/.env
+Lesson 31/**/*.db
+Lesson 31/**/*.db-*
+Lesson 31/**/.pytest_cache/

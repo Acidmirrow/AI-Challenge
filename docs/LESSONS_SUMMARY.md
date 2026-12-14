@@ -1,6 +1,6 @@
 # AI Challenge — краткое summary уроков
 
-Актуально: уроки 01–27. Это сжатая карта проекта: вместо чтения всех README и
+Актуально: уроки 01–31. Это сжатая карта проекта: вместо чтения всех README и
 исходников достаточно этого файла, а детали — по ссылкам ниже.
 
 ## Архитектура
@@ -55,6 +55,7 @@
 | 28 | Локальная LLM + RAG | локальный retrieval, 10 контрольных + 5 ловушек, три стратегии контекста, строгая JSON-схема с ретраями, сравнение с облаком | 6 |
 | 29 | Оптимизация локальной LLM | Q4/Q8, 4B/9B, контексты 2K–8K, три prompt-шаблона; качество, RAM, TTFT и скорость | 2 |
 | 30 | Гибрид: локально + облако | локальный first-pass, валидация в коде, cloud fallback, офлайн и приватность; 12/20 локально | 3 |
+| 31 | Свой сервис с нуля: Personal Notion | отдельный репозиторий Personal-Notion: web + FastAPI + Expo, shared-клиент, Notion-блоки; вкладка урока 31 запускает sync/deploy приложения | 5 |
 
 ## Урок 06 подробнее
 
@@ -353,7 +354,20 @@
 - Добавлен CLI `scripts/chat_cli.py` с потоковым выводом и остановкой через Ctrl+C.
 - Тесты: **6 passed**.
 
+## Урок 31 подробнее
+
+- Приложение **Personal Notion** вынесено в отдельный репозиторий: https://github.com/Acidmirrow/Personal-Notion.
+- В репозитории Personal Notion: `backend/` (FastAPI + SQLite + AI proxy), `web/` (Vite/React), `mobile/` (Expo), `packages/shared/` (типы + `createInboxClient`), `deploy/native/restart.sh` (VPS без Docker), `.github/workflows/deploy.yml`.
+- AI-поток: входящий текст → Notion-подобная страница (heading, paragraph, task), summary, теги, задачи; ключ провайдера только server-side.
+- В AI Challenge остаётся вкладка **«Personal Notion — пайплайн (урок 31)»** и `Lesson 31/portal_api`: sync делает commit/push в Personal Notion, deploy запускает `deploy.yml` в Personal Notion и ждёт результат.
+- Деплой Personal Notion: GitHub Actions собирает web, mobile bundle и PyInstaller-бинарник backend, копирует по SSH на VPS, пишет `.env`, запускает `deploy/native/restart.sh` (порт 8031, cron `@reboot`), проверяет `/api/health`.
+- Проверено: backend 3 теста, portal_api 3 теста, web build, mobile export; на VPS включены логин/пароль без регистрации, AI-чат только `deepseek-v4.1-flash`, ключ и hash пароля только в server-side `.env`.
+- Добавлен one-command bootstrap: GitHub Releases (`ai-inbox-server`, `web.tar.gz`, `native.tar.gz`) + `deploy/native/bootstrap.sh`; проверен на чистом каталоге VPS (порт 8032): health/login/chat 200.
+- Полное пересоздание Personal Notion: кнопка «Удалить и развернуть с нуля» во вкладке 31 → SSH-удаление каталога и SQLite, сохранение `.env`, GitHub Actions deploy, live-прогресс этапов; проверено через UI (health/login/chat 200, cron восстановлен).
+
 ## История обогащения
+
+- 2026-12-14 · урок 31: Personal Notion вынесен в отдельный репозиторий https://github.com/Acidmirrow/Personal-Notion; вкладка урока 31 стала пультом sync/deploy Personal Notion; нативный деплой на VPS без Docker; 5 тестов.
 
 - 2026-12-11 · урок 30: локальный first-pass + облачный fallback, правило в коде, офлайн и приватность; 12/20 локально; тесты 3.
 

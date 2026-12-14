@@ -312,6 +312,9 @@ services:
       LESSON_28_URL: http://lesson-28-api:8000
       LESSON_29_URL: http://lesson-29-api:8000
       LESSON_30_URL: http://lesson-30-api:8000
+      LESSON_31_URL: http://host.docker.internal:8131
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     ports:
       - "${API_PORT:-8000}:8000"
     depends_on:
@@ -391,6 +394,7 @@ services:
       LESSON_28_API_BASE_URL: http://gateway:8000/lesson-28
       LESSON_29_API_BASE_URL: http://gateway:8000/lesson-29
       LESSON_30_API_BASE_URL: http://gateway:8000/lesson-30
+      LESSON_31_API_BASE_URL: http://gateway:8000/lesson-31
     ports:
       - "${FRONT_PORT:-8500}:8501"
     depends_on:

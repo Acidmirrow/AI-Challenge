@@ -52,6 +52,7 @@ def _upstreams() -> dict[str, str]:
         "lesson-28": "http://lesson-28-api:8000",
         "lesson-29": "http://lesson-29-api:8000",
         "lesson-30": "http://lesson-30-api:8000",
+        "lesson-31": "http://host.docker.internal:8131",
     }
     for lesson, value in default.items():
         override = os.getenv(f"{lesson.upper().replace('-', '_')}_URL", "")
@@ -93,6 +94,7 @@ TITLES = {
     "lesson-28": "Урок 28 — локальная LLM + RAG",
     "lesson-29": "Урок 29 — оптимизация локальной LLM",
     "lesson-30": "Урок 30 — гибрид локально + облако",
+    "lesson-31": "Урок 31 — Personal Notion: пайплайн",
 }
 
 #: заголовки, которые нельзя пробрасывать как есть
