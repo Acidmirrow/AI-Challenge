@@ -55,7 +55,7 @@
 | 28 | Локальная LLM + RAG | локальный retrieval, 10 контрольных + 5 ловушек, три стратегии контекста, строгая JSON-схема с ретраями, сравнение с облаком | 6 |
 | 29 | Оптимизация локальной LLM | Q4/Q8, 4B/9B, контексты 2K–8K, три prompt-шаблона; качество, RAM, TTFT и скорость | 2 |
 | 30 | Гибрид: локально + облако | локальный first-pass, валидация в коде, cloud fallback, офлайн и приватность; 12/20 локально | 3 |
-| 31 | Свой сервис с нуля: Personal Notion | отдельный репозиторий Personal-Notion: web + FastAPI + Expo, shared-клиент, Notion-блоки; вкладка урока 31 запускает sync/deploy приложения | 5 |
+| 31 | Свой сервис с нуля: Personal Notion | отдельный репозиторий Personal-Notion: web + FastAPI + Expo + shared-клиент, Notion-блоки, auth, AI-чат на deepseek-v4.1-flash, мобильный фронт-эмулятор, общая история чата, bootstrap и rebuild с VPS; вкладка урока 31 — пульт sync/deploy/rebuild | 5 |
 
 ## Урок 06 подробнее
 
@@ -359,13 +359,18 @@
 - Приложение **Personal Notion** вынесено в отдельный репозиторий: https://github.com/Acidmirrow/Personal-Notion.
 - В репозитории Personal Notion: `backend/` (FastAPI + SQLite + AI proxy), `web/` (Vite/React), `mobile/` (Expo), `packages/shared/` (типы + `createInboxClient`), `deploy/native/restart.sh` (VPS без Docker), `.github/workflows/deploy.yml`.
 - AI-поток: входящий текст → Notion-подобная страница (heading, paragraph, task), summary, теги, задачи; ключ провайдера только server-side.
-- В AI Challenge остаётся вкладка **«Personal Notion — пайплайн (урок 31)»** и `Lesson 31/portal_api`: sync делает commit/push в Personal Notion, deploy запускает `deploy.yml` в Personal Notion и ждёт результат.
-- Деплой Personal Notion: GitHub Actions собирает web, mobile bundle и PyInstaller-бинарник backend, копирует по SSH на VPS, пишет `.env`, запускает `deploy/native/restart.sh` (порт 8031, cron `@reboot`), проверяет `/api/health`.
-- Проверено: backend 3 теста, portal_api 3 теста, web build, mobile export; на VPS включены логин/пароль без регистрации, AI-чат только `deepseek-v4.1-flash`, ключ и hash пароля только в server-side `.env`.
-- Добавлен one-command bootstrap: GitHub Releases (`ai-inbox-server`, `web.tar.gz`, `native.tar.gz`) + `deploy/native/bootstrap.sh`; проверен на чистом каталоге VPS (порт 8032): health/login/chat 200.
-- Полное пересоздание Personal Notion: кнопка «Удалить и развернуть с нуля» во вкладке 31 → SSH-удаление каталога и SQLite, сохранение `.env`, GitHub Actions deploy, live-прогресс этапов; проверено через UI (health/login/chat 200, cron восстановлен).
+- Auth: вход по логину/паролю, регистрации нет; PBKDF2-hash пароля, AI-ключ и `APP_SESSION_SECRET` лежат только в server-side `.env` на VPS (`600`), в GitHub Secrets и клиенте их нет. API страниц и чата защищены.
+- AI-чат: `POST /api/chat`, модель жёстко зафиксирована `deepseek-v4.1-flash`; поле `model` из запроса игнорируется. История чата хранится в SQLite (`chat_messages`) и синхронизируется между веб-фронтом, мобильным фронтом `/mobile.html` и Expo-приложением через `GET /api/chat/history` с опросом каждые 4 секунды.
+- Мобильный фронт: отдельная Vite-страница `/mobile.html` + `MobileApp.tsx`; в веб-интерфейсе вкладки «Веб-фронт» / «Мобильный фронт · эмуляция» с телефонной рамкой; оба используют один `@ai-inbox/shared` и один backend.
+- В AI Challenge остаётся вкладка **«Personal Notion — пайплайн (урок 31)»** и `Lesson 31/portal_api`: sync делает commit/push в Personal Notion, deploy запускает `deploy.yml` и ждёт результат, rebuild полностью удаляет приложение и SQLite на VPS (сохраняя `.env`) и разворачивает заново с live-прогрессом этапов.
+- Деплой Personal Notion: GitHub Actions собирает web, mobile bundle и PyInstaller-бинарник backend, копирует по SSH на VPS, проверяет существующий `.env` (не перезаписывает секреты), запускает `deploy/native/restart.sh` (порт 8031, cron `@reboot`), проверяет `/api/health`.
+- One-command bootstrap: GitHub Releases (`ai-inbox-server`, `web.tar.gz`, `native.tar.gz`) + `deploy/native/bootstrap.sh`; проверен на чистом каталоге VPS (порт 8032): health/login/chat 200.
+- Проверено: backend 3 теста, portal_api 4 теста, web build (`index.html` + `mobile.html`), mobile export; live VPS: health/login/chat 200, мобильный фронт отвечает через общий backend, сообщения синхронизируются между веб и mobile, кнопка rebuild отработала через UI, cron восстановлен, `.env` режим 600.
+- Коммиты Personal Notion: `22037e3` (mobile front), `145cc76` (chat history sync); AI Challenge: `04744c9` (docs).
 
 ## История обогащения
+
+- 2026-12-14 · урок 31 (финал): Personal Notion — отдельный репозиторий; закрыты auth, AI-чат на deepseek-v4.1-flash, мобильный фронт-эмулятор, общая история чата, one-command bootstrap, кнопка полного пересоздания на VPS с live-прогрессом; портал-пульт — 4 теста, backend — 3 теста; урок завершён.
 
 - 2026-12-14 · урок 31: Personal Notion вынесен в отдельный репозиторий https://github.com/Acidmirrow/Personal-Notion; вкладка урока 31 стала пультом sync/deploy Personal Notion; нативный деплой на VPS без Docker; 5 тестов.
 
