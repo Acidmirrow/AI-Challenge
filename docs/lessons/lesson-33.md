@@ -102,3 +102,23 @@ URL webhook и токенов.
 Развёртывание обновлённого Personal Notion и Prometheus на VPS выполняется workflow
 репозитория Personal Notion (build + SSH + `restart.sh` + проверка `127.0.0.1:9090/-/ready`
 и `/metrics`).
+
+## Живая проверка на VPS (2026-12-16)
+
+- Деплой Personal Notion: workflow `49839886988` — **success**, включая шаги `Verify public health` и `Verify monitoring`.
+- Prometheus запущен рядом с сервисом (`/var/www/ai/data/ai-inbox/monitoring/prometheus`), отвечает
+  `Prometheus Server is Ready.`; target `personal-notion` — `up`.
+- `/metrics` отдаёт `personal_notion_up 1` и счётчики запросов/токенов/стоимости/инструментов/ошибок.
+- Watcher активен, стартовая сводка создана; панель «Мониторинг» видна в веб- и мобильном фронте
+  и показывает запросы, ошибки, расход, инструменты, топ запросов и сводку.
+- Живой вопрос агенту «Что с сервисом? Сколько потратили за сутки и какие запросы самые медленные?»
+  вернул `tools: monitoring_summary, monitoring_requests, monitoring_errors, monitoring_alerts`
+  и ответ с цифрами из monitoring API.
+- **Намеренная ошибка:** в метрики временно внесены 4 тестовые ошибки модели (`InjectedFault`,
+  с повторами), затем `POST /api/monitoring/check` создал критическую тревогу `error_spike`
+  («4 из 9 запросов, 44% за 15 минут»). На вопрос «Что сломалось? Что показывают метрики сервиса?»
+  агент сам вызвал `monitoring_summary`, `monitoring_errors`, `monitoring_alerts` и нашёл
+  проблему: 4 ошибки `InjectedFault`, долю ошибок, повторы, время и тревогу, а не гадал.
+  Тестовые события и тревога после проверки удалены; метрики снова показывают 0 ошибок.
+- Временный webhook не задавался; отчёты и тревоги доставлялись во встроенный канал
+  (панель «Мониторинг»); `WATCHER_WEBHOOK_URL` поддерживается server-side `.env`.

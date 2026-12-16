@@ -411,7 +411,7 @@
 
 ## История обогащения
 
-- 2026-12-16 · урок 33: мониторинг Personal Notion — Prometheus рядом с сервисом на VPS, `/metrics`, метрики каждого запроса к модели (токены, стоимость, время, инструменты, ошибки, повторы), monitoring API, инструменты агента `monitoring_*`, watcher со сводками и тревогами, панель «Мониторинг» в web/mobile; 26 backend-тестов, Memory Guardian PASS.
+- 2026-12-16 · урок 33: мониторинг Personal Notion — Prometheus рядом с сервисом на VPS (target `up`), `/metrics`, метрики каждого запроса к модели (токены, стоимость, время, инструменты, ошибки, повторы), monitoring API, инструменты агента `monitoring_*`, watcher со сводками и тревогами, панель «Мониторинг» в web/mobile; 26 backend-тестов, Memory Guardian PASS; live-проверка: агент нашёл намеренно внесённые 4 ошибки `InjectedFault` и тревогу `error_spike` по метрикам, тестовые записи удалены.
 
 - 2026-12-16 · урок 32 (финал): агент в Personal Notion, инструменты чтения/записи с подтверждением, FTS5-RAG, ручное удаление, массовое добавление заметок/задач (`create_pages`, `add_tasks`, `/api/pages/bulk`), синхронизация web/mobile/Expo; live-модель проверена на VPS, исправлен Cloudflare 403 (User-Agent), 21 тест.
 
