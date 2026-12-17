@@ -23,3 +23,5 @@ deploy). В AI Challenge — описание на седьмой неделе: 
 
 Подробности и API — в [описании урока](../../docs/lessons/lesson-34.md) и README
 приложения Personal Notion. Отдельного API, порта и маршрута gateway у вкладки 34 нет.
+
+**Статус:** урок окончен (2026-12-17). Все пункты задания закрыты и проверены на production; коммиты Personal Notion `48d5597`, AI Challenge `7a51948`; workflow `50100596715` — success; backend 36 passed.
